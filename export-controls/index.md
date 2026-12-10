@@ -61,6 +61,17 @@ enforcement, and authority-mapping analyses.
 
 ### RESOLVED: BIS rescinded the model-weights controls (effective 2026-11-19)
 
+- **Background (Aug 2026, secondary):** before the IFR, Bloomberg reported
+  (2026-08-07) that BIS was systematically reviewing whether *legal* offshore
+  compute-rental agreements — Chinese AI firms renting Nvidia capacity in
+  Malaysia/Singapore/Japan/UAE data centers — violated export-control intent;
+  BIS advisory opinions (2009/2011/2014) had held remote cloud access is not an
+  "export" of the GPU. Tech Times summary:
+  https://www.techtimes.com/articles/323532/20260807/bis-targets-legal-cloud-compute-china-ai-firms-bypass-export-controls.htm ;
+  Bloomberg: https://www.bloomberg.com/news/articles/2026-08-07/us-reviews-china-s-offshore-access-to-nvidia-chips-after-ai-breakthroughs
+  The Nov 19 IFR below is the follow-through on that "cloud loophole"
+  (per Paul Weiss client alert:
+  https://www.paulweiss.com/media/zzlm3ine/from_chip_to_compute_bis_issues_remote_access_rule_for_overseas_data_centers_and_signals_potential_existing_exposure.pdf).
 - The BIS Interim Final Rule "Addressing Remote Access to Advanced Semiconductors"
   (91 FR, published and effective 2026-11-19; comments due 2027-01-19; RIN
   0694-AK50) **formally rescinds the Biden-era AI Diffusion Rule** and
@@ -81,7 +92,7 @@ enforcement, and authority-mapping analyses.
 | Item | Agency | Date | Status | Source |
 |---|---|---|---|---|
 | Law Reform Institute authority map | LRI / Lawfare | 2026-08 | Published analysis | lawfaremedia.org (above) |
-| **Anthropic directive — VERIFIED**: Commerce license requirement for Claude Mythos 5/Fable 5 exports; models disabled worldwide | Commerce / Anthropic | 2026-06-12 | In force; legal basis contested (Harvard LR, CSIS) | anthropic.com/news/fable-mythos-access; bloomberg.com (Lutnick letter); lawfaremedia.org (above) |
+| **Anthropic directive — VERIFIED**: Commerce license requirement for Claude Mythos 5/Fable 5 exports; models disabled worldwide | Commerce / Anthropic | 2026-06-12 | In force; legal basis contested (Harvard LR, CSIS) | anthropic.com/news/fable-mythos-access; bloomberg.com (Lutnick letter); lawfaremedia.org (above); securityboulevard.com deemed-export analysis 2026-08-07 (opinion) |
 | China draft controls, 40 techs | MOFCOM/MOST | 2026-10-16 | Draft | cnas.org (above) |
 | DeepSeek federal exclusion | DHS | July 2026 (public Oct 2026) | In force per report | homeland.house.gov (above) |
 | **Model-weights controls RESCINDED** | BIS | effective 2026-11-19 | Final (IFR); comments due 2027-01-19 | federalregister.gov (above) |

@@ -2,6 +2,56 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-10 — first monitor run (17 RSS items; 5 material)
+
+Monitor baseline run: 17 new items across 7 queries (open-weights, TRACE Act,
+AI export controls, kill-switch bills, state AI bills, platform restrictions,
+AI KYC), including duplicates. Verified against primary sources; filed.
+
+- **PRC MFA reaction to TRACE Act — CONFIRMED (primary).** Mao Ning, Dec 10
+  press conference: AI governance cooperation "rather than overstretching the
+  concept of national security, and arbitrarily smearing, containing and
+  holding back other countries." Note: AFP's "suppress other countries"
+  rendering differs from the official transcript. First official foreign
+  reaction on record. Filed: federal-legislation (new "Foreign reactions"
+  section), platform-distribution (TRACE entry), stakeholders (Mao Ning row).
+  Source: fmprc.gov.cn Dec 10 transcript.
+- **TRACE Act bill identity pinned: H.R. 11301 — CONFIRMED (congress.gov).**
+  Introduced 12/09/2026, referred E&C, Moolenaar cosponsor; official text
+  STILL not posted (GPO delay confirmed 12/10). Press release + Semafor
+  exclusive added as citations. Filed: federal-legislation tracker,
+  platform-distribution tracker.
+- **Palantir × Thinking Machines Lab partnership — CONFIRMED (primary).**
+  Announced 12/10 at AIPCon: Inkling open-weights models (2 Small, 2 Mini) +
+  Tinker fine-tuning in AIP; customers own fine-tuned weights. Models listed
+  in AIP since 12/03 docs announcement. Filed: platform-distribution (new
+  section + tracker row), stakeholders (TML, Palantir rows). Sources:
+  investors.palantir.com release; palantir.com/docs announcements.
+- **EO 14409 anti-restriction clause — CONFIRMED (primary text).** June 2,
+  2026 EO: voluntary frontier-model framework; Sec. 3(c) disclaims any
+  mandatory licensing/preclearance/permitting for development, publication,
+  release, or distribution of AI models. Filed: federal-legislation
+  executive context. Source: whitehouse.gov.
+- **Trump anti-audit signal (Aug 7) — PARTIALLY SUPPORTED (secondary).**
+  Tech Times reports Punchbowl interview: Congress wants to regulate AI "out
+  of business"; read as FRONTIER Act audit-opposition + NIST voluntary
+  guidelines comment period. Also flags a discrepancy: Tech Times describes
+  H.R. 9925 as a >$500M-revenue audit mandate, differing from the
+  congress.gov-verified sweep entry; verified description kept, discrepancy
+  noted in-file. Filed: federal-legislation tracker + context.
+- **BIS cloud-compute review (Aug 7) — secondary context, filed.** Bloomberg-
+  reported BIS review of legal offshore compute-rental (the "cloud loophole")
+  preceded the Nov 19 IFR already tracked. Filed as background note in
+  export-controls. Source: techtimes.com + bloomberg.com + Paul Weiss alert.
+- **Security Boulevard "Deemed Export, Deemed Impossible" (Aug 7) — opinion
+  analysis** of the already-verified Anthropic directive; added as a source
+  link in the export-controls tracker row. No new facts.
+- Not material (no filing): Amazon Ergo / price-war coverage (Axios,
+  TradingView, Forbes) — Ergo release already anchored in baseline sweeps;
+  Wedbush debate (TradingView) — analyst commentary; Beinsure model-routing
+  cost claim — vendor marketing.
+- No feed failures. Watch/state untouched beyond monitor's own writes.
+
 ## 2026-12-10 — Anthropic directive lead VERIFIED (primary sources)
 
 - The export-controls "Anthropic directive" lead is resolved: on 2026-06-12
