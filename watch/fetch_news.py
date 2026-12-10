@@ -99,4 +99,11 @@ def main():
         print(f"- [{it['title']}]({it['link']}) | query: {it['query']} | published: {it['pub']}")
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except BrokenPipeError:
+        # Consumer closed the pipe (e.g. | head); nothing to do.
+        try:
+            sys.stdout.close()
+        finally:
+            os._exit(0)
