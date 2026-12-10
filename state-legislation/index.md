@@ -46,6 +46,7 @@ include making weights available — the indirect open-weights hook.
 | CT | PA 26-15 (CART Act) | Signed June 2026 (date discrepancy June 2 vs May 11 — flagged) | Enacted |
 | NJ | A5275 | Frontier model provisions | Pending |
 | MI | HB 4668 | $5M/$100M compute-cost thresholds | Pending |
+| CA | SB 813 / AB 1405 | Auditor certification + model registry | Pending/enacted (verify) |
 | PA | HB 2800 / HB 2829 | Frontier provisions | Pending |
 | MA | Mass Wins §164 | Independent evals every ≤120 days | Pending conference |
 
@@ -58,7 +59,10 @@ include making weights available — the indirect open-weights hook.
 
 ## Preemption and datacenters
 
-- **TX HB 149 §552.003**: enacted local preemption.
+- **TX HB 149/TRAIGA §552.003**: enacted local preemption (eff. 1/1/2026);
+  IL HB 5221 local-preemption attempt pending; TX SB 296 datacenter pause +
+  local votes (filed for 2027); FL SB 484 datacenter law (enacted);
+  VA HB 30 datacenter electricity tax $0.011/kWh (enacted).
 - Right-to-compute wave: **MT SB 212 enacted**; OH HB 392, SC H 4657,
   NH HB 1124, VA HB 1521, AZ HB 2456 failed.
 - NY datacenter EO moratorium + unsigned 20MW bill; VA datacenter tax.
@@ -66,8 +70,10 @@ include making weights available — the indirect open-weights hook.
 
 ## Quiet states (no relevant bills found as of 2026-12-10)
 
-AK, ID (partial), LA, ND, NM, WV. DC: not swept yet. Remaining states: sector
-laws noted in the source sweep; nothing open-weights-specific found.
+AK, ID (partial), IA, KY, LA, MS, ND, NM, RI, WV, WY. DC swept: no frontier or
+open-weights bills; only algorithmic-pricing bill B26-0667 pending (general).
+Remaining states: sector laws noted in the full sweep document; nothing
+open-weights-specific found.
 
 ## Follow-up items
 
