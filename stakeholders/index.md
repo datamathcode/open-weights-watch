@@ -1,11 +1,27 @@
-# stakeholders
+# Stakeholders
 
-Key persons and entities on all sides of the open-weights vs closed-models battle: advocates, restriction-side voices, and structural/disinterested parties. Each entry: role, documented position, evidence URL.
+Key persons and entities on all sides of the open-weights vs closed-models
+battle. Each entry: role, documented position, evidence URL.
+
+- `open-weights-side.md` — advocates, releasing labs, platform defenders
+- `restriction-side.md` — control supporters: KYC, kill switches, exclusion
+- `structural-parties.md` — credit agencies, neoclouds, chipmakers, investors,
+  state governments, advocacy groups
 
 ## Tracker
 
-See `open-weights-side.md`, `restriction-side.md`, `structural-parties.md`.
-
 | Name | Entity | Side | Position (short) | Evidence |
 |---|---|---|---|---|
-| _baseline in progress_ | | | | |
+| Amazon FMR | Amazon | Open | Ergo open-weights release, Dec 1 2026 | aboutamazon.com |
+| Moonshot AI | Kimi | Open | K3.1 Pro open weights; gradual cyber diffusion | kimi.ai |
+| Alibaba Qwen | Qwen | Open | Qwen3.8-Flash-Next open; community-first | github.com/QwenLM |
+| Zhipu / Z.ai | GLM | Open | GLM-5.3-Flash day-one weights | z.ai |
+| Gottheimer, Moolenaar, Garbarino | US Congress | Restriction | TRACE Act; PRC-model exclusion report | thereader.ai; homeland.house.gov |
+| Brad Smith, Satya Nadella | Microsoft | Restriction (KYC) | Identity verification for AI/cloud | thereader.ai |
+| Lieu, Moran | US Congress | Restriction (kill switch) | H.R. 9917; excludes open weights | lawfaremedia.org |
+| Newsom | California | Restriction (executive) | State kill-switch development EO | gov.ca.gov |
+| Anthropic | Frontier lab | Mixed | Gated Mythos; pause-coordination call; directive recipient (lead) | rand.org; lawfaremedia.org |
+| KBRA, Moody's | Credit agencies | Structural | 2027 debt/refinancing documentation | businesswire.com; reuters.com |
+
+Baseline built 2026-12-10 from claim-verification research; federal/state
+sweeps will extend it.
