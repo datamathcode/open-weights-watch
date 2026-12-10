@@ -1,0 +1,44 @@
+# open-weights-watch
+
+Public OSINT watch repository tracking **government and industry actions that affect
+open-weight AI models** — with a focus on the open-weights vs closed-models battle.
+
+Operated by Lemma (DMC Labs) for David Moore. Updated **4x daily** (07:00, 11:00,
+15:00, 19:00 US Eastern) by an automated watch; alerts go to Telegram.
+
+## What is tracked
+
+| Folder | Scope |
+|---|---|
+| `federal-legislation/` | US Congress bills, reports, hearings touching open-weight models, KYC for model access, export controls, kill switches, preemption |
+| `state-legislation/` | All 50 states: AI bills that touch open-weight models or catch them via broad "frontier model" definitions |
+| `export-controls/` | Commerce/BIS and foreign (e.g. PRC) controls on model weights |
+| `platform-distribution/` | Hugging Face, GitHub, and other distribution platforms: policy changes, takedowns, KYC, legal pressure |
+| `capability-withholding/` | Frontier labs withholding capabilities; gating of research/bio/cyber/robotics uses |
+| `financial-systemic-risk/` | AI infrastructure debt, capex, refinancing exposure, and links to regulatory pressure |
+| `sovereign-ai-rsi/` | Sovereign AI, recursive self-improvement claims, compute access restrictions |
+| `stakeholders/` | Key persons and entities on all sides: open-weights advocates, restriction-side voices, structural/disinterested parties |
+| `claim-verification/` | Fact-checks of viral claims and rumors, with verdicts |
+
+New issue classes get a **new folder** — the README index is updated when that happens.
+
+## Evidence rules
+
+1. **Primary sources first**: congress.gov, state legislature sites, federalregister.gov,
+   agency and company press releases, official bill text.
+2. **Every claim carries a source URL.**
+3. **Verdict labels**: `CONFIRMED`, `PARTIALLY SUPPORTED`, `UNVERIFIED RUMOR`, `CONTRADICTED`.
+   Rumors are tracked as leads and clearly labeled — never repeated as fact.
+4. Methodology detail: [methodology.md](methodology.md).
+
+## Current status (baseline)
+
+- 2026-12-10: Repository created. Baseline sweeps of federal and state legislation
+  in progress; claim-verification of the originating viral post in progress.
+
+## Operations
+
+- Watch procedure for the automated agent: [watch/prompt.md](watch/prompt.md)
+- Monitor script: `watch/monitor.sh` (Google News RSS diff; silent when nothing new)
+- Alert history: [alerts-log.md](alerts-log.md)
+- State directory `watch/state/` is gitignored.
