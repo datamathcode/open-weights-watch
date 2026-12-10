@@ -2,6 +2,21 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-10 — federal sweep filed (verified, primary sources)
+
+- Full cited federal sweep document filed: `federal-legislation/sweep-2026-12-10.md`
+  (14 bill entries verified against congress.gov texts, federalregister.gov,
+  cbo.gov, witness filings).
+- Key correction: the BIS IFR effective 2026-11-19 RESCINDED the model-weights
+  export controls (ECCN 4E091) — no federal weight controls remain.
+- New items: SAFE AI Act discussion draft (derived-model clause = biggest
+  general vector, not yet introduced); H.R. 8283/S. 5252 closed-model-protective
+  sanctions; H.R. 7757 KIDS Act passed House 267-117; H.R. 10152 Sec. 4
+  anti-restriction clause; four "TRACE Act" name collisions (S. 1038 passed
+  Senate).
+- H.R. 9917 correction: 15 cosponsors (prior seed said 1); weights-availability
+  IS a rulemaking factor in the text though "open-weight" never appears.
+
 ## 2026-12-10 — baseline legislative sweeps filed
 
 - Federal sweep (119th Congress): 11 bills tracked. Headline: TRACE Act =

@@ -42,10 +42,22 @@ enforcement, and authority-mapping analyses.
   Moolenaar report's recommendations). Order citation: TBD in federal sweep.
 - Source: https://homeland.house.gov/2026/11/20/chairmen-garbarino-moolenaar-release-joint-investigative-report-urging-removal-of-prc-open-weight-models-from-federal-systems-high-risk-critical-infrastructure
 
-### Gap
+### RESOLVED: BIS rescinded the model-weights controls (effective 2026-11-19)
 
-- No BIS rule specifically targeting publication or transfer of model weights
-  found as of 2026-12-10. Federal Register check pending in sweep.
+- The BIS Interim Final Rule "Addressing Remote Access to Advanced Semiconductors"
+  (91 FR, published and effective 2026-11-19; comments due 2027-01-19; RIN
+  0694-AK50) **formally rescinds the Biden-era AI Diffusion Rule** and
+  **revokes the model-weights controls**: ECCN 4E091 removed from the Commerce
+  Control List, Red Flag 28 removed, the AI Model Weights Foreign Direct
+  Product rule (15 CFR 734.9(l)) removed, and the "Model Weights" definition
+  (772.1) removed.
+- BIS rationale: destination-based/end-use license requirements are "a more
+  effective approach" for model-weight transfer risks.
+- **Net effect: as of 2026-12-10 there are NO federal export controls on model
+  weights — open or closed.** Any future weight controls would require new
+  rulemaking or legislation (TRACE Act H.R. 11301; model-theft bills
+  H.R. 8283/S. 5252 are the legislative vehicles in play).
+- Source: https://www.federalregister.gov/documents/2026-11-19/2026-23529/addressing-remote-access-to-advanced-semiconductors
 
 ## Tracker
 
@@ -54,4 +66,5 @@ enforcement, and authority-mapping analyses.
 | Law Reform Institute authority map | LRI / Lawfare | 2026-08 | Published analysis | lawfaremedia.org (above) |
 | "Anthropic directive" | USG (agency TBD) | TBD | LEAD — unverified | lawfaremedia.org (above) |
 | China draft controls, 40 techs | MOFCOM/MOST | 2026-10-16 | Draft | cnas.org (above) |
-| DeepSeek federal exclusion | DHS | TBD | In force per report | homeland.house.gov (above) |
+| DeepSeek federal exclusion | DHS | July 2026 (public Oct 2026) | In force per report | homeland.house.gov (above) |
+| **Model-weights controls RESCINDED** | BIS | effective 2026-11-19 | Final (IFR); comments due 2027-01-19 | federalregister.gov (above) |
