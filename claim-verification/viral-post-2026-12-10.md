@@ -40,9 +40,34 @@ Evidence against a coordinated plot:
 What is real: a rising restriction current — TRACE Act (KYC), kill-switch
 proposals, PRC-model exclusion orders, and a December 2026 news cycle about
 Chinese open-weight models matching Anthropic's restricted Mythos in UK
-government cyber tests (The Register, The Guardian, SCMP, Dec 9 2026). That
+government cyber tests (The Register, The Guardian, SCMP, Gizmodo, Dec 9 2026). That
 news cycle is plausible fuel for future bills. But "labs and government
 jointly plotting" has no documentary support found as of 2026-12-10.
+
+Counter-evidence from the verified federal sweep (2026-12-10):
+
+- The executive branch moved the opposite way on weights: the BIS Interim
+  Final Rule (effective 2026-11-19) rescinded the model-weights export
+  controls (ECCN 4E091) — no federal weight controls remain, open or closed.
+  https://www.federalregister.gov/documents/2026-11-19/2026-23529/addressing-remote-access-to-advanced-semiconductors
+- H.R. 10152 Sec. 4 (ordered reported by E&C 26-21): bars Commerce from
+  banning, restricting, or making unavailable ANY open AI model — including
+  foreign-adversary ones.
+- H.R. 8283 (ordered reported 43-0, 4/22/2026): sanctions extraction attacks
+  on CLOSED US models only; open weights are outside the definition.
+- The Anthropic directive (VERIFIED 2026-12-10): on 2026-06-12 Commerce
+  required a license for exporting Claude Mythos 5/Fable 5 to any foreign
+  person; Anthropic disabled both models worldwide. This is documented
+  government action on model access — against a CLOSED model. Lawfare's
+  analysis: it "worked... because the government found a reachable developer
+  still in control of its model. Open-weight AI offers no comparable control
+  point." It evidences government reach over hosted models, not a plot
+  against open weights.
+  https://www.anthropic.com/news/fable-mythos-access
+- Harrell testimony (CCP Select Committee, 9/16/2026), verbatim: "There is
+  not currently a U.S. law that clearly authorizes the U.S. government to
+  restrict Americans from simply downloading and using such models."
+  https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate-HarrellP-20260916.pdf
 
 ## Claim 2 — Motive: frontier labs need to suppress open-model competition because of infrastructure debt; "astronomical amounts of debt must be refinanced in 2027"
 

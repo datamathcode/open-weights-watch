@@ -2,6 +2,23 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-10 — Anthropic directive lead VERIFIED (primary sources)
+
+- The export-controls "Anthropic directive" lead is resolved: on 2026-06-12
+  Commerce issued an export control directive requiring a license for the
+  export of Claude Mythos 5 and Fable 5 to any foreign person; Anthropic,
+  unable to verify user nationality in real time, disabled both models
+  worldwide. Legal basis contested (Harvard LR, CSIS). Sources:
+  anthropic.com/news/fable-mythos-access; Bloomberg (Lutnick letter);
+  lawfaremedia.org export-controls analysis (2026-09-29).
+- Filed in `export-controls/index.md` (section + tracker), referenced in
+  `claim-verification/viral-post-2026-12-10.md` counter-evidence, and
+  stakeholder rows updated.
+- Analytical note: this is the clearest documented instance of government
+  leverage over a CLOSED model — and Lawfare's point that no comparable
+  control point exists for open weights. It cuts against the viral post's
+  joint-plot framing while confirming real government reach over hosted access.
+
 ## 2026-12-10 — federal sweep filed (verified, primary sources)
 
 - Full cited federal sweep document filed: `federal-legislation/sweep-2026-12-10.md`

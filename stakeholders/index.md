@@ -20,7 +20,7 @@ battle. Each entry: role, documented position, evidence URL.
 | Brad Smith, Satya Nadella | Microsoft | Restriction (KYC) | Identity verification for AI/cloud | thereader.ai |
 | Lieu, Moran | US Congress | Restriction (kill switch) | H.R. 9917; excludes open weights | lawfaremedia.org |
 | Newsom | California | Restriction (executive) | State kill-switch development EO | gov.ca.gov |
-| Anthropic | Frontier lab | Mixed | Gated Mythos; pause-coordination call; directive recipient (lead) | rand.org; lawfaremedia.org |
+| Anthropic | Frontier lab | Mixed | Gated Mythos; pause-coordination call; Commerce export directive recipient (VERIFIED 2026-06-12) | anthropic.com; rand.org; lawfaremedia.org |
 | KBRA, Moody's | Credit agencies | Structural | 2027 debt/refinancing documentation | businesswire.com; reuters.com |
 
 Baseline built 2026-12-10 from claim-verification research; federal/state

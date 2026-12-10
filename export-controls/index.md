@@ -18,12 +18,29 @@ enforcement, and authority-mapping analyses.
 - Source (Lawfare): https://www.lawfaremedia.org/article/how-export-controls-can-and-cannot-reduce-the-risks-of-open-weight-models
 - Source (white paper PDF): https://lawreforminstitute.org/openweights081726.pdf
 
-### The "Anthropic directive" (lead — details unverified)
+### The "Anthropic directive" — VERIFIED (2026-12-10)
 
-- Lawfare describes a government directive to Anthropic that "worked, whatever
-  its legal merits, because the government found a reachable developer still
-  in control of its model." What the directive required and when: NOT yet
-  verified — watch must confirm against primary sources.
+- **June 12, 2026**: the Commerce Department issued an export control directive
+  informing Anthropic that **a license was required for the export of its
+  Claude Mythos 5 and Fable 5 models to any foreign person**, inside or outside
+  the United States.
+- **Unable to verify each user's nationality in real time, Anthropic disabled
+  both models worldwide for all customers.**
+- The legal basis for treating access to a hosted model as an export is
+  questioned by Harvard Law Review ("Is access to Fable an export?") and CSIS
+  ("What comes next") — but the leverage was real: Anthropic controlled user
+  access and could cut it off if directed.
+- Sources: Anthropic announcement https://www.anthropic.com/news/fable-mythos-access ;
+  Bloomberg (Lutnick letter) https://www.bloomberg.com/news/articles/2026-06-16/read-the-lutnick-letter-that-led-anthropic-to-disable-mythos ;
+  Harvard Law Review https://harvardlawreview.org/blog/2026/06/is-access-to-fable-an-export/ ;
+  CSIS https://www.csis.org/analysis/department-commerce-restricted-access-anthropics-latest-models-what-comes-next
+- **Why this matters for open weights**: Lawfare's central point — the directive
+  "worked... because the government found a reachable developer still in
+  control of its model. Open-weight AI offers no comparable control point: the
+  weights become irretrievable at publication." The directive is the clearest
+  documented instance of government leverage over a CLOSED model, and the
+  clearest argument FOR open-weight resilience — the opposite of the viral
+  post's claim that labs and government are jointly acting against open weights.
 
 ### China MOFCOM/MOST draft export controls (Oct 16 2026)
 
@@ -64,7 +81,7 @@ enforcement, and authority-mapping analyses.
 | Item | Agency | Date | Status | Source |
 |---|---|---|---|---|
 | Law Reform Institute authority map | LRI / Lawfare | 2026-08 | Published analysis | lawfaremedia.org (above) |
-| "Anthropic directive" | USG (agency TBD) | TBD | LEAD — unverified | lawfaremedia.org (above) |
+| **Anthropic directive — VERIFIED**: Commerce license requirement for Claude Mythos 5/Fable 5 exports; models disabled worldwide | Commerce / Anthropic | 2026-06-12 | In force; legal basis contested (Harvard LR, CSIS) | anthropic.com/news/fable-mythos-access; bloomberg.com (Lutnick letter); lawfaremedia.org (above) |
 | China draft controls, 40 techs | MOFCOM/MOST | 2026-10-16 | Draft | cnas.org (above) |
 | DeepSeek federal exclusion | DHS | July 2026 (public Oct 2026) | In force per report | homeland.house.gov (above) |
 | **Model-weights controls RESCINDED** | BIS | effective 2026-11-19 | Final (IFR); comments due 2027-01-19 | federalregister.gov (above) |
