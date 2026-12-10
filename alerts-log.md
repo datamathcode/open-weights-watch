@@ -2,6 +2,54 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-10 — second monitor run (15:00 ET; 29 RSS items; 5 material threads)
+
+29 new items across the 7 queries (platforms feed returned HTTP 429 this tick —
+one of 7 feeds degraded, others fine). Most items were duplicate TRACE Act
+coverage (Yahoo, BigGo, Kingy AI, CASRAI, Superpower Daily, MENAFN, Wisevoter,
+Crypto Briefing, tokenpost, explainx), duplicate PRC-reaction coverage (ET,
+Tasnim, Firstpost, Global Times — MFA reaction already CONFIRMED above), and
+two off-topic NewsCord false positives (NHS flu viruses, Mars Odyssey) that
+matched the trace-act query. Verified and filed:
+
+- **Nvidia/Microsoft open-weight lobbying exposé — CONFIRMED (Politico via
+  obtained transcripts/emails; NPR full article).** Previously unreported
+  9/28/2026 call organized by Nvidia chief lobbyist Bruce Andrews + Microsoft
+  gov-affairs lead Fred Humphries; dozens of lobbyists (Meta, Amazon,
+  Palantir, SpaceX, others) "aimed at staving off new rules on open-weight
+  AI." NPR adds: Nvidia lobbying ~$600K (2024)→~$5M (2025); Banks "$5 million…
+  against my bill" (GAIN AI); Teter "un-American" apology in released
+  testimony; Huang testified House Intel 12/10 (third hearing that month).
+  Filed: federal-legislation (new "Industry lobbying" section), stakeholders
+  (Nvidia row new; Microsoft row updated with dual posture — Nadella publicly
+  backing ID checks the same week via India Today).
+  Sources: politico.com/newsletters/decoded-by-politico/2026/12/10/inside-nvidias-open-weight-lobbying-push-01203611;
+  npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation
+- **GAIN AI "dropped from NDAA" — CONFIRMED for FY2026 (NPR).** Language taken
+  out of the FY2026 NDAA and fizzled; chip-control trio now in the FY2027 NDAA
+  process, Warren fighting to keep all three. Follow-up gap #3 resolved.
+- **H.R. 11301 official title posted — congress.gov, 12/10.** Full bill text
+  STILL absent (CRS summary pending text). Tracker + platform file + gap #1
+  updated.
+- **UK AISI Kimi K3.1 Pro parity finding upgraded to CONFIRMED with primary
+  source (aisi.gov.uk blog, 12/08/2026).** First open-weight model to match
+  Claude Mythos 5 on cyber ranges; no refusals, no jailbreak; ~$42/successful
+  attack; NCSC: closed frontier likely open-weight by 2027. Filed:
+  capability-withholding (section rewritten with ranges detail + primary URL).
+- **SAFE AI Act draft pinned to primary text (sarajacobs.house.gov PDF,
+  released 12/02/2026, 108 pp).** Added section-level mechanics: Sec. 4(a)(3)
+  derived-model clause, $100M/$10M developer thresholds, Sec. 202(g)
+  pre-release evaluations, Sec. 202(g)(2) capability-only limitation, Sec. 703
+  release block, Sec. 704 AG suits. Note: MLQ.ai's framing "would restrict
+  open-weight frontier model releases" is PARTIALLY SUPPORTED — the draft adds
+  capability-based pre-release tests and a findings-letter block, and expressly
+  bars non-capability-based release restrictions; no open-weight ban is written.
+- Not material (no filing): Grafana Labs open-weight observability models +
+  Ideogram 4.6 Dev weights (vendor releases, capability news only); Howl.Link
+  briefing video; therage.co opinion column; NeoTeo summary of the Politico
+  exposé (no facts beyond it); Wedbush/Ergo/price-war reruns.
+- Watch/state untouched beyond the monitor's own writes. No push conflicts.
+
 ## 2026-12-10 — first monitor run (17 RSS items; 5 material)
 
 Monitor baseline run: 17 new items across 7 queries (open-weights, TRACE Act,

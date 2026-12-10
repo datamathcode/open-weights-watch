@@ -8,8 +8,11 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 ### TRACE Act — KYC mandate aimed at distribution platforms
 
 - Bipartisan bill: **H.R. 11301** (119th Congress), introduced 12/09/2026,
-  referred to House Energy & Commerce; official text not yet posted on
-  congress.gov as of 12/10/2026 (GPO delay).
+  referred to House Energy & Commerce; official title posted 12/10/2026 —
+  "To require covered platforms to collect and maintain registration
+  information from users who upload or download certain artificial
+  intelligence models, agents, and tools, and for other purposes" — but full
+  bill text still not posted on congress.gov as of 12/10/2026 15:00 ET (GPO delay).
   https://www.congress.gov/bill/119th-congress/house-bill/11301/all-info
 - Requires platforms "such as Hugging Face and GitHub" to verify and register
   people who upload or download powerful AI models, AI agents, and hacking

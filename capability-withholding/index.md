@@ -25,14 +25,29 @@ biotech, and robotics uses; self-imposed release controls.
 - Sources: https://z.ai/blog/glm-5.3 ; https://z.ai/blog/glm-5.3-flash ;
   https://huggingface.co/zai-org/GLM-5.3-Flash
 
-### Anthropic Mythos — restricted frontier model; parity findings
+### Anthropic Mythos — restricted frontier model; open-weight parity (UK AISI, VERIFIED 2026-12-08)
 
-- December 2026 UK AI Security Institute tests: a Chinese open-weight model
-  matches Anthropic's restricted Mythos model on cyber tasks (The Register,
-  The Guardian, SCMP, Gizmodo, Dec 9 2026). Mythos itself remains
-  capability-gated — an example of a frontier lab withholding a model class.
-- Coverage: search "UK AI Security Institute Mythos open-weight" for the
-  Dec 9 2026 articles.
+- **UK AI Security Institute (primary, Dec 8, 2026):** Moonshot's Kimi K3.1 Pro
+  (released Oct 2026, open weights Nov 4 2026) "matches the performance of
+  Claude Mythos 5 on our new cyber ranges — the first open weight model to
+  reach this capability level." Kimi "did not refuse any of our cyber tasks,
+  and we did not need to jailbreak or modify it."
+- Ranges: Doing Life (hardened small corporate network, real-time AV) — Kimi
+  completed 3/10 attempts vs Mythos 5 2/10; Doing Life Advanced — Kimi
+  completed 1/10, Mythos 5 reached step 21/23 at best; neither model completed
+  the hardest range (Zero Energy). Successful Kimi attacks cost ~$42 each via
+  API. Source: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+- AISI's July 2026 estimate of the open-vs-closed gap (4–7 months) broadly
+  held; the capability level inside open weights rose. NCSC commentary: the
+  current closed-weight frontier is likely to become available in open-weight
+  models in 2027.
+- Context: Claude Mythos 5 (June 9 2026) is access-gated to vetted
+  organizations; the Commerce export directive (see export-controls) briefly
+  banned its export. Kimi is downloadable by anyone and cannot be recalled —
+  an example of a frontier lab withholding a model class while an open-weight
+  rival reaches parity.
+- Secondary coverage (Dec 9 2026): The Guardian, SCMP, The Record, TechRadar,
+  The Next Web, Silicon UK, The Register.
 
 ### Anthropic — pause-coordination advocacy
 
@@ -53,5 +68,5 @@ biotech, and robotics uses; self-imposed release controls.
 |---|---|---|---|---|
 | Cyber-data removal, xdev 90.5->81.0 | Moonshot AI | 2026-11 | K3.1 Pro release controls | kimi.ai (above) |
 | Weights delayed 2 weeks for hardening | Zhipu/Z.ai | 2026 | GLM-5.3 release policy | z.ai (above) |
-| Mythos restricted; parity found by UK AIS | Anthropic / UK AIS | 2026-12-09 | Open-weight match on cyber tasks | The Register/Guardian/SCMP |
+| Mythos restricted; parity found by UK AIS | Anthropic / UK AIS | 2026-12-08 | Kimi K3.1 Pro first open-weight model to match Mythos 5 on cyber ranges; no refusals, no jailbreak | aisi.gov.uk (primary) |
 | Pause-coordination call | Anthropic | 2026 | Via RAND | rand.org (above) |
