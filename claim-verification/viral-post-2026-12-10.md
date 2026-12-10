@@ -136,12 +136,15 @@ https://huggingface.co/zai-org/GLM-5.3-Flash ; https://z.ai/blog/glm-5.3-flash
 **Verdict: CONFIRMED as to activity; needs bill-level confirmation.**
 
 - No enacted law restricting open-weight model distribution found as of
-  2026-12-10. Active vehicles: TRACE Act (introduced), AI Kill Switch Act
+  2026-12-10. Active vehicles: TRACE Act (H.R. 11301, introduced 12/09/2026), AI Kill Switch Act
   (H.R. 9917), DHS DeepSeek exclusion order (executive action, not statute),
   Garbarino–Moolenaar report (oversight, not law). California Newsom executive
   order (Sept 18 2026) directs state work on a frontier-model kill switch —
   executive, not legislative.
-- Federal and state bill-level confirmation: in progress (baseline sweep).
+- Federal and state bill-level confirmation: DONE (baseline sweep 2026-12-10). See
+  `federal-legislation/index.md` and `state-legislation/index.md`. Key addition: Harrell
+  testimony (CCP Select Committee, 9/16/2026) — no US law currently authorizes restricting
+  downloads of open-weight models.
 
 ## Bottom line for David
 

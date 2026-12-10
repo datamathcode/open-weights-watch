@@ -2,6 +2,22 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-10 — baseline legislative sweeps filed
+
+- Federal sweep (119th Congress): 11 bills tracked. Headline: TRACE Act =
+  H.R. 11301 (Gottheimer + Moolenaar, KYC on model platforms, introduced
+  12/09); H.R. 10152 Open-Source AI Leadership Act passed E&C 26-21; H.R. 9917
+  AI Kill Switch Act (Lieu says open weights NOT covered); S. 5471 ASTA first
+  Senate "open weight model" definition. No bill bans non-Chinese open weights.
+- State sweep (all 50 + DC): no state bans open-weight distribution; NY A1342
+  closest KYC analog; CA N-9-26 kill-switch EO; frontier-law cluster with
+  weights hooks (CA SB 53 "deploy" includes making weights available).
+- Claim verification updated with bill numbers and the Harrell legal-gap
+  testimony.
+- Note: first sweep run's output files were deleted in a scratch cleanup
+  mistake; sweeps re-dispatched to persistent ops dir with seeds from the
+  completed run. Deep-verification pass will refine the filed tables.
+
 ## 2026-12-10 — repository created (baseline)
 
 - Created `datamathcode/open-weights-watch` (public) under David's instruction.
