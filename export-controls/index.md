@@ -131,6 +131,32 @@ enforcement, and authority-mapping analyses.
   https://www.scientificamerican.com/article/chinese-ai-models-reveal-clues-pointing-to-restricted-blackwell-chips ;
   https://www.theregister.com/ai-and-ml/2026/11/13/chinese-ai-labs-are-training-models-on-nvidias-blackwell-despite-export-controls-says-ex-openai-engineer/5309891
 
+### Gray-market chip network: Megaspeed ~$12B (WSJ-reported, Nov 2026) — REPORTED (secondary corroboration)
+
+- **Reported (Wall Street Journal investigation, Nov 2026; not independently
+  confirmable — WSJ paywalled):** Singapore-based **Megaspeed** — per Asia
+  Times, the company of Alice Huang, whom WSJ reporting ties to Nvidia CEO
+  Jensen Huang — arranged **nearly US$12 billion** in Nvidia chip orders for
+  Chinese companies over ~15 months, buying complete
+  servers through Nvidia partners for data centers in Malaysia/Indonesia and
+  routing restricted advanced chips toward mainland China. The Information
+  reported a related network moved **~240,000 advanced chips worth ~$7.5B**
+  into China. Megaspeed says Huang left in Aug 2025 and that it conducts
+  lawful business. US response: new rules Nov 16, 2026 to stop Chinese
+  firms receiving advanced chips via Southeast Asia (see BIS remote-access
+  IFR above). House Foreign Affairs licensing data (11/19) shows ~900,000
+  Nvidia/AMD chips approved for Chinese companies Dec 2025–May 2026 (Reuters).
+- **Link to open weights:** this is the supply-side counterpart to the
+  Blackwell checkpoint-forensics entry above — DePue noted some smuggled
+  chips may have been used to train the fingerprinted Chinese models, and
+  that the forensics can only be run because the weights are public.
+- **Verdict basis:** REPORTED, not CONFIRMED — single-primary (WSJ) with
+  secondary corroboration (Asia Times 11/18; Chosun 11/15; AFP; Reuters
+  11/25); no US government determination or charge located as of 2026-12-11.
+- Sources: https://asiatimes.com/2026/11/daigou-the-gray-market-that-moves-nvidias-chips-to-china ;
+  https://www.chosun.com/english/industry-en/2026/11/15/2CLEQHHYTVEXNNBFYI2KAIDEVA ;
+  https://www.reuters.com/world/china/how-china-got-access-nvidias-ai-chips-despite-rules-stop-them-2026-11-25/
+
 ### Policy-impact analysis: Rhodium Group "Winter Is Coming" (2026-12-10)
 
 - Rhodium Group (Ciel Qi, Endeavour Tian): Chinese AI models won global
@@ -192,3 +218,5 @@ enforcement, and authority-mapping analyses.
 | China draft controls — open-weight mechanics (thresholds; automatic licensing for new open-sourcing; public weights excluded) | MOFCOM/MOST | 2026-10-16 (comments closed 2026-11-15) | Draft; interim registration in effect | CSA research note; SCMP (above) |
 | Rhodium Group "Winter Is Coming" — Chinese models' open/cheap/good-enough edge eroding | Rhodium Group (analysis) | 2026-12-10 | Published analysis | rhg.com (above) |
 | CSET "Legal Limitations on the Use of Export Controls for AI Models" — Commerce deference; prerelease licensing recommendation; weights-vs-outputs clarity; internal-model controls likely incentivize secrecy | CSET (Georgetown; Micah Musser) | 2026-12-10 | Published issue brief | cset.georgetown.edu (above) |
+| Megaspeed ~$12B gray-market chip network (WSJ-reported; Alice Huang connection per Asia Times) | WSJ / reporters | 2026-11 | REPORTED — no government determination located | asiatimes.com; chosun.com; reuters.com (above) |
+| CISA/FBI/NSA advisory AA26-251A — industrial-scale distillation by DeepSeek, Moonshot, Alibaba, MiniMax, StepFun, Z.AI | NSA/CISA/FBI (joint) | 2026-09-08 | Published advisory; filed under federal-legislation executive context | cisa.gov (above) |

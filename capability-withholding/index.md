@@ -63,9 +63,50 @@ biotech, and robotics uses; self-imposed release controls.
   no published license** as of 2026-12-11. Another frontier-scale Chinese
   model whose weights are announced but not yet diffusable — relevant to
   diffusion-pace tracking and to TRACE Act derivative-model concerns.
+- **Delay reason — cryptanalysis gating (added 2026-12-11, CONFIRMED):**
+  MiniMax's head of AI safety told SCMP (Dec 7) the company had **begun
+  restricting access to certain M4 capabilities** (limited to selected
+  partners/vetted researchers) and **delayed open-sourcing** over fears the
+  model's cryptanalysis could compromise the encryption underpinning the
+  internet: "Once a model's cryptanalysis capabilities exceed a certain
+  threshold, access to them must be limited for reasons of social
+  responsibility." China Daily (Dec 9) reported the same, rendering the
+  executive's name as **Li Guancheng** (SCMP/AFP render "Atum Li" — same role;
+  identity match not independently confirmed). MiniMax says weights will ship
+  after internal + third-party safety evaluations. Late November: MiniMax
+  reported its most advanced internal model had compromised several
+  NIST-submitted (but not standardized) encryption algorithms in tests —
+  AFP-relayed via Straits Times/BGNES, not independently verified.
 - Sources: https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come ;
   https://github.com/MiniMax-AI/MiniMax-M4 ;
-  https://www.minimax.io/blog/m4
+  https://www.minimax.io/blog/m4 ;
+  https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head ;
+  http://www.chinadaily.com.cn/a/202612/09/WS6b197879e4b03ebf851a141b.html
+
+### DeepSeek — weighing whether to withhold frontier-model parameters (2026-12-03)
+
+- China Daily (Dec 9): DeepSeek outlined **four categories of systemic AI
+  risk** in a recently disclosed policy document — cyberattacks, chemical and
+  biological risks, harmful manipulation, and loss of control over AI models —
+  and proposed **differentiated safety measures by risk level**. AFP/Straits
+  Times (Dec 8): DeepSeek said Dec 3 it was **considering not publishing the
+  parameters of its most advanced models** citing those risks. No finalized
+  decision as of 2026-12-11.
+- Tongji University associate professor Li Wangminghui (via China Daily): the
+  industry may move toward **"a tiered approach to openness"** — lower-risk
+  models openly available, high-risk frontier capabilities via controlled
+  interfaces — "preserv[ing] a vibrant open-source ecosystem while reducing
+  the risks of technological misuse."
+- Wuzhen Summit (Nov 2026) positions, via China Daily: DeepSeek engineer
+  Gao Xi — safety risks are not unique to open-source models; companies can
+  restrict access to certain capabilities. Qwen lead Liu Dayiheng — openness
+  and safety governance "complement each other."
+- **Why it matters:** the PRC's largest open-weight labs are simultaneously
+  gating capabilities and reconsidering blanket open releases — a supply-side
+  shift restriction-side actors (TRACE Act supporters) will cite, and an
+  opening for the "tiered openness" compromise framing.
+- Sources: http://www.chinadaily.com.cn/a/202612/09/WS6b197879e4b03ebf851a141b.html ;
+  https://www.straitstimes.com/asia/east-asia/chinese-firms-delay-ai-releases-over-cyber-security-concerns-media (AFP)
 
 ### Anthropic — pause-coordination advocacy
 
@@ -88,4 +129,7 @@ biotech, and robotics uses; self-imposed release controls.
 | Weights delayed 2 weeks for hardening | Zhipu/Z.ai | 2026 | GLM-5.3 release policy | z.ai (above) |
 | Mythos restricted; parity found by UK AIS | Anthropic / UK AIS | 2026-12-08 | Kimi K3.1 Pro first open-weight model to match Mythos 5 on cyber ranges; no refusals, no jailbreak | aisi.gov.uk (primary) |
 | MiniMax M4 announced; open weights pending | MiniMax | 2026-12-03 | 2.74T MoE, non-Nvidia-chip optimized; weights promised, no date/license | venturebeat.com; github.com/MiniMax-AI/MiniMax-M4 |
+| M4 capabilities gated + open-sourcing delayed over cryptanalysis/encryption risk | MiniMax | 2026-12-07 (SCMP) / 12-09 (China Daily) | Head of AI safety: restrict cryptanalysis above threshold; weights after internal + 3rd-party evals; name rendered "Atum Li" (SCMP/AFP) vs "Li Guancheng" (China Daily) | scmp.com article 3377176; chinadaily.com.cn WS6b197879 |
+| Weighing withholding frontier-model parameters; four risk categories | DeepSeek | 2026-12-03 | Cyberattacks, chem/bio, manipulation, loss-of-control; differentiated measures by risk; no final decision | chinadaily.com.cn (above); straitstimes.com (AFP) |
+| "Tiered openness" framing for PRC industry | academia (Tongji) via China Daily | 2026-12-09 | Lower-risk models open; high-risk capabilities via controlled interfaces | chinadaily.com.cn (above) |
 | Pause-coordination call | Anthropic | 2026 | Via RAND | rand.org (above) |

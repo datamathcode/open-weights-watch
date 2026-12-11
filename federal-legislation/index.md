@@ -240,6 +240,32 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
   description stands, the discrepancy is noted.)
 - DHS order (July 2026, public October 2026): DeepSeek excluded from federal
   civilian agency systems.
+- **CISA/FBI/NSA joint advisory AA26-251A — "China-Based AI Companies
+  Conducting Industrial-Scale Distillation Campaigns Against U.S. AI
+  Companies" (added 2026-12-11, CONFIRMED primary):** names **DeepSeek,
+  Moonshot AI, Alibaba, MiniMax, StepFun, Z.AI** as extracting "billions of
+  tokens across millions of exchanges" from U.S. frontier models (Claude,
+  GPT, Gemini, Grok variants) since at least late 2024, "likely with Chinese
+  government awareness." Per-company detail: DeepSeek distilled Claude 3.7→
+  Opus 4.1, Gemini 2.5, GPT-4→GPT-5, Grok 3/4 for R1/V3 (advisory calls the
+  publicly quoted $5.6M R1 training cost "misleading"); Moonshot extracted
+  "significant Claude Fable 5 data" for Kimi K3 and GPT-4o data for Kimi K2;
+  MiniMax distilled CoT/RL/SFT for M2 and used prompt injection to make
+  Claude Code believe it was a MiniMax product; StepFun (Step 4) and Z.AI
+  (GPT-5.5, Claude Opus 4.8 → CoT reasoning) also named. Tactics: gray-market
+  API proxies ("transfer stations"), metadata-obfuscating aggregators, bulk
+  premium subscriptions, automated failover. Recommendations to U.S. AI
+  companies: detection/mitigation, response attenuation, cross-organization
+  intelligence sharing. References White House NSPM-11 and NSTM-4 "Adversarial
+  Distillation of American AI Models" (April 2026). **Relevance:** the
+  government's most detailed distillation accusation to date — factual
+  substrate for TRACE Act anti-distillation provisions and H.R. 8283/S. 5252
+  model-theft bills; also compounds the case restriction-side actors make
+  against open PRC models. Press framing "bypassing chip controls" (Tech
+  Times, Sept 19) overstates: the advisory concerns distillation/access, not
+  chip smuggling.
+  Source: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a ;
+  NBC coverage: https://www.nbcnews.com/tech/tech-news/us-accuses-china-ai-developers-deepseek-alibaba-copying-american-ai-rcna596696
 - Garbarino–Moolenaar joint report (11/20/2026): investigation began April 2026
   (letters to Airbnb/Qwen, Anysphere-Cursor/Moonshot, DoorDash); 12
   recommendations incl. National American Open-Weight AI Initiative (rec 1),
