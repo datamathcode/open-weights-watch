@@ -33,6 +33,26 @@ consensus, compute-access restrictions, export of training infrastructure.
   generation) — Beijing preparing a more restrictive line for future models.
   https://www.cnas.org/publications/cnas-insights/cnas-insights-a-closing-door-on-open-weights-implications-for-ai-sovereignty
 
+### BRICS open-source AI offer (Xi, New Delhi summit, 2026-09-13) — CONFIRMED
+
+- At the 18th BRICS Summit (New Delhi), Xi Jinping said China will "pioneer the
+  establishment of a BRICS AI open-source community," support cooperation in
+  developing and applying large language models, hold AI seminars and training
+  courses, and build an open AI ecosystem for the bloc's 11 member states;
+  also proposed a BRICS digital-ecosystem cloud platform and an engineer
+  cultivation alliance (CNBC, citing the MFA statement).
+- Tension flagged by analysts: the same period saw MOFCOM weighing tiered
+  export controls on AI models including open weights (filing / security
+  review / possible ban on public release of the most capable; FT/Reuters,
+  Jul 2026, consultations with Alibaba, ByteDance, Zhipu). The Oct 16 draft
+  followed.
+- **Relevance:** a PRC state action positioning open weights as infrastructure
+  for the Global South — the sovereign-AI dimension of the open-weights
+  battle, and counterweight to US restriction pressure.
+- Sources: https://www.cnbc.com/2026/09/13/china-xi-ai-tech-brics.html ;
+  MFA statement (linked therein): https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202609/t20260913_12021300.html ;
+  analysis: https://www.trendingtopics.eu/open-weight-models-from-china-are-set-to-supply-brics-countries-with-ai/
+
 ## Tracker
 
 | Item | Date | Detail | Source |
@@ -40,3 +60,4 @@ consensus, compute-access restrictions, export of training infrastructure.
 | FRI RSI review | 2026-11 | No clear public acceleration; humans supply research judgment | forecastingresearch.org (above) |
 | RAND RSI policy paper | 2026 | Loop not closed end-to-end; near-term policy question | rand.org (above) |
 | China draft export controls | 2026-10-16 | 40 technologies incl. AI malware generation | cnas.org (above) |
+| BRICS open-source AI offer | 2026-09-13 | Xi: China to pioneer a BRICS AI open-source community (11 states) | cnbc.com (above) |

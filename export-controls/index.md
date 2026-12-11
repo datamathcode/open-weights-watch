@@ -50,7 +50,22 @@ enforcement, and authority-mapping analyses.
 - Per CNAS, the draft rules "do not seem to affect China's existing open-weight
   models," but herald a shift toward a regulated, security-oriented approach
   to model releases.
-- Source: https://www.cnas.org/publications/cnas-insights/cnas-insights-a-closing-door-on-open-weights-implications-for-ai-sovereignty
+- **Open-weight mechanics (added 2026-12-10):** model weights/core technology
+  become restricted at ≥10^26 FLOPs training compute, ≥2 trillion parameters,
+  or a global top-10 ranking (any one trigger). Weights already public via
+  open-source release or academic paper are outside the controls;
+  open-sourcing a *new* restricted model falls under "automatic licensing" —
+  MOFCOM: "immediate clearance upon filing." API/app/web/SaaS access does not
+  count as exporting a large model. The comment period on the catalogue
+  additions closed 2026-11-15; an interim pre-export registration requirement
+  is already in effect (Announcement No. 48 of 2026).
+- Analyst impact (Alex Colville, ASPI, via SCMP): compliance requirements
+  could delay or block Chinese labs' revenue-sharing deals with US
+  hyperscalers — deploying a restricted open-weight model on a foreign cloud
+  involves exporting the weights.
+- Sources: https://www.cnas.org/publications/cnas-insights/cnas-insights-a-closing-door-on-open-weights-implications-for-ai-sovereignty ;
+  https://labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2 ;
+  https://scmp.com/tech/big-tech/article/3371247/chinas-proposed-ai-tech-export-bans-may-create-short-term-costs-long-term-gains-analysts
 
 ### DHS DeepSeek exclusion order
 
@@ -87,6 +102,52 @@ enforcement, and authority-mapping analyses.
   H.R. 8283/S. 5252 are the legislative vehicles in play).
 - Source: https://www.federalregister.gov/documents/2026-11-19/2026-23529/addressing-remote-access-to-advanced-semiconductors
 
+### Checkpoint forensics: Blackwell fingerprints in six Chinese models (Unemployment Labs, 2026-11-12) — CONFIRMED report
+
+- **Will DePue** (ex-OpenAI; Unemployment Labs) published a forensic analysis
+  of publicly released model weights: six 2026 models from four Chinese labs —
+  DeepSeek-V4-Flash, DeepSeek-V4-Pro, Kimi K3, Kimi K3.1-Pro, MiniMax-M3,
+  Ling-3.1-flash — contain numerical patterns matching export-restricted
+  Nvidia **Blackwell** GPUs (B200/B300 or GB200/GB300), while the same labs'
+  earlier models (DeepSeek-V3, Kimi K2/K2.5, MiniMax-M2.7, Ling-3.0-flash)
+  match the older Hopper generation.
+- Method: model initialization uses the Philox RNG; the seed + chip layout
+  (streaming-multiprocessor count) determines the initial weights. DePue
+  searched ~6 trillion seed/layout combinations and reproduced the starting
+  values; validated on 24 models whose training hardware was publicly
+  disclosed ("in every case, our method agrees").
+- **Stated limits (author):** the fingerprint cannot prove where the chips
+  were located (possibly rented racks abroad — a loophole the Cloud Security
+  Act aims to close) and is not proof of lawbreaking; no US licenses for
+  Blackwell export to China have been reported. Rough estimate: thousands of
+  chips per model.
+- **Why this matters for open weights**: this is technical, weights-based
+  evidence that export controls on chips did not stop Chinese frontier
+  development — and it is only possible *because* the models are open:
+  the analysis required public weights. Independent coverage: Scientific
+  American; The Register (11/13/2026). No US government action or
+  determination on the report as of 2026-12-10.
+- Sources: https://unemploymentlabs.com/checkpoint-forensics ;
+  https://www.scientificamerican.com/article/chinese-ai-models-reveal-clues-pointing-to-restricted-blackwell-chips ;
+  https://www.theregister.com/ai-and-ml/2026/11/13/chinese-ai-labs-are-training-models-on-nvidias-blackwell-despite-export-controls-says-ex-openai-engineer/5309891
+
+### Policy-impact analysis: Rhodium Group "Winter Is Coming" (2026-12-10)
+
+- Rhodium Group (Ciel Qi, Endeavour Tian): Chinese AI models won global
+  adoption by being **open, cheap, and good enough** — all three advantages
+  now eroding. US rules restricting remote access to advanced compute and
+  tighter anti-distillation safeguards threaten performance; price hikes at
+  home and price cuts by US frontier labs erode cost advantage; financial and
+  regulatory pressure (incl. state-fund/big-tech ownership) is making Chinese
+  models less open. Consolidation is a plausible survival path.
+- Independent corroboration of filed entries: the June 2026 Anthropic
+  Mythos-class suspension ("access to proprietary models can be cut off at
+  any time") and the July 2026 Hugging Face incident (guardrails blocked
+  forensic-analysis requests; an open-weight model completed the
+  investigation) are cited as open-weight resilience examples.
+- Filed here as policy-impact analysis, not a government action.
+- Source: https://rhg.com/research/winter-is-coming-the-diminishing-edge-of-chinese-ai-models/
+
 ## Tracker
 
 | Item | Agency | Date | Status | Source |
@@ -96,3 +157,6 @@ enforcement, and authority-mapping analyses.
 | China draft controls, 40 techs | MOFCOM/MOST | 2026-10-16 | Draft | cnas.org (above) |
 | DeepSeek federal exclusion | DHS | July 2026 (public Oct 2026) | In force per report | homeland.house.gov (above) |
 | **Model-weights controls RESCINDED** | BIS | effective 2026-11-19 | Final (IFR); comments due 2027-01-19 | federalregister.gov (above) |
+| Checkpoint forensics: Blackwell fingerprints in 6 Chinese models (DeepSeek V4, Kimi K3/K3.1-Pro, MiniMax-M3, Ling-3.1-flash) | Unemployment Labs (independent; ex-OpenAI researcher) | 2026-11-12 | Published report; no US government determination as of 2026-12-10 | unemploymentlabs.com/checkpoint-forensics (above) |
+| China draft controls — open-weight mechanics (thresholds; automatic licensing for new open-sourcing; public weights excluded) | MOFCOM/MOST | 2026-10-16 (comments closed 2026-11-15) | Draft; interim registration in effect | CSA research note; SCMP (above) |
+| Rhodium Group "Winter Is Coming" — Chinese models' open/cheap/good-enough edge eroding | Rhodium Group (analysis) | 2026-12-10 | Published analysis | rhg.com (above) |

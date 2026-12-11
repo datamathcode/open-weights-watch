@@ -2,6 +2,57 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-10 — third monitor run (19:00 ET; 14 RSS items; 6 material stories)
+
+14 new items across the 7 queries. No feed failures this tick (the
+platforms-feed 429s in failures.log are earlier ticks). Most items were
+duplicate or off-topic coverage. Verified and filed:
+
+- **Unemployment Labs checkpoint-forensics report — CONFIRMED (primary;
+  research finding, not a government determination).** Will DePue (ex-OpenAI)
+  shows six 2026 Chinese frontier models — DeepSeek-V4-Flash/V4-Pro, Kimi
+  K3/K3.1-Pro, MiniMax-M3, Ling-3.1-flash — carry fingerprints of
+  export-restricted Nvidia Blackwell GPUs, while the same labs' earlier
+  models read Hopper. Method (Philox seed + chip-layout search, ~6 trillion
+  combinations) validated on 24 disclosed-hardware models; author-stated
+  limits: cannot prove chip location or lawbreaking. Monitor coverage:
+  Tekedia + Hardware Busters (11/15); also Scientific American, The Register.
+  Filed: export-controls (section + tracker). Source:
+  unemploymentlabs.com/checkpoint-forensics (11/12/2026).
+- **Rhodium Group "Winter Is Coming" (12/10) — filed as policy-impact
+  analysis.** Chinese models' open/cheap/good-enough edge eroding under US
+  remote-compute rules + anti-distillation safeguards; financial/regulatory
+  pressure reducing openness; consolidation plausible. Corroborates the June
+  2026 Anthropic suspension entry (independent source). Filed:
+  export-controls. Source: rhg.com.
+- **Karp open-weights position — CONFIRMED (Yahoo Finance interview,
+  12/10).** One dominant model "disastrous" for the US; open weights
+  "crucial"; same day as the Palantir×Thinking Machines partnership. Filed:
+  stakeholders (Palantir rows).
+- **Baseten CEO Srivastava position — CONFIRMED (Yahoo Finance, 12/10).**
+  $3B raise at $30B valuation; open weights "a massive part" of the
+  ecosystem; restriction = US cost/control disadvantage. Interview also
+  references new Sen. Cotton legislation — UNVERIFIED lead, not filed.
+  Filed: stakeholders (new row).
+- **China draft export controls — open-weight mechanics enriched.** Already
+  public weights excluded; new open-sourcing = "automatic licensing"
+  (immediate clearance upon filing); thresholds 10^26 FLOPs / 2T params /
+  top-10; comment period closed 11/15; interim registration in effect.
+  Filed: export-controls (existing section updated). Sources: SCMP; CSA
+  research note. Chosun Ilbo item = duplicate coverage, no separate filing.
+- **BRICS open-source AI offer (Xi, 9/13/2026, New Delhi) — CONFIRMED
+  (CNBC + MFA statement).** China to pioneer a BRICS AI open-source community
+  and open AI ecosystem for 11 states; tension with PRC's own tiered-controls
+  deliberations noted. Filed: sovereign-ai-rsi (section + tracker),
+  stakeholders (Xi row).
+- Not material (no filing): Qwen4-35B-A3B release (already anchored in
+  stakeholders/open-weights-side.md); Ergo/The New Stack rerun (baseline);
+  two NewsCord items (trace-act-query false positives: PHP flaws, Melania
+  school visit); Gizmodo kill-switch item (old, 7/23/2026; article no longer
+  reachable; kill-switch legislation already tracked — H.R. 9917 etc.);
+  Hinton "kill switch won't save us" (commentary).
+- Watch/state untouched beyond the monitor's own writes.
+
 ## 2026-12-10 — second monitor run (15:00 ET; 29 RSS items; 5 material threads)
 
 29 new items across the 7 queries (platforms feed returned HTTP 429 this tick —
