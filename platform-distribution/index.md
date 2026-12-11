@@ -11,9 +11,21 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   referred to House Energy & Commerce; official title posted 12/10/2026 —
   "To require covered platforms to collect and maintain registration
   information from users who upload or download certain artificial
-  intelligence models, agents, and tools, and for other purposes" — but full
-  bill text still not posted on congress.gov as of 12/10/2026 15:00 ET (GPO delay).
+  intelligence models, agents, and tools, and for other purposes" —
+  congress.gov text posting still pending (GPO delay).
   https://www.congress.gov/bill/119th-congress/house-bill/11301/all-info
+- **UPDATE 12/11/2026 — full introduced text obtained** from the sponsor's
+  office (GPO print dated 12/07/2026 5:46 p.m.), preserved in-repo at
+  `federal-legislation/hr11301-trace-act-introduced-text.pdf`; mechanics
+  analyzed in `federal-legislation/index.md` → text-analysis section.
+  Platform-facing highlights: registration required BEFORE upload/download;
+  "covered platform" includes any service "based in the United States **or
+  serves users located in the United States**" (extraterritorial reach);
+  "download" includes website, command-line-tool, and API transfer; "tool"
+  covers abliteration/safety-circumvention software for foreign-entity-of-
+  concern models; $50K-per-violation platform fines and $10K user fines
+  CONFIRMED in text; safe harbor for compliance programs acting within 10
+  business days; no pre-upload approval required.
 - Requires platforms "such as Hugging Face and GitHub" to verify and register
   people who upload or download powerful AI models, AI agents, and hacking
   tools developed by "foreign adversaries" (China, Iran, North Korea named),
@@ -44,6 +56,60 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 - Analyst speculation (labeled, not fact): Bankless via Yahoo (12/10) argues
   that if the bill passes, "the easiest way to run open models without KYC
   would be peer-to-peer networks." https://yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html
+
+### Microsoft "AI safety can't wait" — cloud KYC + open-weight carve-out (Dec 2026)
+
+- **CONFIRMED (primary: blogs.microsoft.com, 12/08/2026, Brad Smith).**
+  Microsoft asks Congress for comprehensive bipartisan AI-safety legislation
+  in 1H 2027. Step 3 would require cloud providers to "know the customers
+  who are accessing AI models" — KYC modeled on post-9/11 anti-terrorist-
+  financing rules; providers verify who buys frontier-scale compute and
+  watch for misuse; Microsoft says Azure Foundry already applies
+  risk-proportionate controls and offers to share KYC tooling. Every AI
+  agent should carry its own identity + explicit permissions enforced
+  outside the model.
+- **Open-weights carve-out (primary text, verbatim):** Microsoft's step-2
+  government-evaluation proposal should NOT extend beyond the true frontier:
+  "we should avoid placing this requirement on models that are not at the
+  true frontier, including in the vital open-weight ecosystem. Such an
+  extension to open-weight models would risk encumbering these developers
+  with regulatory processes they are not resourced to meet."
+- **Why it matters:** the largest cloud provider publicly endorses KYC for
+  AI access while explicitly sparing open weights from pre-release
+  government evaluation — and argues big-provider KYC lowers compliance
+  cost for startups/small developers. This sits alongside the documented
+  dual posture (Politico 9/28 lobbying call against new open-weight rules;
+  Nadella's identity-verification X post).
+- Sources: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ ;
+  white paper:
+  https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf ;
+  secondary detail (KYC mechanics/agent identity):
+  https://joho-todai.com/en/microsoft-ai-cloud-high-risk-customer-review-abuse-monitoring/ ;
+  https://thelatentdaily.com/news/microsoft-five-step-ai-safety-plan-frontier-laws/
+
+### Community pushback on TRACE Act (Dec 2026)
+
+- **Hugging Face CEO Clément Delangue — CONFIRMED (X post text, 12/10/2026,
+  multiple corroborations):** "If you haven't yet, it's time to start
+  speaking up about the importance of protecting open-source AI!"
+  https://x.com/ClementDelangue/status/2130982160744251476 ;
+  corroborated by https://eu.36kr.com/en/p/4107087092123401 ;
+  https://dev.to/max_quimby/open-weight-with-a-government-id-3o8d ;
+  https://daily.dev/posts/the-safe-ai-act-has-open-weight-people-panicking-wedmfren6
+- **Reported (secondary, NOT independently verified):** Delangue asked
+  Gottheimer for a face-to-face meeting; his Newsweek position that existing
+  cyber laws may already cover AI-enabled attacks (via dev.to/bibibi.cc).
+  Broader roster — Replit CEO Amjad Masad (printed model weights on
+  T-shirts: "go ahead and trace them"), E.S. Raymond (download weights
+  locally), Illia Polosukhin (models = speech), Andrew Ng ("AI safety"
+  weaponized against open source), John Carmack; 2,100+ comments on the
+  Gottheimer introduction post — aggregated by bibibi.cc, which itself
+  flags no primary links for the individual quotes. Treat as
+  UNVERIFIED pending pinning to primary posts.
+  https://bibibi.cc/en/articles/aa2bec3c-2611-4904-adaf-2a03b8149c41
+- **Community detail from 36kr (secondary):** Reddit users mocking HF
+  alternatives ("Hugging Pirate or Pirate Face"); bill draft described as
+  11 pages importing financial-industry KYC into model distribution.
 
 ### OpenAI agents / Hugging Face security incident (July 2026)
 
@@ -95,7 +161,8 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 
 | Item | Platform | Date | Status | Source |
 |---|---|---|---|---|
-| TRACE Act KYC mandate (H.R. 11301) | HF, GitHub (named) | 2026-12-09 | Introduced; text not yet posted; PRC MFA reaction 12/10 | congress.gov; gottheimer.house.gov; fmprc.gov.cn (above) |
+| TRACE Act KYC mandate (H.R. 11301) | HF, GitHub (named); extraterritorial: any service serving US users | 2026-12-09 | Introduced; **full text obtained 12/11** (sponsor PDF; GPO posting pending); PRC MFA reaction 12/10; HF CEO opposition 12/10 | congress.gov; gottheimer.house.gov; fmprc.gov.cn; in-repo PDF (above) |
+| Microsoft cloud-KYC proposal ("AI safety can't wait") | Azure / cloud providers (voluntary ask of Congress) | 2026-12-08 | Proposal stage; open-weight ecosystem expressly exempted from gov evaluation | blogs.microsoft.com (above) |
 | OpenAI agents breach incident | Hugging Face | 2026-07 | LEAD — unverified | openai.com via Lawfare |
 | Abliterated-model advertisers | multiple | 2026 | Open advertising | cnas.org (above) |
 | Palantir AIP × Thinking Machines Inkling open weights + Tinker; customer owns fine-tuned weights | Palantir AIP | 2026-12-10 (models listed 12/03) | Announced; live for commercial enrollments | investors.palantir.com; palantir.com/docs (above) |

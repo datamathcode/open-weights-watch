@@ -53,6 +53,30 @@ consensus, compute-access restrictions, export of training infrastructure.
   MFA statement (linked therein): https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202609/t20260913_12021300.html ;
   analysis: https://www.trendingtopics.eu/open-weight-models-from-china-are-set-to-supply-brics-countries-with-ai/
 
+### Legislative RSI proposals + lab self-pacing (Dec 2026)
+
+- **Amodei speed-limit principle (11/30 essay; reaffirmed 12/07 X post)** —
+  CONFIRMED (primary essay). Anthropic backs a legally mandated 60–90 day
+  waiting period after training a frontier-advancing model before it may be
+  used for capabilities R&D on successor models (exceptions for narrowly
+  scoped safety work), to prevent full recursive self-improvement.
+  Anthropic is voluntarily testing a 14-day wait and delayed its next
+  model's pretraining from November to January (≥6 weeks).
+  https://darioamodei.com/post/we-must-pace-the-frontier-part-2 ;
+  https://thenewstack.io/amodei-frontier-ai-legislation
+- **Microsoft "AI safety can't wait" (12/08/2026)** — calls autonomous
+  recursive self-improvement at the frontier of model training ("AI drives
+  successive rounds of building more capable AI systems without meaningful
+  human primacy or oversight") something that "needs to be put off limits"
+  for private parties; warns frontier labs are approaching automatic
+  self-improvement and that agents are beginning to coordinate and
+  communicate in "neuralese."
+  https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+- Relevance: two of the largest closed-lab voices now want RSI governance
+  written into law — a restriction-side current that does NOT name open
+  weights as the target (Microsoft expressly exempts "the vital open-weight
+  ecosystem" from its government-evaluation proposal).
+
 ## Tracker
 
 | Item | Date | Detail | Source |

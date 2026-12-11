@@ -2,6 +2,98 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-11 — fourth monitor run (07:00 ET; 19 RSS items; 5 material threads)
+
+19 new items across the 7 queries. No feed failures this tick. Most items
+were duplicate TRACE Act coverage or off-topic false positives. Verified and
+filed:
+
+- **H.R. 11301 TRACE Act full introduced text obtained — CONFIRMED
+  (primary).** congress.gov still shows "text has not been received" (GPO
+  delay), but Gottheimer's 12/09 press release links the introduced-text
+  PDF (GPO print dated 12/07/2026 5:46 p.m.); downloaded, read, and
+  preserved in-repo as
+  `federal-legislation/hr11301-trace-act-introduced-text.pdf` (sha256
+  a00719b9…fd3823). Resolves follow-up gap #1. Key mechanics from the text:
+  origin-targeted coverage gate (foreign entity of concern per 42 U.S.C.
+  18741(a), verified via Cornell LII: FTO / SDN / covered-nation-government /
+  espionage-allegation / detrimental-conduct prongs); "derived from" covers
+  fine-tuning, distilling, merging, quantizing, or otherwise modifying
+  weights; parameter counting "as combined with any adapter, merger, or
+  other modification"; covered platform = US-based OR serves US users
+  (extraterritorial); "download" includes CLI/API transfer; "tool" covers
+  abliteration/safety-circumvention software; $50K platform / $10K user
+  fines CONFIRMED in text; safe harbor with 10-business-day action;
+  data-protection rules (no sale, no ad targeting, no AI-training use,
+  2-year deletion, 30-day breach notice); rules of construction bar
+  pre-upload approval and denial to compliant users; Commerce rulemaking +
+  threshold-setting due within 1 year, updated at least annually.
+  Watch-item answer: the Commerce threshold prong is NOT origin-neutral —
+  it sits inside the foreign-entity gate. Remaining text-watch items:
+  threshold rulemaking, designations, amendments before markup.
+  Filed: federal-legislation (text-analysis section + tracker + crux +
+  gap #1 resolved), platform-distribution (TRACE section + tracker).
+- **Microsoft "AI safety can't wait" (12/08/2026, Brad Smith) — CONFIRMED
+  (primary blog + white paper).** Five-step ask of Congress for 1H 2027:
+  legal limits on most dangerous capabilities (incl. encryption-breaking AI
+  off-limits to private parties), government frontier-model evaluations with
+  halt/delay authority, cloud-provider KYC ("know the customers who are
+  accessing AI models"), resilience + mandatory critical-incident reporting,
+  international collaboration (ICAO/FATF models). Open-weights carve-out
+  verified in primary text: "we should avoid placing this requirement on
+  models that are not at the true frontier, including in the vital
+  open-weight ecosystem." Also calls autonomous RSI at the frontier "off
+  limits" and praises the White House Super Intelligence Task Force, UK
+  AISI, and the administration's informal intervention in the "Mythos and
+  Fable releases." Sharpens the Microsoft dual-posture note: public plan
+  regulates closed frontier + cloud KYC while exempting open weights from
+  evaluation — same week its gov-affairs lead co-organized the 9/28 call
+  against new open-weight rules. Filed: federal-legislation (industry
+  lobbying), platform-distribution (new section + tracker), stakeholders
+  (Microsoft row), sovereign-ai-rsi (RSI "off limits" quote).
+- **Amodei 12/07 leaked-bill admission + speed-limit commitment —
+  CONFIRMED (X post; The New Stack; underlying 11/30 essay pulled as
+  primary).** Leaked draft "was too broad on preemption"; "I didn't
+  actually read it myself"; mistakes "all ultimately my fault." Backs the
+  five principles of "We Must Pace the Frontier, Part 2": risk assessments,
+  mandatory testing/auditing with government block authority, embedded
+  evaluators, RSI speed limits (60–90 day post-training waiting period),
+  pacing the frontier — with federal rules "primarily a floor rather than a
+  ceiling." Anthropic voluntarily testing a 14-day wait; next-model
+  pretraining delayed November→January (≥6 weeks). Filed:
+  federal-legislation (industry lobbying), stakeholders (Anthropic row),
+  sovereign-ai-rsi (new section + tracker).
+- **Hugging Face CEO Delangue opposition (12/10) — CONFIRMED (X post text,
+  multiple corroborations).** "If you haven't yet, it's time to start
+  speaking up about the importance of protecting open-source AI!" Corroborated
+  by 36kr (EN+ZH), dev.to, daily.dev; bibibi.cc reports he asked Gottheimer
+  for a face-to-face (secondary). Broader Silicon Valley pushback roster
+  (Masad T-shirts, E.S. Raymond, Polosukhin, Ng, Carmack; 2,100+ comments
+  on the introduction post) = SECONDARY AGGREGATION via bibibi.cc —
+  individual quotes labeled unverified pending pinning to primary posts.
+  Filed: platform-distribution (new section), stakeholders (HF row).
+- **Gene Munster (Deepwater) anti-restriction position (12/10) — CONFIRMED
+  (Benzinga + Wisevoter citing X post).** "Keeping open weights available
+  gives more founders a chance to build…"; open-model adoption favors Nvidia
+  processors over custom chips. Filed: stakeholders (structural row +
+  index).
+- Not material (no filing): ET "China says US bill… suppress other
+  countries" (duplicate of the already-filed PRC MFA reaction; the AFP
+  wording discrepancy is already noted in federal-legislation); NewsCord
+  items (Pope Leo lung-cancer doctors; Sanders/Bannon assembly — trace-act
+  query false positives); Vitalik formal-verification (off-topic);
+  Decode39 robots/dual-use (old 7/30 commentary); Katie Couric + KOMO
+  kill-switch items (old 7–8/2026; kill-switch legislation already tracked
+  — H.R. 9917 etc.); Holland & Knight NY chatbot-liability (old 3/2026;
+  consumer-safety bill, no open-weights nexus; state sweep stands); WIRED
+  Anthropic-states (old 7/2026; context subsumed by the Amodei filing);
+  NewsBytes/TOKENPOST/Dealroom TRACE duplicates (no facts beyond Semafor +
+  press release, both already filed); Moomoo trading-app + NIBSS Nigeria
+  (KYC-query false positives); Bulletin of India (secondary aggregation of
+  text details — moot, primary text in hand; its "27 of 50 trending HF
+  models China-based" count not independently verified).
+- Watch/state untouched beyond the monitor's own writes.
+
 ## 2026-12-10 — third monitor run (19:00 ET; 14 RSS items; 6 material stories)
 
 14 new items across the 7 queries. No feed failures this tick (the

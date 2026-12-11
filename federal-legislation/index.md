@@ -20,8 +20,15 @@ on model weights, open or closed**.
 
 The forward risk lives in three delegated/derived vectors:
 
-1. **H.R. 11301 TRACE Act** — Commerce-set size/capability threshold prong
-   (text not yet posted; origin-neutrality is the watch item).
+1. **H.R. 11301 TRACE Act** — full introduced text obtained 12/11/2026 via
+   the sponsor's office (congress.gov GPO posting still pending); preserved
+   in-repo as [hr11301-trace-act-introduced-text.pdf](hr11301-trace-act-introduced-text.pdf).
+   The coverage gate is origin-targeted — a foreign-entity-of-concern nexus
+   or a covered-use declaration — not a neutral size threshold on all models.
+   The open-weights vectors are the derivative-model clause (fine-tuned /
+   distilled / merged / quantized weights) and parameter counting "as
+   combined with any adapter, merger, or other modification." See the
+   text-analysis section below.
 2. **H.R. 9917 AI Kill Switch Act** — DHS defines "covered technology";
    weights-availability is an explicit rulemaking factor; $2M/$20M per day.
 3. **FRONTIER/SAFE AI compute-and-derivation counting** — the SAFE AI Act
@@ -38,7 +45,7 @@ proposes a National American Open-Weight AI Initiative.
 
 | Bill | Short title | Sponsor | Scope | Status | Open-weights effect |
 |---|---|---|---|---|---|
-| H.R. 11301 | TRACE Act | Gottheimer (D-NJ) + Moolenaar (R-MI) | Mixed: adversarial-origin + Commerce threshold prong | Introduced 12/09/2026; referred E&C; **official title now posted 12/10** ("To require covered platforms to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools"); **bill text STILL not posted** (congress.gov shows CRS summary pending text) | KYC registration for uploads/downloads on platforms (HF, GitHub named in press); $50K/$10K fines (secondary, pending text) |
+| H.R. 11301 | TRACE Act | Gottheimer (D-NJ) + Moolenaar (R-MI) | FOREIGN-targeted: foreign-entity-of-concern gate + derivative clause + covered-use declaration | Introduced 12/09/2026; referred E&C; official title posted 12/10; **full introduced text obtained 12/11** from sponsor's office (GPO print 12/07; congress.gov posting pending) — see text-analysis section | KYC registration for uploads/downloads on platforms (HF, GitHub named in press); $50K/$10K fines CONFIRMED in text; US-origin models covered only via derivation or covered-use declaration |
 | H.R. 10152 | Open-Source AI Leadership Act | Evans (R-CO) | FOREIGN-targeted + pro-US-open | **Ordered reported by E&C 26-21 (9/16/2026)**; CBO score 12/1/2026 | Commerce risk assessments of China/Iran/NK/Russia open models; **Sec. 4 bars banning/restricting any open model** |
 | H.R. 9917 | AI Kill Switch Act | Lieu (D-CA) + Moran (R-TX); 15 cosponsors | GENERAL via DHS rulemaking | Introduced 7/23/2026; Homeland subcommittee | Shutdown capability; weights-availability a rulemaking factor; personal/academic/non-commercial exemption; "open-weight" never appears in text |
 | S. 5471 | AI Systems Transparency Act | Coons + Britt/Schatz/Lankford | GENERAL (transparency) | Introduced 9/23/2026; Senate Commerce | First Senate definition of "open weight model"; FTC disclosure duties at ≥1M US monthly users (≥100K if minors) |
@@ -52,6 +59,118 @@ proposes a National American Open-Weight AI Initiative.
 | H.R. 5388 | American AI Leadership and Uniformity Act | Baumgartner (R-WA) | ANTI-RESTRICTION | Introduced 9/16/2025; 12 committees | 5-year moratorium preempting state AI model restrictions in interstate commerce |
 | H.R. 7757 | KIDS Act | Guthrie (R-KY) | Indirect | **Passed House 267-117 (6/29/2026)**; Senate 7/13/2026 | Child safety; conflict-only preemption; only AI-adjacent preemption vehicle to pass a chamber |
 | (draft) | SAFE AI Act | Jacobs (D-CA) + Maloy (R-UT) + Beyer (D-VA) | GENERAL via **derived-model clause** | Discussion draft released **12/02/2026** (108 pp, no bill number, NOT introduced; targets 120th Congress). Primary text: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf ; press: https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319 | Frontier = ≥10^26 FLOP training (Sec. 4(a)(1)) or capability criteria; **derived models (fine-tuned/distilled/quantized/pruned/merged) are themselves frontier models**, rebuttable (Sec. 4(a)(3)); covered developer ≥$100M training spend (4(b)(1)), derived-model developer ≥$10M (4(b)(4)); Sec. 202(g): pre-release evaluations must test capability *after reasonably foreseeable modification*; **Sec. 202(g)(2) bars any release restriction not capability-based**; Sec. 703 blocks irreversible weight release while a CAISI findings letter is open; Sec. 704 allows AG suits to block deployment |
+
+## H.R. 11301 TRACE Act — introduced-text analysis (added 2026-12-11)
+
+Primary text obtained 12/11/2026 from the sponsor's press release ("See bill
+text here"): https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf
+(GPO print stamp: "g:\V\H\120726\H120726.031.xml (1093445|10) December 7,
+2026 (5:46 p.m.)"). Preserved in-repo:
+[hr11301-trace-act-introduced-text.pdf](hr11301-trace-act-introduced-text.pdf)
+(sha256 a00719b9d3c3caf16ff66770c9227c9bf43823e35cd181d0a777e4ac31fd3823).
+congress.gov text page still shows "text has not been received" as of
+12/11 (GPO posting delay). **CONFIRMED — primary.**
+
+### Coverage gate is origin-targeted, not origin-neutral
+
+"Covered model" (Sec. 2(f)(5)) = a foundation model, AI agent, or tool that:
+
+- **(A)** is developed or provided by a **foreign entity of concern**, OR is
+  **derived from** a foundation model developed/provided by a foreign entity
+  of concern; AND
+- **(B)** for foundation models only: total parameter count at/above the
+  level Commerce sets — counted **"as combined with any adapter, merger, or
+  other modification"**; OR designated by Commerce at any time; OR the
+  uploader declares it was trained/tuned/marketed for a **covered use**
+  (offensive cyber operation or CBRN weapon development).
+
+"Foreign entity of concern" takes its meaning from 42 U.S.C. 18741(a)
+(Surface Transportation Reauthorization Act of 2021 § 40207(a)) — verified
+via Cornell LII
+(https://www.law.cornell.edu/uscode/text/42/18741): FTO-designated entities,
+SDN-listed parties, entities owned/controlled by/subject to jurisdiction of
+a "covered nation" government (10 U.S.C. 2533c(d)), entities AG-alleged to
+be involved in espionage/export-control/IED offenses, and entities
+determined by the Secretary to engage in conduct detrimental to U.S.
+national security. **Practical read: a US-origin open-weight model is
+outside coverage unless it is derived from a foreign-entity-of-concern
+model or declared for a covered use.** The watch item "is the Commerce
+threshold prong origin-neutral?" is answered: no — the threshold sits
+inside the foreign-entity gate.
+
+### Derivative clause is the real open-weights vector
+
+"Derived from" (Sec. 2(f)(8)) = "anything created by **fine-tuning,
+distilling, merging, quantizing, or otherwise modifying** the weights" of a
+covered foundation model. Combined with adapter/merger-inclusive parameter
+counting, third-party fine-tunes and quantizations of a covered PRC model
+inherit coverage — a GGUF quant of a covered model is itself covered.
+
+### Platform scope is extraterritorial
+
+"Covered platform" (Sec. 2(f)(6)) = any online service that hosts or
+distributes a covered model for download by the public or account holders
+and is **based in the United States OR serves users located in the United
+States**. "Download" (Sec. 2(f)(9)) includes transfer "through a website,
+command-line tool, or application programming interface."
+
+### Registration data (Sec. 2(a)) — collected BEFORE upload/download
+
+- Downloaders: name, country, affiliation, verified email + phone, payment
+  info (if applicable).
+- Individual uploaders: government ID. Organization uploaders: formation
+  documents, EIN, beneficial-owner identity verification.
+- Every transfer logged: date, time, IP address, model identity
+  (Sec. 2(f)(13)).
+
+### Privacy protections (Sec. 2(b)) — real but narrow
+
+Purpose limitation (compliance only); no sale/license/rent/trade/transfer
+(incl. data brokers); prohibited uses: targeted advertising, profiling
+beyond compliance, **training or improving AI models**; data minimization;
+encryption + NIST-consistent safeguards; deletion 2 years after last account
+access; disclosure only via warrant/court order/subpoena, contracted service
+providers, or to the user; 30-day breach notification to users + Commerce.
+
+### Fines + safe harbor (Sec. 2(d))
+
+- Platforms: up to **$50,000 per violation**. Users knowingly giving false
+  information: up to **$10,000 per violation** (both now CONFIRMED in text,
+  previously secondary-only via Semafor).
+- Safe harbor: platform not liable for user false information / unidentified
+  covered model if it (A) maintains a written compliance program per Commerce
+  rules, (B) requires registration for each covered model, (C) within 10
+  business days of a user report or actual knowledge (incl. model card /
+  repository description clearly indicating coverage) gates the model behind
+  registration or removes it, (D) relied in good faith on user information.
+
+### Rules of construction (Sec. 2(e)) — limits on the bill
+
+Nothing authorizes (1) denying access to a compliant user; (2) requiring
+registration for non-covered models; (3) requiring platforms or Commerce to
+**review or approve a model before upload**. This is registration/trace, not
+pre-release approval — consistent with the SAFE AI Act's separate
+release-block vector.
+
+### Implementation clock
+
+Commerce (via the Office of Information and Communications Technology and
+Services) must issue rules + total-parameter thresholds within **1 year of
+enactment**, updated at least annually; may designate covered models at any
+time. AI-agent definition (Sec. 2(f)(2)) covers autonomous software systems
+with minimal human interaction. "Tool" (Sec. 2(f)(15)) covers software/
+datasets designed to enable a covered use OR to **"remove, disable, or
+circumvent the safety training or safeguards"** of a foreign-entity-of-
+concern model — i.e., abliteration tooling is expressly in scope.
+
+### Text-watch items (next sweep)
+
+1. Commerce threshold rulemaking (1-year clock) — which parameter level, and
+   whether designations reach US-origin models.
+2. Amendments before markup (text is the 12/07 introduced version).
+3. congress.gov GPO posting + CRS summary.
+4. Whether "serves users located in the United States" is enforced against
+   foreign hosts (no extraterritorial-enforcement mechanism in text).
 
 ## Name-collision warning: "TRACE Act" — FOUR unrelated vehicles
 
@@ -133,6 +252,45 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
   stance "un-American." Jensen Huang testified in a classified closed-door House
   Intelligence hearing 12/10/2026 — his third hearing that month.
   Source: https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation
+- **Microsoft "AI safety can't wait" five-step plan (12/08/2026) —
+  CONFIRMED (primary: blogs.microsoft.com + white paper).** Brad Smith asks
+  Congress for comprehensive bipartisan AI-safety legislation in 1H 2027:
+  (1) legal limits on most dangerous capabilities (encryption-breaking AI
+  off-limits to private parties); (2) government evaluations of advanced
+  frontier models with explicit halt/delay authority; (3) **cloud KYC** —
+  "requiring that cloud service providers know the customers who are
+  accessing AI models"; (4) societal resilience + mandatory critical-incident
+  reporting; (5) international collaboration (ICAO/FATF models).
+  **Open-weights carve-out, primary text:** "we should avoid placing this
+  requirement on models that are not at the true frontier, including in the
+  vital open-weight ecosystem. Such an extension to open-weight models would
+  risk encumbering these developers with regulatory processes they are not
+  resourced to meet." Also calls autonomous recursive self-improvement at
+  the frontier "off limits" for private parties and praises the White House
+  Super Intelligence Task Force, UK AISI, and the administration's informal
+  intervention in the "Mythos and Fable releases." Sharpens the dual-posture
+  note below: Microsoft's public plan would regulate the closed frontier and
+  impose cloud KYC while expressly sparing open weights from government
+  evaluation — the same week Politico documented its gov-affairs lead
+  co-organizing the 9/28 call against new open-weight rules.
+  Source: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ ;
+  white paper:
+  https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf
+- **Amodei leaked-bill admission + speed-limit commitment (12/07/2026) —
+  CONFIRMED (X post; The New Stack; essay pulled as primary).** Dario Amodei
+  took blame for Anthropic's leaked federal draft (Politico, 10/16/2026):
+  "the text was too broad on preemption"; "I didn't actually read it
+  myself"; mistakes "all ultimately my fault." Committed Anthropic to the
+  five principles of "We Must Pace the Frontier, Part 2" (11/30/2026): risk
+  assessments, mandatory testing/auditing with government block authority,
+  embedded evaluators, **RSI speed limits** (60–90 day post-training waiting
+  period before a frontier model may be used for capabilities R&D), pacing
+  the frontier — with federal rules "primarily a floor rather than a
+  ceiling" on state law. Anthropic voluntarily testing a 14-day wait; next
+  model's pretraining delayed November→January (≥6 weeks).
+  Sources: https://x.com/DarioAmodei/status/2129813875638100084 ;
+  https://thenewstack.io/amodei-frontier-ai-legislation ;
+  https://darioamodei.com/post/we-must-pace-the-frontier-part-2
 - **Counter-signal — Microsoft's dual posture.** The same week Politico
   documented Microsoft leading an anti-new-rules coalition call, India Today
   reported Nadella publicly urging identity verification for AI users (X post),
@@ -144,12 +302,18 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
 
 ## Follow-up gaps (next sweep)
 
-1. H.R. 11301 official text (GPO delay; title posted 12/10/2026 but full text
-   STILL absent as of 12/10 15:00 ET) — covered-model definition, threshold
-   origin-neutrality, fines, US-open-model exemptions.
+1. ~~H.R. 11301 official text~~ — RESOLVED 12/11/2026: introduced text
+   obtained from sponsor's office and analyzed (see text-analysis section);
+   congress.gov GPO posting + CRS summary still pending.
 2. H.R. 9925 full text — express open-weight inclusion/exclusion.
 3. ~~GAIN AI "dropped from NDAA"~~ — RESOLVED 12/10/2026: NPR confirms GAIN AI
    language was taken out of the FY2026 NDAA; watch the FY2027 NDAA chip trio.
 4. S. 765 Senate companion; SST/Kratsios hearing 1/14/2026; KIDS Act sponsor
    line; Senate companions to H.R. 11301/H.R. 9917; OBBBA strip roll call
    (363, 99-1); CBO score dollars for H.R. 10152 (cbo.gov 62943).
+5. H.R. 11301 follow-ons: Commerce threshold rulemaking (1-year clock),
+   designations, amendments before markup; enforcement reach over foreign
+   hosts "serving users located in the United States."
+6. Silicon Valley pushback roster (Delangue confirmed; Masad, Raymond,
+   Polosukhin, Ng, Carmack quotes) — pin to primary posts before filing as
+   confirmed.
