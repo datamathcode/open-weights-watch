@@ -148,6 +148,37 @@ enforcement, and authority-mapping analyses.
 - Filed here as policy-impact analysis, not a government action.
 - Source: https://rhg.com/research/winter-is-coming-the-diminishing-edge-of-chinese-ai-models/
 
+### CSET: "Legal Limitations on the Use of Export Controls for AI Models" (2026-12-10) — CONFIRMED (primary)
+
+- **Micah R. Musser, CSET (Georgetown), issue brief, December 2026.** Examines
+  whether export controls can restrict distribution of AI model weights and
+  outputs, and the legal limits on controlling model assets.
+- Central conclusions: (1) Commerce receives "enormous deference" in
+  administering export controls — courts are likely to defer to Commerce's
+  interpretation of its own authority; (2) courts may intervene only in narrow
+  circumstances (a control motivated solely to punish a particular AI company
+  or restrict speechlike content); (3) recommends Congress enact a
+  comprehensive **prerelease licensing regime** for advanced AI models;
+  (4) future controls must carefully distinguish **weights from outputs** —
+  current ambiguity significantly undermines effectiveness; (5) export
+  controls are NOT an adequate tool for unreleased models — activity-based
+  shutdown authority is "difficult to calibrate and likely to incentivize
+  greater secrecy."
+- Builds on the June 12 2026 Commerce directive to Anthropic (above): if a
+  license can be required for foreign-national internal access, a license can
+  also be refused — a possible route to blocking operation of internal models.
+  Press framing ("Commerce could shut down internal AI models") overstates
+  CSET's own conclusion of a legally constrained possibility, not settled
+  authority (EconoTimes; TokenPost).
+- Companion Lawfare analysis by the same author: "Export Controls Already Give
+  the Government AI Shutdown Powers" — ECRA activity-based controls lack a
+  foreign-nexus requirement and the regime is broadly insulated from APA
+  review; using them against internal models would be unprecedented.
+- Sources: https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models ;
+  PDF: https://cset.georgetown.edu/wp-content/uploads/CSET-Legal-Limitations-on-the-Use-of-Export-Controls-for-AI-Models.pdf ;
+  Lawfare: https://www.lawfaremedia.org/article/export-controls-already-give-the-government-ai-shutdown-powers ;
+  TokenPost: https://www.tokenpost.com/news/regulation/72736
+
 ## Tracker
 
 | Item | Agency | Date | Status | Source |
@@ -160,3 +191,4 @@ enforcement, and authority-mapping analyses.
 | Checkpoint forensics: Blackwell fingerprints in 6 Chinese models (DeepSeek V4, Kimi K3/K3.1-Pro, MiniMax-M3, Ling-3.1-flash) | Unemployment Labs (independent; ex-OpenAI researcher) | 2026-11-12 | Published report; no US government determination as of 2026-12-10 | unemploymentlabs.com/checkpoint-forensics (above) |
 | China draft controls — open-weight mechanics (thresholds; automatic licensing for new open-sourcing; public weights excluded) | MOFCOM/MOST | 2026-10-16 (comments closed 2026-11-15) | Draft; interim registration in effect | CSA research note; SCMP (above) |
 | Rhodium Group "Winter Is Coming" — Chinese models' open/cheap/good-enough edge eroding | Rhodium Group (analysis) | 2026-12-10 | Published analysis | rhg.com (above) |
+| CSET "Legal Limitations on the Use of Export Controls for AI Models" — Commerce deference; prerelease licensing recommendation; weights-vs-outputs clarity; internal-model controls likely incentivize secrecy | CSET (Georgetown; Micah Musser) | 2026-12-10 | Published issue brief | cset.georgetown.edu (above) |

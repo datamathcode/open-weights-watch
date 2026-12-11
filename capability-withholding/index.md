@@ -49,6 +49,24 @@ biotech, and robotics uses; self-imposed release controls.
 - Secondary coverage (Dec 9 2026): The Guardian, SCMP, The Record, TechRadar,
   The Next Web, Silicon UK, The Register.
 
+### MiniMax M4 — frontier MoE, open weights promised but PENDING (2026-12-03)
+
+- Shanghai-based MiniMax unveiled **M4**: a 2.74-trillion-parameter MoE
+  "optimized for non-Nvidia chips," with a 78-page technical report on
+  GitHub. VentureBeat: sweeps open-weight benchmarks in institutional
+  finance, analog circuit design, and desktop computer use, at roughly
+  1/3–1/12 the per-output-token cost of leading Western APIs ($0.80 in /
+  $3.10 out per 1M; 1M context). The technical report claims top open-weight
+  scores on 27 of 30 evaluations (via ModelDex summary of the report).
+- **Release state:** paid API + coding subscriptions only for now; the
+  open-weights license is promised ("Open (Pending)") with **no firm date and
+  no published license** as of 2026-12-11. Another frontier-scale Chinese
+  model whose weights are announced but not yet diffusable — relevant to
+  diffusion-pace tracking and to TRACE Act derivative-model concerns.
+- Sources: https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come ;
+  https://github.com/MiniMax-AI/MiniMax-M4 ;
+  https://www.minimax.io/blog/m4
+
 ### Anthropic — pause-coordination advocacy
 
 - RAND records Anthropic calling for a global mechanism to coordinate a
@@ -69,4 +87,5 @@ biotech, and robotics uses; self-imposed release controls.
 | Cyber-data removal, xdev 90.5->81.0 | Moonshot AI | 2026-11 | K3.1 Pro release controls | kimi.ai (above) |
 | Weights delayed 2 weeks for hardening | Zhipu/Z.ai | 2026 | GLM-5.3 release policy | z.ai (above) |
 | Mythos restricted; parity found by UK AIS | Anthropic / UK AIS | 2026-12-08 | Kimi K3.1 Pro first open-weight model to match Mythos 5 on cyber ranges; no refusals, no jailbreak | aisi.gov.uk (primary) |
+| MiniMax M4 announced; open weights pending | MiniMax | 2026-12-03 | 2.74T MoE, non-Nvidia-chip optimized; weights promised, no date/license | venturebeat.com; github.com/MiniMax-AI/MiniMax-M4 |
 | Pause-coordination call | Anthropic | 2026 | Via RAND | rand.org (above) |

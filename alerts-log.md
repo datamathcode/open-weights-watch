@@ -2,6 +2,80 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-11 — fifth monitor run (11:00 ET; 32 RSS items; 5 material threads)
+
+32 new items across the 7 queries (monitor printed the first 25; the two
+export-controls items recovered from seen.json). No feed failures this tick.
+Most items were duplicate coverage (Ergo, Munster, Karp, UK AISI, Microsoft
+plan — all already filed) or off-topic false positives (Moomoo trading app,
+NIBSS Nigeria, Vodafone Qatar SIM, Bill Gross ideas, Pope Leo, Vitalik).
+Verified and filed:
+
+- **Türkiye launches BILGE open-weight model family — CONFIRMED (primary:
+  Anadolu Agency, ministerial announcement via NSosyal).** TÜBİTAK BİLGEM
+  family: 1B and 9B models trained from scratch with a Turkish-specific
+  tokenizer, plus a 27B English↔Turkish translation model built on an
+  existing foundation model; higher-capacity model targeted June 13 2027.
+  Delivered as downloadable open weights "not directly as a chat website" so
+  defense/finance/health institutions keep sensitive data domestic. Second
+  state-sponsored open-weight launch beyond the PRC. Filed:
+  sovereign-ai-rsi (section + tracker), stakeholders (both sides' files +
+  index). Sources: aa.com.tr/en/.../4155645 ; hurriyetdailynews.com ;
+  trtworld.com/article/da213e56a531.
+- **CSET issue brief "Legal Limitations on the Use of Export Controls for AI
+  Models" (2026-12-10, Micah Musser) — CONFIRMED (primary: cset.georgetown.edu
+  + PDF).** Commerce receives "enormous deference"; courts unlikely to
+  invalidate model-specific controls absent a punish-a-company or
+  speech-restriction motive; recommends Congress enact a prerelease licensing
+  regime; future controls must distinguish weights from outputs; controls are
+  NOT adequate for unreleased models and would likely incentivize secrecy.
+  Builds on the June 12 Anthropic directive. Press framing that "Commerce
+  could shut down internal AI models" overstates the report's constrained
+  possibility. Companion Lawfare piece by the same author filed as context.
+  Filed: export-controls (section + tracker). Source:
+  cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models.
+- **PRC AI-industry pushback on TRACE Act KYC — CONFIRMED (SCMP quoting named
+  figures' posts).** Ryan Lee (MiniMax open-source lead): "An ID check won't
+  stop open models from getting better… It will mostly make things harder for
+  the people who use them"; on 12/11 he shared torrents for 11 open-weight
+  models (incl. MiniMax, Alibaba, Thinking Machines) urging followers to save
+  them. Wang Tiezhen (ex-HF Asia-Pacific): checks could push distribution to
+  ModelScope. Helmcode stat via SCMP: PRC-developer models = 68% of HF
+  open-model downloads in Oct 2026 (17% in Aug 2024). Caveats noted: posts
+  not independently archived; Alibaba owns SCMP. Filed:
+  federal-legislation (Foreign reactions), stakeholders/open-weights-side.
+  Source: scmp.com/tech/policy/article/3377739.
+- **MiniMax M4 (2026-12-03) — CONFIRMED (VentureBeat + GitHub tech report).**
+  2.74T-parameter MoE "optimized for non-Nvidia chips"; open weights promised
+  ("Open (Pending)") with no firm date and no published license as of today;
+  API/subscription only for now; claims top open-weight scores on 27 of 30
+  evals per the 78-page report. Filed: capability-withholding (section +
+  tracker), stakeholders. Sources: venturebeat.com (Dec 3);
+  github.com/MiniMax-AI/MiniMax-M4.
+- **California kill-switch pipeline — CONFIRMED (primary: GovOps report PDF)
+  / REPORTED (new EO).** Nov 16 2026 "AI Safety in 2026 and Beyond" (under EO
+  N-9-26 §3): Risk Containment Protocols, IVO verification, state-ordered
+  emergency shutdown authority, 48-hr incident reporting incl. attempted
+  model-weight theft; **open-weight developers scoped to deployments within
+  their control** ("An open model developer cannot deliver an emergency
+  shutdown for a model that others host and deploy"). Dec 11 (Politico, text
+  not yet public): Newsom plans to sign an EO directing agencies to prepare
+  for AI-safety legislation incl. self-improving-AI and kill-switch
+  protocols; governor-elect Becerra committed to the blueprint. Filed:
+  state-legislation (California executive update + follow-ups),
+  stakeholders/restriction-side. Sources: govops.ca.gov PDF;
+  politico.com/news/2026-12-11/newsom-new-ai-safety-measures-01206254.
+
+Also noted, not separately filed: Andrew Ng (Stanford, Dec 10) said safety
+objections to open weights are "disconnected from genuine safety risks"
+(TokenPost) — consistent with his already-filed position; Nvidia/Microsoft
+"rally big tech" items are derivatives of the 12/10 Politico story already
+filed (new detail: Google and OpenAI absent from the Sept 28 invitation
+list, per Benzinga); Grafana Labs open-weight observability models and
+Ollama mechanics explainer are product/news items with no restriction
+content; Business Standard/shattered.io year-in-review pieces add no
+verifiable new facts.
+
 ## 2026-12-11 — fourth monitor run (07:00 ET; 19 RSS items; 5 material threads)
 
 19 new items across the 7 queries. No feed failures this tick. Most items

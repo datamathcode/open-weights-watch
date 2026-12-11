@@ -77,6 +77,32 @@ consensus, compute-access restrictions, export of training infrastructure.
   weights as the target (Microsoft expressly exempts "the vital open-weight
   ecosystem" from its government-evaluation proposal).
 
+### Türkiye launches the BILGE open-weight model family (2026-12-11) — CONFIRMED
+
+- Industry and Technology Minister Mehmet Fatih Kacır announced Türkiye's
+  homegrown open-weight LLM family **BILGE**, developed by TÜBİTAK BİLGEM
+  (Informatics and Information Security Advanced Technologies Research
+  Center). Announced via a post on the Turkish platform NSosyal.
+- Family contents: 1B and 9B models **trained from scratch** using entirely
+  domestic capabilities and a Turkish-specific tokenizer; a separate 27B
+  English↔Turkish translation model built on an existing foundation model.
+  A higher-capacity model is targeted for **June 13, 2027**; a developer
+  network plus academic/industry/public-project support programs planned.
+- Delivery model: "not directly as a chat website, but as an 'open-weight'
+  model family that institutions and developers can download and install on
+  their own systems." Public institutions in defense, finance and health care
+  can process sensitive information without sending it to servers abroad
+  (Hürriyet Daily News).
+- **Relevance:** a second state-sponsored open-weight launch beyond the PRC
+  (see Xi/BRICS offer above) — sovereign-AI supply is expanding while US
+  restriction pressure (TRACE Act H.R. 11301) mounts; a NATO member is
+  producing downloadable weights with an explicit data-sovereignty rationale.
+- Sources: Anadolu Agency (EN): https://aa.com.tr/en/turkiye/turkiye-launches-open-weight-turkish-ai-model-bilge/4155645 ;
+  Anadolu (TR): https://aa.com.tr/tr/bilim-teknoloji/turkiyenin-yapay-zekasi-bilge-kullanima-sunuldu/4155538 ;
+  Hürriyet Daily News: https://hurriyetdailynews.com/turkiye-releases-bilge-models-for-turkish-language-ai-230443 ;
+  TRT World: https://trtworld.com/article/da213e56a531 ;
+  Daily Sabah: https://www.dailysabah.com/business/economy/turkiye-launches-homegrown-open-weight-ai-model
+
 ## Tracker
 
 | Item | Date | Detail | Source |
@@ -85,3 +111,4 @@ consensus, compute-access restrictions, export of training infrastructure.
 | RAND RSI policy paper | 2026 | Loop not closed end-to-end; near-term policy question | rand.org (above) |
 | China draft export controls | 2026-10-16 | 40 technologies incl. AI malware generation | cnas.org (above) |
 | BRICS open-source AI offer | 2026-09-13 | Xi: China to pioneer a BRICS AI open-source community (11 states) | cnbc.com (above) |
+| Türkiye BILGE open-weight family | 2026-12-11 | TÜBİTAK BİLGEM; 1B/9B trained from scratch + 27B translation model; larger model due 2027-06-13 | aa.com.tr (above) |

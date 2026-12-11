@@ -75,7 +75,40 @@ open-weights bills; only algorithmic-pricing bill B26-0667 pending (general).
 Remaining states: sector laws noted in the full sweep document; nothing
 open-weights-specific found.
 
+## California executive update (added 2026-12-11)
+
+- **Nov 16 2026 report (primary PDF; released Nov 18):** GovOps Agency
+  "AI Safety in 2026 and Beyond" — recommendations for legislative
+  enhancements to SB 53, developed under EO N-9-26 §3. Key asks: expanded
+  critical-incident reporting (48-hour timeline; **attempts to steal model
+  weights reportable** even without injury; loss-of-control coverage);
+  onsite independent verification organizations (IVOs); and **Risk
+  Containment Protocols (RCP)** — layered, IVO-verified shutdown capability
+  (access/agent/compute/model levels) with state authority to order an
+  immediate emergency shutdown on imminent catastrophic risk (order effective
+  pending judicial review). **Open-weights scoping in the report:** "For
+  open-weight developers, requirements should only apply to model deployments
+  within their control"; "An open model developer cannot deliver an emergency
+  shutdown for a model that others host and deploy."
+  https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf ;
+  https://www.gov.ca.gov/2026-11-18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/ ;
+  law-firm analysis: https://www.akingump.com/en/insights/alerts/california-releases-blueprint-to-mitigate-so-called-catastrophic-consequences-of-frontier-ai-development
+- **Dec 11 2026 (REPORTED; text not yet public):** outgoing Gov. Newsom plans
+  to sign an executive order Friday directing state agencies to prepare for AI
+  safety legislation the legislature has not passed — including proposals to
+  stymie self-improving AI and implement "kill switch"-style emergency
+  shutdown protocols (Politico, from a document previewing its contents).
+  Governor-elect **Xavier Becerra** has committed to following Newsom's
+  blueprint ("more robust standards, independent verification, full incident
+  reporting and real shutdown authority into law" — Akin Gump quoting
+  Becerra).
+  https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254
+- **Watch:** the signed EO text; whether the report's open-weight scoping
+  (deployments-within-control only) survives into legislation; Becerra
+  administration follow-through.
+
 ## Follow-up items
 
 CT PA 26-15 text check; IL HB 5221 disposition; NY A5864; VA HB 30 official
-URL; DC sweep; MA conference outcome; CT PA 26-15 signing-date discrepancy.
+URL; DC sweep; MA conference outcome; CT PA 26-15 signing-date discrepancy;
+CA Dec 11 2026 EO text once signed (Politico preview only, as of filing).

@@ -187,6 +187,25 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
 
 ## Foreign reactions
 
+- **PRC AI-industry pushback on TRACE Act KYC (12/10–11/2026) — CONFIRMED
+  (SCMP, quoting named industry figures' social posts).**
+  - **Ryan Lee, open-source lead at MiniMax:** "An ID check won't stop open
+    models from getting better… It will mostly make things harder for the
+    people who use them"; argues bad actors would route around KYC via
+    torrents, P2P, and sites outside the US perimeter. In a 12/11 follow-up
+    post he **shared torrents for 11 open-weight models** (incl. MiniMax,
+    Alibaba, Thinking Machines Lab) and urged followers to save them —
+    "Open-source labs will go where the community is more open, the ecosystem
+    more alive, and the space more free."
+  - **Wang Tiezhen** (previously led Hugging Face's Asia-Pacific ecosystem):
+    identity checks could weaken model distribution in the US open-source
+    ecosystem and benefit alternative platforms such as Alibaba's ModelScope.
+  - Context stat (via Helmcode, cited by SCMP): China-based developers'
+    models = **68% of open-model downloads on Hugging Face in October 2026**,
+    up from 17% in August 2024.
+  - Note: SCMP quotes the underlying posts; posts themselves not independently
+    archived in-repo. Alibaba owns SCMP — flag ownership when weighing tone.
+  - https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector
 - **PRC MFA, Dec 10, 2026 (TRACE Act)** — CONFIRMED, primary transcript.
   Spokesperson Mao Ning, asked about the TRACE Act: AI "bears on the welfare of
   all humanity"; all countries "should strengthen cooperation on AI governance,
@@ -239,9 +258,15 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
   possibly even the Trump administration would try to regulate open-weight AI
   soon. Politico frames it as Nvidia's lobbying arm working to *preserve
   access* to open-weight AI; a companion story ran the same day.
+  Follow-up detail (Benzinga, 12/11, citing the Politico records): **Google
+  and OpenAI were absent from the Sept 28 invitation list** despite signing
+  the July 24 industry letter; Meta, Amazon, Palantir, SpaceX and AMD
+  participated. The July letter was signed by Nvidia, Meta, Microsoft + 22
+  others (incl. IBM, Dell).
   Sources: https://www.politico.com/newsletters/decoded-by-politico/2026/12/10/inside-nvidias-open-weight-lobbying-push-01203611
   (Bordelon, Sutton, Long, DesRochers, McHugh);
-  https://politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888
+  https://politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888 ;
+  https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line
 - **Nvidia lobbying spend and pressure tactics — CONFIRMED (NPR, 12/10/2026).**
   OpenSecrets: Nvidia lobbying ~$600K (2024) → ~$5M (2025), lobbyist headcount
   4x'd. Sen. Banks: Nvidia "spent $5 million, hired dozens of lobbyists… to

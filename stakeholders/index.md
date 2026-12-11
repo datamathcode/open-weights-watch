@@ -14,6 +14,8 @@ battle. Each entry: role, documented position, evidence URL.
 |---|---|---|---|---|
 | Amazon FMR | Amazon | Open | Ergo open-weights release, Dec 1 2026 | aboutamazon.com |
 | Moonshot AI | Kimi | Open | K3.1 Pro open weights; gradual cyber diffusion | kimi.ai |
+| MiniMax | MiniMax | Open | M4 announced 12/3 (2.74T MoE, weights pending); open-source lead Ryan Lee opposes TRACE KYC, shared torrents 12/11 | github.com/MiniMax-AI/MiniMax-M4; scmp.com |
+| TÜBİTAK BİLGEM / Türkiye | Sovereign producer | BILGE open-weight family launched 12/11 (1B/9B from scratch + 27B translation) | aa.com.tr |
 | Alibaba Qwen | Qwen | Open | Qwen3.8-Flash-Next open; community-first | github.com/QwenLM |
 | Zhipu / Z.ai | GLM | Open | GLM-5.3-Flash day-one weights | z.ai |
 | Gottheimer, Moolenaar, Garbarino | US Congress | Restriction | TRACE Act; PRC-model exclusion report | thereader.ai; homeland.house.gov |
