@@ -4,8 +4,9 @@ A fixed scoreboard for one question: **if the United States bans open-weight mod
 do China and the rest of the world copy the ban or protect open weights — and what does
 the ban do to the United States itself?**
 
-Twelve indicators, in two sets of six. The foreign set tracks whether the ban spreads.
-The domestic set tracks whether it works, what it costs, and whether it survives court.
+Sixteen indicators, in three sets. **Foreign (1-6)** tracks whether the ban spreads.
+**Domestic (7-12)** tracks whether it works, what it costs, and whether it survives court.
+**Cyber (13-16)** tracks the frame that determines which *kind* of ban is possible.
 
 Movement on an indicator updates the scenario reading. Absence of movement is also
 evidence, so every sweep records a dated status even when nothing changed.
@@ -14,8 +15,8 @@ evidence, so every sweep records a dated status even when nothing changed.
 
 | ID | Scenario | Reading as of 2026-12-12 |
 |---|---|---|
-| **A** | Conditional openness — no statutory ban; platform KYC, procurement bans, Entity List, testing for market access | Most likely, ~50-60% |
-| **B** | Hard US ban on Chinese open weights, enforced at platforms and clouds | ~25-35% |
+| **A** | Conditional openness — no statutory ban; platform KYC, procurement bans, Entity List, testing for market access | Most likely, ~45-50% |
+| **B** | Hard US ban on Chinese open weights, enforced at platforms and clouds | ~35-45% |
 | **C** | Harmonised US-EU-allied 10^25 gate on open release | Under 10% |
 
 A and B are not exclusive in practice; a ban can arrive one instrument at a time.
@@ -23,6 +24,10 @@ There are also two distinct bans hiding in the phrase "ban open weights" — a
 Chinese-origin ban (**Ban A**) and a ban on all open weights above a compute threshold
 (**Ban B**). They differ structurally, not in degree. See
 [domestic-impact.md](domestic-impact.md).
+
+B rose from 25-35% on 2026-12-12 when the cyber set was added. Reason: the Zhipu
+exploit-capability finding (House report, 2026-11-20) plus AA26-251A supply the risk
+assessment that a safety-framed ban needs. See [cyber-and-the-cudgel.md](cyber-and-the-cudgel.md).
 
 ## Foreign policy indicators (1-6)
 
@@ -51,6 +56,20 @@ Treat a proxy reading as directional only.
 | 11 | **Court challenges** | A First Amendment or APA suit filed over publishing or downloading weights; any injunction | CourtListener/PACER dockets; EFF and ACLU litigation pages | Not triggered — no rule to challenge. | A (ban blocked or delayed) |
 | 12 | **Grey-market pricing** | Evidence of a private market in weights: non-US hosts advertising banned models, price spreads, or DOJ enforcement actions | DOJ press releases; indictments; hosting-market observation | No weights grey market observed. Adjacent: the Blackwell chip fingerprint report (2026-11-12) documents a *chip* grey market, not a weights one. | A (enforcement failing) |
 
+## Cyber indicators (13-16)
+
+Added 2026-12-12, from [cyber-and-the-cudgel.md](cyber-and-the-cudgel.md). Cyber does not
+add pressure to the existing debate. It changes the **legal character** of the ban, from a
+trade measure that needs injury findings to a safety measure that needs only a risk
+assessment. These four test whether that shift is real or rhetorical.
+
+| # | Indicator | Trigger to record | Primary source | Status (2026-12-12) | Pushes toward |
+|---|---|---|---|---|---|
+| 13 | **Incident attributed to a named open-weight model** | A public attribution naming a specific model (not a class) as the tool in an intrusion, with an official or vendor report behind it | CISA advisories; Google GTIG, Anthropic and Microsoft threat-intel reports; DOJ indictments | Not triggered. AA26-251A attributes *distillation* to six labs, and the House report attributes *capability* to a Zhipu model — neither is an attributed incident. | B (strongly) |
+| 14 | **State bill citing an AI cyber incident** | A state bill whose findings clause names an AI cyber incident or capability as the reason for restricting open models | state legislature bill text; LegiScan as lead only | Not located in the 2026-12-10 sweep. Verify each sweep; the absence is itself the reading. | B |
+| 15 | **Published capability threshold** | NIST, CAISI or AISI publishes an operational threshold for autonomous exploit generation, or a cyber capability tier that applies to open and closed models alike | nist.gov; caisi/nist publications; AISI reports | Not triggered. NIST called the Zhipu model the most cyber-capable open-weight model to date but published no threshold. | A (shifts to origin-neutral) |
+| 16 | **Platform takedown for cyber capability** | Hugging Face, GitHub or a major host removes or gates a model for offensive cyber capability, with or without a legal order | platform policy pages and transparency reports | Not triggered. | B (private enforcement) |
+
 ## Reading the board
 
 - **1 and 2 moving together** is the clearest signal for Scenario B. Both are cheap for
@@ -69,12 +88,20 @@ Treat a proxy reading as directional only.
 - **11 moving** is the main path by which the ban never takes effect. A First Amendment
   challenge to publishing weights has a serious legal basis, not a frivolous one.
 - **12 moving** means the ban is failing on its own terms.
+- **13 moving** is the trigger event. One attributed incident converts the capability
+  finding into a legislative vehicle, and B goes above 50%.
+- **14 moving** shows the cudgel working where it works best — state legislatures, where a
+  single story beats an evidentiary record.
+- **15 moving** is the good outcome. A published, origin-neutral threshold replaces the
+  national-origin proxy with something that tracks the actual harm.
+- **16 moving** means private enforcement has arrived ahead of statute, which is the
+  cheapest form of ban and the hardest to litigate.
 
 ## This list will need to increase
 
-**Standing note.** Twelve is still a starting set. The policy space moves faster than the
-list, and the domestic side in particular will generate new measurable series as firms
-disclose. Expect the list to grow again within a quarter.
+**Standing note.** Sixteen is still not a complete set. The policy space moves faster than
+the list, and each new frame generates its own measurable triggers. Expect the list to grow
+again within a quarter.
 
 Candidate additions, to be promoted when they produce a first data point:
 
@@ -94,6 +121,10 @@ Candidate additions, to be promoted when they produce a first data point:
    a rule removed its on-prem option.
 8. **Consumer price of AI** — a tracked subscription or API price index, as the test of
    whether a ban reaches households.
+9. **Incident-reporting mandate** — a federal requirement to report AI-enabled intrusions,
+   which would create the impact data that currently does not exist.
+10. **Cyber insurance underwriting** — an insurer excluding or pricing open-model
+    deployment, which would enforce a ban privately without any statute.
 
 **Maintenance rule.** Each sweep must ask whether a new indicator is warranted. Add one
 only with a primary source, a stated trigger, and a note in `alerts-log.md`. Never drop an
@@ -103,10 +134,12 @@ indicator silently; mark it `RETIRED` with a reason. Mark a proxy as a proxy.
 
 | Date | Moved | Note |
 |---|---|---|
-| 2026-12-12 | none | Baseline: foreign set 1-6 set; domestic set 7-12 added the same day. See [sweeps/2026-12-12.md](sweeps/2026-12-12.md) |
+| 2026-12-12 | none | Baseline: foreign 1-6 and domestic 7-12 set; **cyber 13-16 added the same day**, and B raised to 35-45%. See [sweeps/2026-12-12.md](sweeps/2026-12-12.md) |
 
 ## Documents
 
 - [domestic-impact.md](domestic-impact.md) — what the ban does to US businesses, startups,
   researchers and citizens, and why Ban A and Ban B differ structurally.
-- [prompt.md](prompt.md) — weekly sweep procedure.
+- [cyber-and-the-cudgel.md](cyber-and-the-cudgel.md) — how cyber risk changes the legal
+  character of the ban, and the distillation-to-KYC bridge.
+- [prompt.md](prompt.md) — sweep procedure.

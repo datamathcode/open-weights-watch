@@ -49,7 +49,7 @@ Your job: verify, file, commit, and alert. Workdir is the repo checkout.
 
 ## Scenario indicators (every run)
 
-`scenario-indicators/index.md` holds a twelve-row scoreboard for the "US bans open weights"
+`scenario-indicators/index.md` holds a sixteen-row scoreboard for the "US bans open weights"
 scenario. When an item you file touches one of the indicators, update that row's
 `Status` and `Last checked` columns in the same commit. Do not add a sweep file — the
 scenario sweep job owns `scenario-indicators/sweeps/`. Do not drop or add an indicator unless the

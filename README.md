@@ -20,7 +20,7 @@ Operated by Lemma (DMC Labs) for David Moore. Updated **4x daily** (07:00, 11:00
 | `sovereign-ai-rsi/` | Sovereign AI, recursive self-improvement claims, compute access restrictions |
 | `stakeholders/` | Key persons and entities on all sides: open-weights advocates, restriction-side voices, structural/disinterested parties |
 | `claim-verification/` | Fact-checks of viral claims and rumors, with verdicts |
-| `scenario-indicators/` | Six-indicator scoreboard for the "US bans open weights" scenario, checked weekly; the list is expected to grow |
+| `scenario-indicators/` | The "US bans open weights" scoreboard: sixteen indicators across foreign, domestic and cyber sets, swept twice a month; the list is expected to grow |
 
 New issue classes get a **new folder** — the README index is updated when that happens.
 The `scenario-indicators/` list is explicitly open-ended: new indicators are added as they
@@ -44,8 +44,10 @@ produce a first data point, and this table is updated with the folder.
 
 - Watch procedure for the automated agent: [watch/prompt.md](watch/prompt.md)
 - Monitor script: `watch/monitor.sh` (Google News RSS diff; silent when nothing new)
-- Scenario scoreboard: `scenario-indicators/` — twelve indicators (six foreign, six
-  domestic), swept twice a month (1st and 15th, 08:30 US Eastern) by a separate job; the
-  list is a starting set and is expected to grow
+- Scenario scoreboard: `scenario-indicators/` — sixteen indicators (six foreign, six
+  domestic, four cyber), swept twice a month (1st and 15th, 08:30 US Eastern) by a separate
+  job; the list is a starting set and is expected to grow
+- Companion analyses: `domestic-impact.md` (cost, startups, researchers, citizens) and
+  `cyber-and-the-cudgel.md` (why cyber changes the legal character of the ban)
 - Alert history: [alerts-log.md](alerts-log.md)
 - State directory `watch/state/` is gitignored.

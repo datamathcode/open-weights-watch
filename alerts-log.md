@@ -658,3 +658,21 @@ AI KYC), including duplicates. Verified against primary sources; filed.
   geography, court challenges, grey-market pricing. Several are proxies and are labelled.
 - Sweep procedure updated to twelve indicators with a foreign/domestic split in the digest.
 - No indicator moved. Scenario reading unchanged: A ~50-60%, B ~25-35%, C under 10%.
+
+
+## 2026-12-12 — cyber set added (13-16); scenario B raised
+
+- Added `scenario-indicators/cyber-and-the-cudgel.md`: how the 2026 AI-cyber record
+  (AA26-251A, the 2026-11-20 House joint report, the Zhipu exploit-capability finding)
+  changes the *legal character* of the ban from trade measure to safety measure.
+- Cyber indicators 13-16 added: incident attributed to a named open-weight model, state
+  bill citing an AI cyber incident, published capability threshold, platform takedown for
+  cyber capability.
+- Scenario reading revised: B 25-35% -> **35-45%**, A 50-60% -> **45-50%**, C unchanged
+  under 10%. Basis: a capability finding plus an advisory supply the risk assessment a
+  safety-framed ban needs.
+- Concession recorded in the document: the earlier "market access, not capability" claim
+  fails for autonomous exploit generation, where the artefact is the capability.
+- Counterweight recorded: CSET's 2026-11-23 analysis finds technical indicators worsening
+  while real-world impact data is flat or better, so the policy is preventive, not remedial.
+- Candidate list extended to ten (incident-reporting mandate; cyber insurance underwriting).
