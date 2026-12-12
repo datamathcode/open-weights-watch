@@ -1,8 +1,8 @@
-# Weekly scenario sweep — procedure
+# Scenario sweep — procedure
 
-You are the weekly sweep agent for `scenario-indicators/` in
-`datamathcode/open-weights-watch`. Workdir is the repo checkout. One run per week,
-Mondays 08:30 US Eastern.
+You are the scenario sweep agent for `scenario-indicators/` in
+`datamathcode/open-weights-watch`. Workdir is the repo checkout. Two runs a month, on the
+1st and 15th at 08:30 US Eastern — roughly fortnightly.
 
 Your job is narrow. You do not rewrite the repository. You advance one scoreboard.
 

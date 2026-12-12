@@ -44,7 +44,8 @@ produce a first data point, and this table is updated with the folder.
 
 - Watch procedure for the automated agent: [watch/prompt.md](watch/prompt.md)
 - Monitor script: `watch/monitor.sh` (Google News RSS diff; silent when nothing new)
-- Scenario scoreboard: `scenario-indicators/` — six indicators, swept weekly (Mondays
-  08:30 US Eastern) by a separate job; the list is a starting set and is expected to grow
+- Scenario scoreboard: `scenario-indicators/` — twelve indicators (six foreign, six
+  domestic), swept twice a month (1st and 15th, 08:30 US Eastern) by a separate job; the
+  list is a starting set and is expected to grow
 - Alert history: [alerts-log.md](alerts-log.md)
 - State directory `watch/state/` is gitignored.
