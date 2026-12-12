@@ -48,6 +48,21 @@ biotech, and robotics uses; self-imposed release controls.
   rival reaches parity.
 - Secondary coverage (Dec 9 2026): The Guardian, SCMP, The Record, TechRadar,
   The Next Web, Silicon UK, The Register.
+- **Syndication enrichment (added 2026-12-12):** SCMP (Dec 9) and its
+  syndication in The Star (Dec 12, "Chinese open-weight AI model reaches
+  'Mythos-level' cyber capabilities") add details not previously filed:
+  (a) AISI: "Closed-weight frontier models have recently made some of the
+  largest jumps we have observed in long-horizon offensive cybersecurity
+  tasks. This same delay now brings a much higher level of capability into
+  open-weight models." (b) Hamish Low (Institute for AI Policy and Strategy):
+  "I definitely underrated in my forecast the importance of both distillation
+  and data purchases" — parity arrived earlier than he projected. (c) Chinese
+  developers, cut off from advanced US chips, lean on training efficiency,
+  data curation, and distillation; unauthorized distillation is a US–PRC
+  flashpoint. Verdict: CONFIRMED (primary aisi.gov.uk obtained 2026-12-08;
+  SCMP/The Star secondary). Sources:
+  https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find ;
+  https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find
 
 ### MiniMax M4 — frontier MoE, open weights promised but PENDING (2026-12-03)
 

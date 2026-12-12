@@ -31,6 +31,10 @@ battle. Each entry: role, documented position, evidence URL.
 | Baseten | Inference startup (Nvidia-backed; $3B at $30B valuation) | Open side; CEO 12/10: open weights "a massive part" of the ecosystem; restriction = US disadvantage | finance.yahoo.com |
 | PRC MFA (Mao Ning) | Foreign government | Reactionary: opposes TRACE Act + NDAA AI provisions as "suppression"/weaponization (12/09–12/10/2026) | fmprc.gov.cn |
 | KBRA, Moody's | Credit agencies | Structural | 2027 debt/refinancing documentation | businesswire.com; reuters.com |
+| FIRE | Civil liberties | Opposes SAFE AI Act + TRACE Act on First Amendment grounds (statement 12/11/2026; prior restraint + anonymous-speech chill) | x.com/TheFIREorg/status/2131520504364225001 (see structural-parties.md) |
+| Mat Velloso | Docker CPO, ex-Microsoft/Nadella adviser | 12/12: Microsoft backs open weights only "as long as they never get powerful enough to compete" (REPORTED, secondary) | windowslatest.com; x.com/matvelloso (see open-weights-side.md) |
+| Jason Calacanis | Investor (This Week in Startups) | 12/11 podcast: TRACE KYC = regulatory capture, de facto open-source ban; OpenRouter ~20%→78% token-share claim | youtube.com/watch?v=SHxKAxeDpY0 (see open-weights-side.md) |
+| Sanjay Poonen | Cohesity CEO | 12/12: India must build open-weight models; cybersecurity use case | businessworld.in (see open-weights-side.md) |
 
 Baseline built 2026-12-10 from claim-verification research; federal/state
 sweeps will extend it.

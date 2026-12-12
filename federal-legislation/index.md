@@ -39,7 +39,12 @@ The forward risk lives in three delegated/derived vectors:
 Countervailing signals: H.R. 10152 Sec. 4 expressly bars Commerce from banning
 or restricting ANY open model; H.R. 8094 Sec. 2(c) exempts fully open-source
 models; Garbarino–Moolenaar rec 11 says "avoid overregulation" and rec 1
-proposes a National American Open-Weight AI Initiative.
+proposes a National American Open-Weight AI Initiative. **FIRE (Foundation for
+Individual Rights and Expression) statement 12/11/2026 (CONFIRMED, primary:
+x.com/TheFIREorg/status/2131520504364225001):** first major civil-liberties
+objection to both bills — SAFE AI Act pre-release review = prior restraint on
+open-weight development; TRACE Act KYC = chill on anonymous speech. Filed in
+stakeholders/structural-parties.md.
 
 ## Bill tracker (verified 2026-12-10)
 

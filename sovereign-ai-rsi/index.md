@@ -103,6 +103,28 @@ consensus, compute-access restrictions, export of training infrastructure.
   TRT World: https://trtworld.com/article/da213e56a531 ;
   Daily Sabah: https://www.dailysabah.com/business/economy/turkiye-launches-homegrown-open-weight-ai-model
 
+### India — industry push for open-weight models (added 2026-12-12)
+
+- Cohesity CEO **Sanjay Poonen** (BW Businessworld interview, Dec 12 2026):
+  India should build **open-weight** models rather than compete head-on with
+  closed-model labs (OpenAI, Anthropic); "the biggest asset of India is the
+  human talent base"; cybersecurity a key application (threat detection,
+  prevention, recovery); compares the opportunity to Mistral (France) and
+  Black Forest Labs (Germany); "it's an opportunity and it's not too late."
+  Urges sustained government + large-company investment.
+- Same interview documents India's open-weight sub-ecosystem: **Sarvam AI**
+  (30B/105B models, downloadable weights, Apache 2.0; training recipes
+  proprietary; Token Factory hosted-access revenue), **BharatGen** (IIT
+  Bombay-led; Param2-17B-Thinking, non-commercial license), **Fractal**
+  (Fathom-R1-14B fully open — weights + datasets + training recipe),
+  **Gnani.ai** (Evon-30B weights on request; Vachana API-only), **Tech
+  Mahindra** (education model built on Meta Llama).
+- **Relevance:** sovereign-AI supply keeps expanding beyond the PRC and
+  Türkiye — a large democracy with an existing open-weight sub-ecosystem is
+  being urged by industry toward open weights while US restriction pressure
+  (TRACE Act H.R. 11301, SAFE AI draft) mounts.
+- Source: https://www.businessworld.in/article/india-must-build-open-weight-ai-models-cybersecurity-could-be-a-use-case-637926
+
 ## Tracker
 
 | Item | Date | Detail | Source |
@@ -112,3 +134,4 @@ consensus, compute-access restrictions, export of training infrastructure.
 | China draft export controls | 2026-10-16 | 40 technologies incl. AI malware generation | cnas.org (above) |
 | BRICS open-source AI offer | 2026-09-13 | Xi: China to pioneer a BRICS AI open-source community (11 states) | cnbc.com (above) |
 | Türkiye BILGE open-weight family | 2026-12-11 | TÜBİTAK BİLGEM; 1B/9B trained from scratch + 27B translation model; larger model due 2027-06-13 | aa.com.tr (above) |
+| India open-weight push (industry) | 2026-12-12 | Cohesity CEO Poonen: India must build open-weight models; ecosystem snapshot (Sarvam, BharatGen, Fractal, Gnani.ai, Tech Mahindra) | businessworld.in (above) |

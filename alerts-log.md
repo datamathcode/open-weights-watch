@@ -2,6 +2,76 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-12 — eighth monitor run (07:00 ET; 23 RSS items; 4 material threads + 1 enrichment)
+
+23 items across the 7 queries (open-weights, trace-act, export-controls,
+kill-switch, kyc-ai carried the new items; state-bills and platforms surfaced
+nothing new). No feed failures this tick (failures.log last entry 12/11).
+The dominant thread is the **FIRE statement** plus a cluster of TRACE Act
+reaction coverage. Verified and filed:
+
+- **FIRE statement on SAFE AI Act + TRACE Act — CONFIRMED (primary: FIRE's
+  official X account, 12/11/2026 22:44 UTC).** First major civil-liberties
+  organization on the record against both bills. SAFE AI Act: pre-release
+  review = prior restraint on frontier open-weight development ("the most
+  serious and the least tolerable infringement on First Amendment rights,"
+  quoting SCOTUS). TRACE Act: identity verification before uploading/
+  downloading certain model weights chills anonymous speech and the exchange
+  of information. 5+ secondary articles 12/11–12 (Crypto Briefing, Digg,
+  tokenpost, shattered.io ×2, BigGo). Filed: structural-parties.md (fills the
+  civil-liberties GAP row), federal-legislation/index.md countervailing
+  signals, stakeholders/index.md tracker. Sources:
+  x.com/TheFIREorg/status/2131520504364225001;
+  cryptobriefing.com/fire-warns-safe-ai-trace-acts-open-source/.
+- **Mat Velloso (Docker CPO, ex-Microsoft/Nadella adviser) attack on
+  Microsoft's open-weight posture — REPORTED (secondary: Windows Latest
+  12/12; underlying 12/10 X post confirmed to exist via search, full text
+  not retrievable).** "As long as they never get powerful enough to compete":
+  Microsoft backs open weights only until they can compete; timeline from
+  "embrace, extend, extinguish" to Ballmer's "Linux cancer"; notes Brad Smith
+  was among execs who told Fortune (2007) open source infringed 235 Microsoft
+  patents; targets the 12/8 Microsoft AI-safety plan (cloud KYC) + TRACE Act
+  (GitHub is Microsoft-owned). Same article quotes Gergely Orosz (Pragmatic
+  Engineer): "I foresee the end goal as a ban on such models." Filed:
+  open-weights-side.md + tracker.
+- **Jason Calacanis anti-TRACE position — CONFIRMED as his stated position
+  (primary: This Week in Startups episode 12/11; summary via BigGo Finance).**
+  TRACE Act KYC = "regulatory capture dressed up as safety," a de facto
+  open-source AI ban handing Anthropic/OpenAI an advantage; cites OpenRouter
+  data (open-weight share ~20%→78% of token consumption in 2026 — his claim,
+  not independently verified); predicts open models pass 50% of dollar spend
+  in 2027. Filed: open-weights-side.md + tracker.
+- **Cohesity CEO Sanjay Poonen on India — CONFIRMED (primary for his
+  statements: BW Businessworld interview 12/12).** India should build
+  open-weight models, cybersecurity a key use case; "it's an opportunity and
+  it's not too late." Interview also documents India's open-weight
+  sub-ecosystem (Sarvam AI Apache-2.0 weights, BharatGen Param2, Fractal
+  Fathom-R1-14B fully open, Gnani.ai Evon-30B, Tech Mahindra Llama-based).
+  Filed: sovereign-ai-rsi/index.md (new section + tracker row) +
+  open-weights-side.md + stakeholders/index.md tracker.
+- **The Star "Mythos-level cyber capabilities" — CONFIRMED (syndication of
+  the already-filed SCMP 12/9 UK AISI story; primary aisi.gov.uk obtained
+  12/8).** Adds previously unfiled details: AISI's "largest jumps in
+  long-horizon offensive cybersecurity" quote + "this same delay now brings a
+  much higher level of capability into open-weight models"; Hamish Low (IAPS)
+  "I definitely underrated … the importance of both distillation and data
+  purchases." Filed as an enrichment to the capability-withholding UK AISI
+  entry.
+
+Not material (no filing): Medium "About CONTROL" op-ed (commentary, no new
+facts); Yeni Safak BILGE item (duplicate of the 12/11 Türkiye BILGE launch
+already filed, run 5); The Defiant "House Bill Would Require Registration" +
+Crypto Briefing/Digg/tokenpost/shattered.io/BigGo TRACE Act coverage
+(derivatives of filed H.R. 11301 text and the FIRE statement above);
+ESG News Anthropic CEO item (7/30, old); Bloomberg Anthropic/Nvidia item
+(7/29, old); biggo Trump kill-switch items ×2 (8/7, old — H.R. 9917 catalyst
+filed run 6); NBC "Anthropic whistleblower" item (9/13, old — subject
+covered in existing Anthropic entries); NewsCord T-Rex tooth-enamel item
+(feed noise on the trace-act query); Yahoo NAWS.AI stock item (7/2025,
+noise); Phemex exchange item (2019, noise).
+
+Watch/state untouched beyond the monitor's own writes.
+
 ## 2026-12-11 — seventh monitor run (19:00 ET; 17 RSS items; 2 material threads)
 
 17 items across the 7 queries (open-weights, trace-act, kyc-ai carried the
