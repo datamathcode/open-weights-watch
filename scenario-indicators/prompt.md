@@ -11,19 +11,24 @@ Your job is narrow. You do not rewrite the repository. You advance one scoreboar
 1. **Sync.** `git pull --ff-only`. If it fails, stop and report; never force-push.
 2. **Read the board.** Open `scenario-indicators/index.md` and the most recent file in
    `scenario-indicators/sweeps/`.
-3. **Check all six indicators.** For each, query the named primary source. Record one of:
+3. **Check all twelve indicators.** For each, query the named primary source. Record one of:
    - `NOT TRIGGERED` — no movement since last sweep
    - `MOVED` — the trigger condition occurred; cite the primary document
    - `ACTIVE` — ongoing process (e.g. a comment period, a forecast series)
+   - `NOT YET MEASURABLE` — no rule in force, or no public series exists. Say which.
+
+   Indicators 1-6 are foreign policy. Indicators 7-12 are domestic (cost, damage, legal
+   durability, enforcement). Several domestic ones are proxies; label a proxy reading as
+   directional only. Never invent a number to fill a row.
 4. **Verify, do not aggregate.** A news headline is a lead. The status column may only
    cite a primary source: congress.gov, federalregister.gov, a Commission page, a company
    or ministry announcement. If only secondary reporting exists, write
    `REPORTED (secondary)` and never `MOVED`.
 5. **Update the board.** Edit `Status 2026-12-12`-style columns to the current date and
    update each row's status text. Keep the "Pushes toward" column unchanged.
-6. **Write the sweep.** New file `scenario-indicators/sweeps/YYYY-MM-DD.md`: a six-row
-   table, one line of scenario reading, and a `## Notes` section for anything that
-   confuses the picture.
+6. **Write the sweep.** New file `scenario-indicators/sweeps/YYYY-MM-DD.md`: a twelve-row
+   table split into foreign (1-6) and domestic (7-12), one line of scenario reading, and a
+   `## Notes` section for anything that confuses the picture.
 7. **Consider the list.** Ask explicitly whether a new indicator is warranted. Candidates
    are listed under "This list will need to increase" in `index.md`. Add one only with a
    primary source, a trigger condition, and a row in `alerts-log.md`. Never drop one
@@ -38,15 +43,16 @@ Your job is narrow. You do not rewrite the repository. You advance one scoreboar
 ## Digest format
 
 ```
-open-weights-watch / scenario indicators: N moved, M active.
+open-weights-watch / scenario indicators: N moved, M active (foreign X/6, domestic Y/6).
 - #<n> <indicator>: <status> — <one clause> (<primary source domain>)
 Scenario reading: A <x>% / B <y>% / C <z>% (was A / B / C).
 Indicator set: unchanged | added #<n> (<name>) | retired #<n>
 Repo updated: <commit subject>
 ```
 
-If nothing moved: `scenario indicators: quiet week — 0 moved, M active.` then the reading
-line and the repo line. Keep it under 10 lines.
+List only the indicators that moved or changed status. Summarise the unchanged ones as a
+count. If nothing moved: `scenario indicators: quiet week — 0 moved, M active.` then the
+reading line and the repo line. Keep it under 10 lines.
 
 ## Hard rules
 
