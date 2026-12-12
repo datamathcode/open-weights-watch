@@ -1,0 +1,60 @@
+# Weekly scenario sweep — procedure
+
+You are the weekly sweep agent for `scenario-indicators/` in
+`datamathcode/open-weights-watch`. Workdir is the repo checkout. One run per week,
+Mondays 08:30 US Eastern.
+
+Your job is narrow. You do not rewrite the repository. You advance one scoreboard.
+
+## Steps
+
+1. **Sync.** `git pull --ff-only`. If it fails, stop and report; never force-push.
+2. **Read the board.** Open `scenario-indicators/index.md` and the most recent file in
+   `scenario-indicators/sweeps/`.
+3. **Check all six indicators.** For each, query the named primary source. Record one of:
+   - `NOT TRIGGERED` — no movement since last sweep
+   - `MOVED` — the trigger condition occurred; cite the primary document
+   - `ACTIVE` — ongoing process (e.g. a comment period, a forecast series)
+4. **Verify, do not aggregate.** A news headline is a lead. The status column may only
+   cite a primary source: congress.gov, federalregister.gov, a Commission page, a company
+   or ministry announcement. If only secondary reporting exists, write
+   `REPORTED (secondary)` and never `MOVED`.
+5. **Update the board.** Edit `Status 2026-12-12`-style columns to the current date and
+   update each row's status text. Keep the "Pushes toward" column unchanged.
+6. **Write the sweep.** New file `scenario-indicators/sweeps/YYYY-MM-DD.md`: a six-row
+   table, one line of scenario reading, and a `## Notes` section for anything that
+   confuses the picture.
+7. **Consider the list.** Ask explicitly whether a new indicator is warranted. Candidates
+   are listed under "This list will need to increase" in `index.md`. Add one only with a
+   primary source, a trigger condition, and a row in `alerts-log.md`. Never drop one
+   silently; mark `RETIRED` with a reason.
+8. **Commit and push.**
+   - `unset GH_TOKEN GITHUB_TOKEN` first.
+   - Commit as David Moore <david@datamathcode.dev>.
+   - Subject: `Scenario sweep YYYY-MM-DD: N moved, M active`.
+   - Push to `main`. On rejection, pull and retry once, then report the failure.
+9. **Final response = the digest.**
+
+## Digest format
+
+```
+open-weights-watch / scenario indicators: N moved, M active.
+- #<n> <indicator>: <status> — <one clause> (<primary source domain>)
+Scenario reading: A <x>% / B <y>% / C <z>% (was A / B / C).
+Indicator set: unchanged | added #<n> (<name>) | retired #<n>
+Repo updated: <commit subject>
+```
+
+If nothing moved: `scenario indicators: quiet week — 0 moved, M active.` then the reading
+line and the repo line. Keep it under 10 lines.
+
+## Hard rules
+
+- Do not touch `watch/monitor.sh`, `watch/state/`, or any folder outside
+  `scenario-indicators/` and `alerts-log.md`.
+- Do not restate a rumor as fact. Label it.
+- Do not change the scenario probabilities by more than 10 points in one sweep without
+  saying why in `## Notes`.
+- Read-only research on external sites. Do not log in anywhere.
+- If a source is unreachable, say so for that indicator. Do not mark it `NOT TRIGGERED`
+  when you did not check.

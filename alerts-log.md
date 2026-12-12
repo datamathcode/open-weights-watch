@@ -594,3 +594,18 @@ AI KYC), including duplicates. Verified against primary sources; filed.
     "government vs open weights" framing (cnas.org).
 - Watch cron: 4x daily (07:00/11:00/15:00/19:00 US Eastern), Telegram alerts,
   monitor gates on Google News RSS diffs.
+
+
+## 2026-12-12 — structural: scenario indicators added
+
+- New folder `scenario-indicators/`: a six-indicator scoreboard for the "US bans open
+  weights" scenario, with a scenario frame (A / B / C) and a weekly sweep procedure
+  (`scenario-indicators/prompt.md`).
+- Baseline analysis behind the list:
+  `/opt/data/research/open-weights-ban-2026/reports/open-weights-after-a-us-ban.md`.
+- Baseline sweep: `scenario-indicators/sweeps/2026-12-12.md`. No indicator moved; the
+  scenario reading stays at A ~50-60%, B ~25-35%, C under 10%.
+- The list is explicitly open-ended. Six candidate additions are named in `index.md`; the
+  sweep procedure requires an explicit decision on the list each week.
+- Separate weekly job, Mondays 08:30 US Eastern. The 4x-daily news watch only updates
+  indicator rows when it files a related item.
