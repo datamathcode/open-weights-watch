@@ -19,7 +19,9 @@ Your job is narrow. You do not rewrite the repository. You advance one scoreboar
 
    Indicators 1-6 are foreign policy, 7-12 domestic, 13-16 cyber. Several are proxies;
    label a proxy reading as directional only. Never invent a number to fill a row.
-4. **Verify, do not aggregate.** A news headline is a lead. The status column may only
+4. **Verify, do not aggregate.** Check indicator 13 first: if a named-model attribution
+   has appeared since the last sweep, lead the digest with the TRIPWIRE line and move B
+   above 50%. A news headline is a lead. The status column may only
    cite a primary source: congress.gov, federalregister.gov, a Commission page, a company
    or ministry announcement. If only secondary reporting exists, write
    `REPORTED (secondary)` and never `MOVED`.

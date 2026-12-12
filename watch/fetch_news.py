@@ -23,6 +23,7 @@ QUERIES = [
     ("state-bills", 'state AI bill open source model restriction'),
     ("platforms", 'Hugging Face model restriction OR GitHub AI model takedown'),
     ("kyc-ai", 'AI KYC identity verification model download'),
+    ("cyber-attribution", 'open-weight model cyberattack attribution exploit'),
 ]
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) open-weights-watch/1.0"

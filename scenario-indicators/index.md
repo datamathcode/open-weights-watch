@@ -70,6 +70,10 @@ assessment. These four test whether that shift is real or rhetorical.
 | 15 | **Published capability threshold** | NIST, CAISI or AISI publishes an operational threshold for autonomous exploit generation, or a cyber capability tier that applies to open and closed models alike | nist.gov; caisi/nist publications; AISI reports | Not triggered. NIST called the Zhipu model the most cyber-capable open-weight model to date but published no threshold. | A (shifts to origin-neutral) |
 | 16 | **Platform takedown for cyber capability** | Hugging Face, GitHub or a major host removes or gates a model for offensive cyber capability, with or without a legal order | platform policy pages and transparency reports | Not triggered. | B (private enforcement) |
 
+**Indicator 13 is a tripwire.** The four-times-daily news watch alerts immediately on a
+named-model attribution and updates the row in the same commit; the sweep confirms rather
+than discovers it. Every other indicator moves only on the twice-monthly sweep.
+
 ## Reading the board
 
 - **1 and 2 moving together** is the clearest signal for Scenario B. Both are cheap for

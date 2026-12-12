@@ -55,6 +55,23 @@ scenario. When an item you file touches one of the indicators, update that row's
 scenario sweep job owns `scenario-indicators/sweeps/`. Do not drop or add an indicator unless the
 finding clearly warrants it; if it does, note the change in `alerts-log.md`.
 
+## Tripwire (indicator 13)
+
+One exception to the digest format. If any item names a **specific open-weight model** —
+not a model class, and not "Chinese AI" in general — as the tool used in a cyber
+intrusion, attack or exploit campaign, this is a tripwire:
+
+1. Lead the digest with `TRIPWIRE: #13 — <model> attributed in <incident>` as the first
+   line, before the normal count line.
+2. Update indicator 13's row in `scenario-indicators/index.md` in the same commit. If the
+   attribution is official or vendor-confirmed, set the scenario reading to B above 50%.
+3. If the attribution is not yet confirmed, still send:
+   `TRIPWIRE (unverified): #13 — <model> named in <incident>`.
+4. Do not wait for the twice-monthly sweep, and do not hold the alert while filing.
+
+A **capability** assessment is not a tripwire. A model that *can* build exploits is
+indicator 13 reading `NOT TRIGGERED`. An **attributed incident** is the trigger.
+
 ## Hard rules
 
 - Read-only research on external sites; do not log in anywhere.
