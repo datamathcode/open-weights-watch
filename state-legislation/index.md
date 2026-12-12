@@ -107,8 +107,28 @@ open-weights-specific found.
   (deployments-within-control only) survives into legislation; Becerra
   administration follow-through.
 
+## Virginia compute-restriction proposal (added 2026-12-12)
+
+- **Dec 10 2026 (governor's press release; primary):** Gov. Abigail Spanberger
+  announced a sweeping AI regulation and safety agenda for the **2027 General
+  Assembly session**. Two items touch open weights directly: (a) a
+  **first-in-the-nation** proposal letting the governor **restrict computing power
+  for dangerous AI models during a declared state of emergency**, backed by
+  **$1 million/day** fines; and (b) **criminal penalties for stripping safeguards
+  from open-weight AI models** to commit crimes. The agenda is framed against
+  Virginia being "the world's largest hub of compute power," calls for
+  congressional "National AI Guardrails," and builds on EO-22 (Virginia AI Task
+  Force). **No bill number yet** — a proposed agenda, not filed legislation.
+  https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html
+- **Relevance:** first state proposal of an emergency compute-restriction power.
+  Watch for the 2027 filing and whether a findings clause cites an AI cyber
+  incident (indicator #14). The safeguard-stripping penalty is a direct
+  open-weights hook.
+
 ## Follow-up items
 
 CT PA 26-15 text check; IL HB 5221 disposition; NY A5864; VA HB 30 official
 URL; DC sweep; MA conference outcome; CT PA 26-15 signing-date discrepancy;
-CA Dec 11 2026 EO text once signed (Politico preview only, as of filing).
+CA Dec 11 2026 EO text once signed (Politico preview only, as of filing);
+VA Spanberger compute-restriction + open-weight safeguard-stripping proposals
+once filed for the 2027 session.

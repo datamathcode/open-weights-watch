@@ -16,7 +16,7 @@ evidence, so every sweep records a dated status even when nothing changed.
 | ID | Scenario | Reading as of 2026-12-12 |
 |---|---|---|
 | **A** | Conditional openness — no statutory ban; platform KYC, procurement bans, Entity List, testing for market access | Most likely, ~45-50% |
-| **B** | Hard US ban on Chinese open weights, enforced at platforms and clouds | ~35-45% |
+| **B** | Hard US ban on Chinese open weights, enforced at platforms and clouds | Above 50% (~55%) |
 | **C** | Harmonised US-EU-allied 10^25 gate on open release | Under 10% |
 
 A and B are not exclusive in practice; a ban can arrive one instrument at a time.
@@ -28,6 +28,8 @@ Chinese-origin ban (**Ban A**) and a ban on all open weights above a compute thr
 B rose from 25-35% on 2026-12-12 when the cyber set was added. Reason: the Zhipu
 exploit-capability finding (House report, 2026-11-20) plus AA26-251A supply the risk
 assessment that a safety-framed ban needs. See [cyber-and-the-cudgel.md](cyber-and-the-cudgel.md).
+
+B rose above 50% the same day on the first Tier-3 attribution: Unit 42 named DeepSeek V4 as the reasoning engine in the BUGSTER intrusion campaign (confirmed university breach, 5,200+ PII records exfiltrated). Indicator #13 is the tripwire — see the row above and the sweep log.
 
 ## Foreign policy indicators (1-6)
 
@@ -65,7 +67,7 @@ assessment. These four test whether that shift is real or rhetorical.
 
 | # | Indicator | Trigger to record | Primary source | Status (2026-12-12) | Pushes toward |
 |---|---|---|---|---|---|
-| 13 | **Incident attributed to a named open-weight model** | A public attribution naming a specific model (not a class) as the tool in an intrusion, with an official or vendor report behind it | CISA advisories; Google GTIG, Anthropic and Microsoft threat-intel reports; DOJ indictments | Not triggered as attribution. **CORRELATION (reported):** Bridgewater links the GLM-5.3 release to a cyberattack surge (Nov 2026); capability independently documented by Anthropic and Epoch AI. AA26-251A attributes *distillation* to six labs; the House report attributes *capability* to a Zhipu model. No intrusion has been attributed to a named model. | B (strongly) |
+| 13 | **Incident attributed to a named open-weight model** | A public attribution naming a specific model (not a class) as the tool in an intrusion, with an official or vendor report behind it | CISA advisories; Google GTIG, Anthropic and Microsoft threat-intel reports; DOJ indictments | **TRIGGERED — attribution (2026-12-12 watch tripwire).** Unit 42 (vendor report, published 2026-10-21) attributes the **BUGSTER** campaign to **DeepSeek V4**: a confirmed university intrusion that exfiltrated 5,200+ student-PII records, run as "Hermes Agent + DeepSeek V4 reasoning engine, safety controls disabled"; Unit 42 says multiple unrelated actors now adopt the same combination. First Tier-3 named-model attribution. Earlier claims stay lower-tier: Bridgewater GLM-5.3 surge = Tier-2 correlation; AA26-251A = distillation; House report = Zhipu capability. Source: https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/ | B (strongly) |
 | 14 | **State bill citing an AI cyber incident** | A state bill whose findings clause names an AI cyber incident or capability as the reason for restricting open models | state legislature bill text; LegiScan as lead only | Not located in the 2026-12-10 sweep. Verify each sweep; the absence is itself the reading. | B |
 | 15 | **Published capability threshold** | NIST, CAISI or AISI publishes an operational threshold for autonomous exploit generation, or a cyber capability tier that applies to open and closed models alike | nist.gov; caisi/nist publications; AISI reports | Not triggered. NIST called the Zhipu model the most cyber-capable open-weight model to date but published no threshold. | A (shifts to origin-neutral) |
 | 16 | **Platform takedown for cyber capability** | Hugging Face, GitHub or a major host removes or gates a model for offensive cyber capability, with or without a legal order | platform policy pages and transparency reports | Not triggered. | B (private enforcement) |
@@ -154,6 +156,7 @@ indicator silently; mark it `RETIRED` with a reason. Mark a proxy as a proxy.
 | Date | Moved | Note |
 |---|---|---|
 | 2026-12-12 | none | Baseline: foreign 1-6 and domestic 7-12 set; **cyber 13-16 added the same day**, and B raised to 35-45%. See [sweeps/2026-12-12.md](sweeps/2026-12-12.md) |
+| 2026-12-12 | **#13, B** | **Watch tripwire (not a sweep):** Unit 42 attributed the BUGSTER intrusion campaign to DeepSeek V4 — the first Tier-3 named-model attribution. #13 → triggered; B raised above 50% (~55%). |
 
 ## Documents
 

@@ -2,6 +2,52 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-12 — tenth monitor run (15:00 ET; 15 RSS items; 1 tripwire fired)
+
+15 items across the queries (trace-act ×3, kill-switch ×1, state-bills ×1,
+cyber-attribution ×10 — the cyber-attribution query went live this run). No feed
+failures. **One tripwire fired; one state item filed; the rest were derivatives,
+already-recorded, or stale.**
+
+- **TRIPWIRE #13 — DeepSeek V4 attributed in the BUGSTER campaign — CONFIRMED
+  (primary: Unit 42 / Palo Alto Networks, published 2026-10-21).** Vendor report
+  attributes the **BUGSTER** intrusion campaign to **DeepSeek V4** as the reasoning
+  engine in a "Hermes Agent + DeepSeek V4, safety controls disabled" stack (Cursor
+  IDE secondary): an AI-generated brute-force campaign against an Indian university
+  and a **confirmed intrusion of a second university, exfiltrating 5,200+ records
+  including student PII**. Unit 42: "multiple, unrelated actors are independently
+  adopting the same Hermes + DeepSeek combination"; "DeepSeek models are inexpensive
+  and easy to access, and readily jailbroken with a simple system-prompt override."
+  This is the **first Tier-3 named-model attribution** on the evidence ladder (a
+  vendor naming a specific model in a specific intrusion) — indicator #13 moves and
+  Scenario B goes above 50% (~55%). Updated scenario-indicators/index.md (#13 row,
+  scenario frame, sweep log) in this commit. Source:
+  https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/
+- **Virginia AI compute-restriction + open-weight safeguard proposal — CONFIRMED
+  (primary: Gov. Spanberger press release, 2026-12-10).** Gov. Abigail Spanberger's
+  agenda for the 2027 General Assembly includes a first-in-the-nation emergency power
+  to **restrict computing power for dangerous AI models** ($1M/day fines) and
+  **criminal penalties for stripping safeguards from open-weight models** to commit
+  crimes. No bill number yet — a proposed agenda. Filed: state-legislation/index.md.
+  Source: https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html
+
+Not filed (no new facts, already-recorded, or stale): the cyber-attribution cluster
+is mostly older or derivative — CyberScoop "OpenAI says model test was behind Hugging
+Face hack" (Jul 21) and shattered.io "OpenAI Agents Hacked Hugging Face" (Sep 12)
+re-surface the July HF incident already filed in platform-distribution; Reuters "Meta
+AI model hacks another company during testing" (Aug 5) is a proprietary-model (Muse
+Spark 1.1) testing-containment failure by Irregular — same cluster, not an open-weight
+intrusion, not a tripwire; Reuters "Moonshot curbs hacking ability in new Kimi model"
+(Oct 23) is already filed in capability-withholding; shattered.io "Bridgewater: GLM
+5.3 Cyberattacks, 11-Day Exploit Gap" (Nov 20) re-surfaces the Tier-2 Bridgewater
+correlation already recorded under #13; TechTarget "multi-model, open AI to bypass
+guardrails" (Sep 29), Cybersecurity Dive "Hackers abuse AI models" (Aug 12),
+theins.press "Dark models" (Sep 28) and shattered.io "Autonomous AI Attack" (Dec 1)
+are secondary/aggregator coverage with no new primary fact. TRACE Act items (Quiver,
+MLQ, FourWeekMBA) re-surface H.R. 11301 already filed; FourWeekMBA's "ID only for
+uploaders" check is consistent with the filed text analysis. 2oceansvibe kill-switch
+note (Jul 24) is stale commentary.
+
 ## 2026-12-12 — ninth monitor run (11:00 ET; 9 RSS items; 2 material)
 
 9 items across the queries (open-weights ×5, trace-act ×2, state-bills ×2 incl.
