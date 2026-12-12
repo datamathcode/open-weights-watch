@@ -676,3 +676,19 @@ AI KYC), including duplicates. Verified against primary sources; filed.
 - Counterweight recorded: CSET's 2026-11-23 analysis finds technical indicators worsening
   while real-world impact data is flat or better, so the policy is preventive, not remedial.
 - Candidate list extended to ten (incident-reporting mandate; cyber insurance underwriting).
+
+
+## 2026-12-12 — tripwire wired; evidence ladder added after the GLM-5.3 correlation
+
+- `watch/fetch_news.py`: eighth query, `open-weight model cyberattack attribution exploit`.
+  Test run returned 11 items, including the Bridgewater/GLM-5.3 coverage.
+- `watch/prompt.md`: tripwire rule. A named-model attribution in an intrusion leads the
+  digest with `TRIPWIRE: #13 ...` and posts immediately, not on the twice-monthly sweep.
+- `scenario-indicators/index.md`: evidence ladder added — capability, correlation,
+  attribution. Only attribution moves #13.
+- Row 13 status updated to `CORRELATION (reported)`: Bridgewater links the GLM-5.3 release
+  to a cyberattack surge; Anthropic and Epoch AI document the exploit capability. This is
+  not an attribution and the row does not move.
+- Scenario reading unchanged: A 45-50%, B 35-45%, C under 10%.
+- Ops note: the gh credential helper needed GH_CONFIG_DIR=/opt/data/home/.config/gh after
+  the gateway restart; fixed repo-locally so the watch job can push again.

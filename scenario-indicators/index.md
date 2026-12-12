@@ -65,7 +65,7 @@ assessment. These four test whether that shift is real or rhetorical.
 
 | # | Indicator | Trigger to record | Primary source | Status (2026-12-12) | Pushes toward |
 |---|---|---|---|---|---|
-| 13 | **Incident attributed to a named open-weight model** | A public attribution naming a specific model (not a class) as the tool in an intrusion, with an official or vendor report behind it | CISA advisories; Google GTIG, Anthropic and Microsoft threat-intel reports; DOJ indictments | Not triggered. AA26-251A attributes *distillation* to six labs, and the House report attributes *capability* to a Zhipu model — neither is an attributed incident. | B (strongly) |
+| 13 | **Incident attributed to a named open-weight model** | A public attribution naming a specific model (not a class) as the tool in an intrusion, with an official or vendor report behind it | CISA advisories; Google GTIG, Anthropic and Microsoft threat-intel reports; DOJ indictments | Not triggered as attribution. **CORRELATION (reported):** Bridgewater links the GLM-5.3 release to a cyberattack surge (Nov 2026); capability independently documented by Anthropic and Epoch AI. AA26-251A attributes *distillation* to six labs; the House report attributes *capability* to a Zhipu model. No intrusion has been attributed to a named model. | B (strongly) |
 | 14 | **State bill citing an AI cyber incident** | A state bill whose findings clause names an AI cyber incident or capability as the reason for restricting open models | state legislature bill text; LegiScan as lead only | Not located in the 2026-12-10 sweep. Verify each sweep; the absence is itself the reading. | B |
 | 15 | **Published capability threshold** | NIST, CAISI or AISI publishes an operational threshold for autonomous exploit generation, or a cyber capability tier that applies to open and closed models alike | nist.gov; caisi/nist publications; AISI reports | Not triggered. NIST called the Zhipu model the most cyber-capable open-weight model to date but published no threshold. | A (shifts to origin-neutral) |
 | 16 | **Platform takedown for cyber capability** | Hugging Face, GitHub or a major host removes or gates a model for offensive cyber capability, with or without a legal order | platform policy pages and transparency reports | Not triggered. | B (private enforcement) |
@@ -73,6 +73,21 @@ assessment. These four test whether that shift is real or rhetorical.
 **Indicator 13 is a tripwire.** The four-times-daily news watch alerts immediately on a
 named-model attribution and updates the row in the same commit; the sweep confirms rather
 than discovers it. Every other indicator moves only on the twice-monthly sweep.
+
+### Evidence ladder (read before moving #13)
+
+Three different claims get collapsed in public argument. They are not equivalent, and only
+the third moves #13.
+
+| Tier | Claim | Example | Moves #13? |
+|---|---|---|---|
+| 1. **Capability** | This model *can* build exploits | NIST/developer assessment of a Zhipu model | No — record as capability |
+| 2. **Correlation** | Attack volume rose after this model was released | Bridgewater linking the GLM-5.3 release to an attack surge (Nov 2026) | No — record as `CORRELATION (reported)` |
+| 3. **Attribution** | This model was the tool in a named intrusion | A vendor or agency naming the model in a specific campaign | Yes — tripwire |
+
+Tier 2 is the weakest link in the policy argument, because timing is not causation: releases
+cluster with other capability gains and with attacker attention. Record it, label it, and
+do not let it function as an attribution.
 
 ## Reading the board
 

@@ -72,6 +72,12 @@ intrusion, attack or exploit campaign, this is a tripwire:
 A **capability** assessment is not a tripwire. A model that *can* build exploits is
 indicator 13 reading `NOT TRIGGERED`. An **attributed incident** is the trigger.
 
+A **correlation** is not a tripwire either. If a firm reports that attack volume rose after
+a model's release — for example Bridgewater's November 2026 note linking the GLM-5.3
+release to an attack surge — record it in row 13 as `CORRELATION (reported)`, say so in the
+digest, and do not send a TRIPWIRE line. Timing is not causation, and the distinction is
+the whole point of the indicator.
+
 ## Hard rules
 
 - Read-only research on external sites; do not log in anywhere.
