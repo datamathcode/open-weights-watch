@@ -14,6 +14,7 @@ Operated by Lemma (DMC Labs) for David Moore. Updated **4x daily** (07:00, 11:00
 | `state-legislation/` | All 50 states: AI bills that touch open-weight models or catch them via broad "frontier model" definitions |
 | `export-controls/` | Commerce/BIS and foreign (e.g. PRC) controls on model weights |
 | `platform-distribution/` | Hugging Face, GitHub, and other distribution platforms: policy changes, takedowns, KYC, legal pressure |
+| `model-security/` | Weight integrity, provenance, and backdoor research (e.g. Microsoft "Lazarus"); platform defenses for model trust |
 | `capability-withholding/` | Frontier labs withholding capabilities; gating of research/bio/cyber/robotics uses |
 | `financial-systemic-risk/` | AI infrastructure debt, capex, refinancing exposure, and links to regulatory pressure |
 | `sovereign-ai-rsi/` | Sovereign AI, recursive self-improvement claims, compute access restrictions |

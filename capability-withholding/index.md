@@ -108,6 +108,27 @@ biotech, and robotics uses; self-imposed release controls.
 - Sources: http://www.chinadaily.com.cn/a/202612/09/WS6b197879e4b03ebf851a141b.html ;
   https://www.straitstimes.com/asia/east-asia/chinese-firms-delay-ai-releases-over-cyber-security-concerns-media (AFP)
 
+### Synthesis — PRC flagship releases skewing closed (added 2026-12-11)
+
+- The Defiant (Dec 11 2026, secondary): **five recent Chinese AI flagship
+  models debuted without open weights**; as of Dec 11 only Moonshot's
+  **Kimi K3.1 Pro** had released weights. **MiniMax and Z.ai** said they
+  plan to release theirs **after safety work**. (Full flagship list not
+  extractable from the page body; only the named labs above are verified
+  here.)
+- Consistent with the primary-sourced entries above (kimi.ai release
+  policy; z.ai GLM-5.3 delayed-weights policy; MiniMax M4 cryptanalysis
+  gating per SCMP/China Daily; DeepSeek weighing parameter withholding per
+  China Daily/AFP). Verdict: **PARTIALLY SUPPORTED** as a standalone
+  synthesis — the underlying withholding facts are CONFIRMED at primary
+  source, but the "five flagships" count could not be independently
+  enumerated from the secondary article.
+- Relevance: strengthens the supply-side narrative restriction-side actors
+  (TRACE Act supporters) cite — the PRC's own flagship labs are gating or
+  delaying weights on safety grounds even as US bills propose KYC for
+  downloads.
+- Source: https://thedefiant.io/frontier/ai/five-chinese-ai-flagships-debut-without-open-weights
+
 ### Anthropic — pause-coordination advocacy
 
 - RAND records Anthropic calling for a global mechanism to coordinate a
@@ -133,3 +154,4 @@ biotech, and robotics uses; self-imposed release controls.
 | Weighing withholding frontier-model parameters; four risk categories | DeepSeek | 2026-12-03 | Cyberattacks, chem/bio, manipulation, loss-of-control; differentiated measures by risk; no final decision | chinadaily.com.cn (above); straitstimes.com (AFP) |
 | "Tiered openness" framing for PRC industry | academia (Tongji) via China Daily | 2026-12-09 | Lower-risk models open; high-risk capabilities via controlled interfaces | chinadaily.com.cn (above) |
 | Pause-coordination call | Anthropic | 2026 | Via RAND | rand.org (above) |
+| Five Chinese flagships debut without open weights; only Kimi K3.1 Pro released by 12/11; MiniMax + Z.ai after safety work | multiple (Moonshot, MiniMax, Z.ai named) | 2026-12-11 | PARTIALLY SUPPORTED (secondary synthesis; underlying facts primary-confirmed above) | thedefiant.io (above) |

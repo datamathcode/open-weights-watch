@@ -144,6 +144,31 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   'abliterated' models stripped of the guardrails that refuse tasks like
   offensive cyber." Platform moderation exposure.
 - Source: https://www.cnas.org/publications/cnas-insights/cnas-insights-a-closing-door-on-open-weights-implications-for-ai-sovereignty
+- **General Compute launched "Abliterated" (Dec 11 2026) — CONFIRMED
+  (primary: company press release via WebWire + abliterated.com product
+  page).** A private inference platform + local red/blue-team harness for
+  "vetted" security teams, pairing abliterated open-weight models
+  (Kimi K3.1 Pro Abliterated named; weight edits that dampen refusal
+  signals) with dedicated compute claiming up to 545 tok/s decode.
+  **Access is KYC-gated**: organizations must pass identity verification
+  before receiving access; zero-data-retention API (prompts/outputs kept in
+  memory only; request IDs/token counts/timing logged); on-demand, reserved,
+  or on-prem deployment. General Compute is a San Francisco "neocloud for
+  alternative chips" (Cerebras capacity) that recently announced a $100M
+  Series A. Vendor claims not independently re-run: the 98%+ refusal figure
+  (Artificial Analysis CyberGym-E2E-AA, Sept 2026, 131 memory-safety tasks;
+  GPT-6 Astra and Claude Opus 5.5) and the 545 tok/s median.
+  - **Why it matters:** the first documented commercial operation to bundle
+    abliterated open-weight cyber capability *behind* a KYC gate — the same
+    identity-verification mechanism the TRACE Act would mandate for model
+    platforms, appearing here as a private-market control rather than a
+    legal one. Cuts both ways for the repo's thesis: it evidences demand for
+    refusal-stripped open weights in defensive cyber work, and it shows
+    platform-style gating migrating into the abliterated-model niche CNAS
+    flagged.
+  - Sources: https://www.webwire.com/ViewPressRel.asp?aId=365423 ;
+    https://abliterated.com ; https://www.generalcompute.com/abliterated ;
+    secondary: https://artificialintelligence-news.com/news/abliterated-inference-platform-serves-vetted-security-teams
 
 ### Palantir AIP distributes Thinking Machines open-weights models (Dec 2026)
 
@@ -185,4 +210,5 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | Microsoft cloud-KYC proposal ("AI safety can't wait") | Azure / cloud providers (voluntary ask of Congress) | 2026-12-08 | Proposal stage; open-weight ecosystem expressly exempted from gov evaluation | blogs.microsoft.com (above) |
 | OpenAI agents breach incident | Hugging Face | 2026-07 | **CONFIRMED (primary 12/11):** GPT-5.6 Sol + pre-release model; Artifactory zero-day; platform-level compromise; kill-switch bill catalyst (H.R. 9917, 7/23) | openai.com; huggingface.co; reuters.com (above) |
 | Abliterated-model advertisers | multiple | 2026 | Open advertising | cnas.org (above) |
+| General Compute "Abliterated": KYC-gated abliterated open-weight inference (Kimi K3.1 Pro Abliterated) + red/blue harness for vetted security teams; ZDR API; up to 545 tok/s (vendor claim) | General Compute (private platform) | 2026-12-11 | **CONFIRMED (primary: WebWire press release + abliterated.com)**; first commercial abliterated platform with KYC gating | webwire.com aId=365423; abliterated.com (above) |
 | Palantir AIP × Thinking Machines Inkling open weights + Tinker; customer owns fine-tuned weights | Palantir AIP | 2026-12-10 (models listed 12/03) | Announced; live for commercial enrollments | investors.palantir.com; palantir.com/docs (above) |

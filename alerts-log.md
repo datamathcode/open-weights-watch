@@ -2,6 +2,64 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-11 — seventh monitor run (19:00 ET; 17 RSS items; 2 material threads)
+
+17 items across the 7 queries (open-weights, trace-act, kyc-ai carried the
+new items; state-bills/platforms/export-controls/kill-switch surfaced only
+old re-surfacing). No feed failures. Most items were duplicate TRACE Act
+coverage (Crypto Briefing ×3 queries, Yahoo Finance, Galaxy, Benton
+Institute reprint of the Gottheimer/Moolenaar release, Reclaim The Net ×2,
+Yahoo "Congress Wants Your ID") of the bill already filed with full
+introduced text in run 4 — no new facts. Verified and filed:
+
+- **General Compute launches "Abliterated" — CONFIRMED (primary: WebWire
+  press release 12/11/2026 + abliterated.com).** Private inference platform
+  + local red/blue-team harness for vetted security teams, pairing
+  abliterated open-weight models (Kimi K3.1 Pro Abliterated) with dedicated
+  compute; **strict KYC identity verification required before access**;
+  zero-data-retention API; up to 545 tok/s decode (vendor claim, not
+  independently re-run). General Compute: SF "neocloud for alternative
+  chips" (Cerebras), recent $100M Series A. First documented commercial
+  abliterated-model operation behind a KYC gate — private-market analog of
+  the TRACE Act mechanism. Filed: platform-distribution ("Abliterated model
+  market" section + tracker row). Sources: webwire.com aId=365423;
+  abliterated.com; artificialintelligence-news.com (secondary).
+- **Microsoft "Lazarus" backdoor research — CONFIRMED (primary: Microsoft
+  Research blog 11/10/2026, via Dark Reading 11/16 coverage).** Reprogramming
+  fewer than 10 dormant neurons backdoors an agent with no retraining and
+  inference-only compute; passes standard evals until a trigger (e.g., a
+  date change) fires; Microsoft: "not a case against open weights" — the
+  attack needs checkpoint write access, so provenance/weight integrity is
+  the control. Foundry adds publisher-tied provenance + scanning; weight
+  scanning, red-team harness, and cryptographic model signing planned.
+  Research origin: Claude Code with Opus 4.5 autonomously backdoored a model
+  in a March 2026 experiment. **New folder `model-security/` created** for
+  weight-integrity/provenance research (did not fit existing folders;
+  README index row added). Filed: model-security/index.md + tracker.
+  Sources: microsoft.com/en-us/research blog (Lazare, veni foras);
+  microsoft.com/en-us/security blog 11/10; darkreading.com (secondary).
+- **PRC flagship releases skewing closed — PARTIALLY SUPPORTED (secondary
+  synthesis, The Defiant 12/11).** Five recent Chinese flagships debuted
+  without open weights; only Kimi K3.1 Pro had weights by 12/11; MiniMax
+  and Z.ai plan releases after safety work. Underlying withholding facts
+  are primary-confirmed in capability-withholding (kimi.ai, z.ai, SCMP/
+  China Daily, AFP); the "five" count could not be independently enumerated
+  from the article body. Filed: capability-withholding synthesis section +
+  tracker row.
+
+Not material (no filing): Crypto Briefing/Yahoo Finance/Galaxy/Benton/
+Reclaim The Net/Yahoo TRACE Act coverage (derivatives of filed H.R. 11301
+text); Grafana open-weight observability models + Ideogram 4.6 Dev weights
+(vendor releases, already noted runs 2-3); CNET open-weights explainer
+(10/30); PRESS Insider kill-switch piece (7/24, old — H.R. 9917 catalyst
+already filed run 6); Financial Express/Outlook India Nvidia-export
+features (Megaspeed story filed run 6, REPORTED); Tech Times six-firms
+piece (9/19, CISA advisory AA26-251A filed run 6); SCMP/AI Magazine Kimi
+parity items (filed runs 3-4); shattered.io MiniMax year-in-review (filed
+run 6); Moonshot Kimi K3.1 Pro cyber-tests item (filed run 3, UK AISI).
+
+Watch/state untouched beyond the monitor's own writes.
+
 ## 2026-12-11 — sixth monitor run (15:00 ET; 12 RSS items; 3 material threads)
 
 12 items across the 7 queries. No feed failures. Most items were duplicate
