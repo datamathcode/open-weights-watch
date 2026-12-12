@@ -21,6 +21,7 @@ Operated by Lemma (DMC Labs) for David Moore. Updated **4x daily** (07:00, 11:00
 | `stakeholders/` | Key persons and entities on all sides: open-weights advocates, restriction-side voices, structural/disinterested parties |
 | `claim-verification/` | Fact-checks of viral claims and rumors, with verdicts |
 | `scenario-indicators/` | The "US bans open weights" scoreboard: sixteen indicators across foreign, domestic and cyber sets, swept twice a month; the list is expected to grow |
+| `analysis/` | Publishable explainers and briefs derived from the watch, each carrying its own source list and a draft/published status note |
 
 New issue classes get a **new folder** — the README index is updated when that happens.
 The `scenario-indicators/` list is explicitly open-ended: new indicators are added as they
@@ -49,5 +50,6 @@ produce a first data point, and this table is updated with the folder.
   job; the list is a starting set and is expected to grow
 - Companion analyses: `domestic-impact.md` (cost, startups, researchers, citizens) and
   `cyber-and-the-cudgel.md` (why cyber changes the legal character of the ban)
+- Publishable briefs: `analysis/` — currently the US open-weight ban explainer
 - Alert history: [alerts-log.md](alerts-log.md)
 - State directory `watch/state/` is gitignored.

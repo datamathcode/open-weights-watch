@@ -692,3 +692,17 @@ AI KYC), including duplicates. Verified against primary sources; filed.
 - Scenario reading unchanged: A 45-50%, B 35-45%, C under 10%.
 - Ops note: the gh credential helper needed GH_CONFIG_DIR=/opt/data/home/.config/gh after
   the gateway restart; fixed repo-locally so the watch job can push again.
+
+
+## 2026-12-12 — new folder: analysis/ ; verified blog draft filed
+
+- Created `analysis/` for publishable briefs, with a README row and a status banner rule
+  (draft/published marked in an HTML comment; the sweep must not edit these files).
+- Filed `analysis/us-open-weight-ban-explainer.md`: the corrected draft. Four lifted
+  quotations removed, the 10^25 statutory-ban premise corrected (it is the EU Art. 51
+  presumption, not a US bill), China's draft given as 40+ technologies, the UK removed from
+  the aligner bloc, Italy/India/Mistral wording corrected, and a cyber section added.
+- Verification of the two thin items: Mistral's 2026-08-11 third-party open-model hosting is
+  CONFIRMED against Mistral's own newsroom, but GLM-5.2 was retired 2026-10-31 and the claim
+  was stale; India's "anchored on Qwen/DeepSeek derivatives" is PARTIALLY SUPPORTED and was
+  rewritten — the Mission is open-weight-friendly, not built on Chinese bases.

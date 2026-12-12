@@ -161,4 +161,6 @@ indicator silently; mark it `RETIRED` with a reason. Mark a proxy as a proxy.
   researchers and citizens, and why Ban A and Ban B differ structurally.
 - [cyber-and-the-cudgel.md](cyber-and-the-cudgel.md) — how cyber risk changes the legal
   character of the ban, and the distillation-to-KYC bridge.
+- [../analysis/us-open-weight-ban-explainer.md](../analysis/us-open-weight-ban-explainer.md)
+  — the public explainer, checked against primary sources.
 - [prompt.md](prompt.md) — sweep procedure.
