@@ -2,6 +2,43 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-12 — ninth monitor run (11:00 ET; 9 RSS items; 2 material)
+
+9 items across the queries (open-weights ×5, trace-act ×2, state-bills ×2 incl.
+one duplicate). No feed failures. Two items were material; both were
+enrichments of already-filed entries:
+
+- **Checkpoint-forensics independent verification — CONFIRMED (secondary: IEEE
+  Spectrum, 12/11/2026, Lucas Laursen).** The Institute for Progress (Tim Fist)
+  verified Will DePue's Blackwell-weight-fingerprint results and published a
+  verification repo; Bojie Li independently verified as well. Fist: "an
+  interesting result, a robust result." Caveats filed: method cannot prove chip
+  location; labs can defeat it once public; real tracking needs arms-control-
+  style monitoring (DePue: "The nuclear arms control world has a lot of
+  parables here"). No US government determination as of 2026-12-12. Updated:
+  export-controls/index.md (entry + tracker) and scenario-indicators row 6.
+  Sources: spectrum.ieee.org/ai-model-forensics-chip-origins;
+  github.com/Institute-for-Progress/checkpoint-forensics-verification-public;
+  github.com/bojieli/checkpoint-forensics.
+- **Trump/Vance saw Huang as open-weight protector — REPORTED (Reuters
+  exclusive, 11/23/2026, anonymous sources; older item re-surfacing in RSS).**
+  Trump and Vance personally intervened in the Nvidia board's reinstatement of
+  Jensen Huang (resigned 11/12 after extramarital-affair reports incl. an
+  alleged Chinese spy), convinced he alone protected American-made open-weight
+  models. Same piece: Nvidia agreed in Aug 2026 to buy Hugging Face (~$13B per
+  Business Insider); Nvidia invests in Reflection AI (first open model Oct
+  2026); Trump admin weighed a Chinese-AI-use disclosure rule (Reuters 11/18);
+  House Republicans urged support for US open-weight developers (11/20).
+  Filed: stakeholders/index.md (Nvidia row) + open-weights-side.md (US
+  administration row). Source:
+  reuters.com/world/us/trump-saw-nvidias-huang-protector-open-weight-ai-models-sources-say-2026-11-23/.
+
+Not filed (no new facts): CNBC Amazon Ergo re-run (filed at baseline); AOL/Guardian
+UK-AISI cyber-parity item (filed run 8); OpenTools/Briefs Finance TRACE Act explainers
+(derivatives of filed H.R. 11301); HackerNoon Qwen3-14B download-ranking listicle
+(no policy content); Latham & Watkins AI Action Plan note (Jul 2025, stale,
+cross-listed under state-bills).
+
 ## 2026-12-12 — eighth monitor run (07:00 ET; 23 RSS items; 4 material threads + 1 enrichment)
 
 23 items across the 7 queries (open-weights, trace-act, export-controls,
@@ -609,3 +646,15 @@ AI KYC), including duplicates. Verified against primary sources; filed.
   sweep procedure requires an explicit decision on the list each week.
 - Separate weekly job, Mondays 08:30 US Eastern. The 4x-daily news watch only updates
   indicator rows when it files a related item.
+
+
+## 2026-12-12 — scenario indicators extended to twelve (domestic set added)
+
+- Added `scenario-indicators/domestic-impact.md`: what a ban does to US large businesses,
+  startups, researchers and individual citizens; separates a Chinese-origin ban (Ban A)
+  from a ban on all open weights above a threshold (Ban B).
+- Domestic indicators 7-12 added to `scenario-indicators/index.md`: enterprise inference
+  billing, startup re-platforming, university export-compliance postings, download
+  geography, court challenges, grey-market pricing. Several are proxies and are labelled.
+- Sweep procedure updated to twelve indicators with a foreign/domestic split in the digest.
+- No indicator moved. Scenario reading unchanged: A ~50-60%, B ~25-35%, C under 10%.

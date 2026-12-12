@@ -125,11 +125,23 @@ enforcement, and authority-mapping analyses.
   evidence that export controls on chips did not stop Chinese frontier
   development — and it is only possible *because* the models are open:
   the analysis required public weights. Independent coverage: Scientific
-  American; The Register (11/13/2026). No US government action or
-  determination on the report as of 2026-12-10.
+  American; The Register (11/13/2026); IEEE Spectrum (12/11/2026).
+- **Independent verification (added 2026-12-12, IEEE Spectrum 12/11/2026):**
+  the Institute for Progress (Tim Fist, president) verified DePue's results
+  and published a verification repository; at least one other independent
+  researcher (Bojie Li) did likewise. Fist: "an interesting result, a robust
+  result… useful to have multiple lines of evidence." Caveats DePue and Fist
+  both note: the method cannot prove where chips were located; once public,
+  labs could alter initialization to hide the signature; advanced chip
+  tracking will need arms-control-style monitoring (trade data, satellite
+  imagery). DePue: "The nuclear arms control world has a lot of parables
+  here." No US government determination on the report as of 2026-12-12.
 - Sources: https://unemploymentlabs.com/checkpoint-forensics ;
   https://www.scientificamerican.com/article/chinese-ai-models-reveal-clues-pointing-to-restricted-blackwell-chips ;
-  https://www.theregister.com/ai-and-ml/2026/11/13/chinese-ai-labs-are-training-models-on-nvidias-blackwell-despite-export-controls-says-ex-openai-engineer/5309891
+  https://www.theregister.com/ai-and-ml/2026/11/13/chinese-ai-labs-are-training-models-on-nvidias-blackwell-despite-export-controls-says-ex-openai-engineer/5309891 ;
+  https://spectrum.ieee.org/ai-model-forensics-chip-origins ;
+  https://github.com/Institute-for-Progress/checkpoint-forensics-verification-public ;
+  https://github.com/bojieli/checkpoint-forensics
 
 ### Gray-market chip network: Megaspeed ~$12B (WSJ-reported, Nov 2026) — REPORTED (secondary corroboration)
 
@@ -214,7 +226,7 @@ enforcement, and authority-mapping analyses.
 | China draft controls, 40 techs | MOFCOM/MOST | 2026-10-16 | Draft | cnas.org (above) |
 | DeepSeek federal exclusion | DHS | July 2026 (public Oct 2026) | In force per report | homeland.house.gov (above) |
 | **Model-weights controls RESCINDED** | BIS | effective 2026-11-19 | Final (IFR); comments due 2027-01-19 | federalregister.gov (above) |
-| Checkpoint forensics: Blackwell fingerprints in 6 Chinese models (DeepSeek V4, Kimi K3/K3.1-Pro, MiniMax-M3, Ling-3.1-flash) | Unemployment Labs (independent; ex-OpenAI researcher) | 2026-11-12 | Published report; no US government determination as of 2026-12-10 | unemploymentlabs.com/checkpoint-forensics (above) |
+| Checkpoint forensics: Blackwell fingerprints in 6 Chinese models (DeepSeek V4, Kimi K3/K3.1-Pro, MiniMax-M3, Ling-3.1-flash) | Unemployment Labs (independent; ex-OpenAI researcher) | 2026-11-12 | Published report; **independently verified** by Institute for Progress + Bojie Li (IEEE Spectrum 12/11); no US government determination as of 2026-12-12 | unemploymentlabs.com/checkpoint-forensics; spectrum.ieee.org/ai-model-forensics-chip-origins (above) |
 | China draft controls — open-weight mechanics (thresholds; automatic licensing for new open-sourcing; public weights excluded) | MOFCOM/MOST | 2026-10-16 (comments closed 2026-11-15) | Draft; interim registration in effect | CSA research note; SCMP (above) |
 | Rhodium Group "Winter Is Coming" — Chinese models' open/cheap/good-enough edge eroding | Rhodium Group (analysis) | 2026-12-10 | Published analysis | rhg.com (above) |
 | CSET "Legal Limitations on the Use of Export Controls for AI Models" — Commerce deference; prerelease licensing recommendation; weights-vs-outputs clarity; internal-model controls likely incentivize secrecy | CSET (Georgetown; Micah Musser) | 2026-12-10 | Published issue brief | cset.georgetown.edu (above) |
