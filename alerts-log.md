@@ -2,6 +2,36 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-13 — thirteenth monitor run (11:00 ET; 6 RSS items; 0 material — quiet tick)
+
+6 items across queries (open-weights ×1, trace-act ×1, state-bills ×3,
+kyc-ai ×1). No feed failures. **No tripwire:** no item names a specific
+open-weight model as the tool in an intrusion campaign. Nothing material —
+all six are derivative, stale, or noise:
+
+- Nvidia/Microsoft "rally big tech" (Yahoo Finance, 12/13 12:30 GMT) —
+  Yahoo redistribution of the Benzinga 12/11 story; derivative of the
+  Politico 9/28 lobbying-call story already filed in federal-legislation
+  (Industry lobbying section cites the Benzinga URL). Flagged derivative
+  in the twelfth run as well.
+- "China says US bill on tracing AI use aims to 'suppress other
+  countries'" (TAG24, 12/10) — AFP wire syndication of the PRC MFA Dec 10
+  briefing; filed run 1 with the primary transcript
+  (fmprc.gov.cn/.../t20261210_12077035.html). The filed entry already
+  notes the AFP "suppress other countries" rendering differs from the
+  official transcript wording.
+- TechCrunch "OpenAI is scared of open-weight models" (7/20), "Anthropic's
+  new Fable release is cheaper, less restrictive" (9/1), "Is Anthropic
+  limiting the release of Mythos..." (4/9) — stale commentary/product
+  news; the Fable/Mythos subject is already covered in export-controls and
+  stakeholders files.
+- YourStory "Equal... financial data sharing" (3/2025) — feed noise on the
+  kyc-ai query; fintech consent-based data sharing, unrelated to AI KYC
+  regulation.
+
+No indicator movement; scenario reading unchanged (A ~45-50%, B above 50%
+(~55%), C under 10%).
+
 ## 2026-12-13 — twelfth monitor run (07:00 ET; 17 RSS items; 2 material)
 
 17 items across queries (open-weights ×6, trace-act ×2, export-controls ×2,
