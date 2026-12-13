@@ -2,6 +2,54 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-13 — fourteenth monitor run (15:00 ET; 7 RSS items; 1 material)
+
+7 items across queries (open-weights ×2, kill-switch ×1, state-bills ×3,
+platforms ×1; the shattered.io lobbying piece appears under two queries —
+6 unique). No feed failures. **No tripwire:** no item names a specific
+open-weight model as the tool in an intrusion campaign. **One material
+filing; the rest derivative, stale, or already-recorded.**
+
+- **Vercel AI Gateway Production Index 2026 — CONFIRMED (primary:
+  vercel.com/blog "The State of Production AI in 2026," summarized by The
+  Neuron 12/13).** Open-weight models went from **7% to 62% of gateway
+  tokens** in 11 months (peak >75% Sept); 31% of spend. **Z.ai + Moonshot
+  went <2% → 25% of spend**, and **US-headquartered hosts took 96 cents of
+  every dollar** spent on Chinese open-weight models in November — direct
+  production evidence of the enforcement-leakage pattern (a Chinese-origin
+  ban would not stop US providers monetizing those models). Anthropic's
+  spend share fell 69%→40% even as spend grew 8x; agents ≈89% of November
+  spend. Filed: platform-distribution/index.md (new section + tracker note);
+  **scenario-indicators row 10 status updated** with the 12/13 data point
+  (no trigger movement; leakage pattern intact).
+  https://vercel.com/blog/the-state-of-production-ai-in-2026 ;
+  https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic
+
+Not filed (stale / derivative / already-recorded):
+
+- Nvidia/Microsoft "Lobby on 3 Fronts" (shattered.io 12/13, under two
+  queries) — synthesis of the Politico 12/10 call-records story and Benzinga
+  12/11 already filed in federal-legislation (Industry lobbying) and
+  stakeholders; the only near-new detail (kill-switch-as-backdoor-ban
+  framing, Google/OpenAI absence from the invitation list) is already in the
+  filed entry.
+- "Sen. Paul blocks Sen. Kennedy's AI kill-switch bill" (OANN, 9/17) —
+  stale re-surface of the Sept 16 unanimous-consent block already filed in
+  stakeholders/restriction-side.md with the senate.gov record.
+- "Nvidia closes in on Hugging Face acquisition" (TechCrunch, 8/26) —
+  already recorded in stakeholders/index.md (Nvidia row: ~$13B per Business
+  Insider, Aug 2026 agreement).
+- "Spanberger seeks power to restrict dangerous AI models in emergencies"
+  (Virginia Mercury, 12/10) — secondary coverage of the 12/10 governor's
+  press release already filed in state-legislation (primary source on file);
+  no new facts.
+- "Anthropic sent a takedown notice to a dev trying to reverse-engineer its
+  coding tool" (TechCrunch, 4/2025) — stale; closed-model takedown story,
+  not open-weight distribution policy.
+
+No indicator status changed beyond the row-10 data point above. Scenario
+reading unchanged (A ~45-50%, B above 50% (~55%), C under 10%).
+
 ## 2026-12-13 — thirteenth monitor run (11:00 ET; 6 RSS items; 0 material — quiet tick)
 
 6 items across queries (open-weights ×1, trace-act ×1, state-bills ×3,

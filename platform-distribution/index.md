@@ -231,6 +231,52 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   https://huggingface.co/Cloudflare/clef-2 ;
   https://blog.cloudflare.com/clef-decision-models (Clef/Clef-flash launch, Oct 2026)
 
+### Vercel AI Gateway Production Index 2026 — open-weight majority volume (filed 2026-12-13)
+
+- **CONFIRMED (primary: Vercel blog, "The State of Production AI in 2026,"
+  AI Gateway Production Index year-in-review, data window Dec 2025–Nov 2026;
+  summarized by The Neuron 12/13/2026).** Anonymized, aggregated traffic from
+  paid teams on Vercel AI Gateway — a major US inference platform:
+  - **Open-weight models went from 7% of gateway tokens (Dec 2025) to 62%
+    (Nov 2026)** — 9x in 11 months; peak >75% in September. Open-weight spend
+    share: 31%. For the median team, closed models cost ~3x per token vs
+    open-weight.
+  - **Chinese labs supply most open-weight volume, US hosts collect the
+    money.** Z.ai + Moonshot went from <2% to 25% of gateway spend. Chinese
+    labs were ~9/10 of open-weight tokens Dec–Sep. US-headquartered inference
+    providers took **96 cents of every dollar** spent on Chinese open-weight
+    models in November (up from <1 in 10 tokens served the prior December).
+    Vercel frames this as "Made in China. Billed by America" (Neuron
+    rendering); the report's own framing: separation of lab and host matters
+    for procurement/compliance (US-based processing, zero data retention).
+  - **Closed-lab dollars still dominate but shares are shrinking:**
+    Anthropic led every month; spend grew 8x while share fell 69%→40%.
+    OpenAI spend grew 21x, share 9%→13%. Google 7.5x, share 14%→8%.
+    Anthropic+OpenAI+Google = ~3/5 of November gateway dollars (from 9/10).
+    Among teams >10B tokens/month, their share fell 92%→58%.
+  - **Churn is severe:** 421 new models went live; ~3 in 4 older models lost
+    ≥half their spend share within a month of a successor. Only five models
+    held ≥1% of weekly spend for half the year (Haiku 4.5, Sonnet 4.6,
+    Opus 4.6, Gemini 3 Flash, Gemini 3.1 Pro Preview). 64% of the oldest
+    still-active teams switched labs.
+  - **Agents:** ~89% of November analyzed spend was agent-shaped; agents made
+    4.2x more model calls and cost 3.3x more per hour of use than chat apps.
+  - **Adoption pattern:** ~9/10 new teams start with Anthropic/Google/OpenAI
+    (Anthropic overtook OpenAI as most common first choice in 2026);
+    open-weight labs drew >1/3 of October's high-volume (>1B tokens)
+    newcomers vs ~1/10 overall. ~1/4 of teams used open-weight in November;
+    >2/5 of those sent ≥half their tokens to open-weight.
+  - **Geography:** North America ~70% of spend (from ~7/10 in Dec 2025).
+- **Why it matters for this repo:** direct production-volume evidence on a US
+  platform that (a) open-weight models now carry the majority of token volume,
+  and (b) a Chinese-origin ban would not stop US-headquartered providers from
+  monetizing those models — the enforcement-leakage pattern indicator 10
+  tracks. Vercel's own 2027 watch note: expect continued model churn and
+  cheaper retries/review as agents improve.
+- Sources: https://vercel.com/blog/the-state-of-production-ai-in-2026 ;
+  https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic ;
+  public data: https://vercel.com/ai-gateway/leaderboards/models
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
@@ -248,3 +294,4 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | General Compute "Abliterated": KYC-gated abliterated open-weight inference (Kimi K3.1 Pro Abliterated) + red/blue harness for vetted security teams; ZDR API; up to 545 tok/s (vendor claim) | General Compute (private platform) | 2026-12-11 | **CONFIRMED (primary: WebWire press release + abliterated.com)**; first commercial abliterated platform with KYC gating | webwire.com aId=365423; abliterated.com (above) |
 | Palantir AIP × Thinking Machines Inkling open weights + Tinker; customer owns fine-tuned weights | Palantir AIP | 2026-12-10 (models listed 12/03) | Announced; live for commercial enrollments | investors.palantir.com; palantir.com/docs (above) |
 | Cloudflare Clef 2 open-weight decision model on Workers AI + OpenRouter; Apache 2.0 weights on HF; Qwen4 MoE backbone (TRACE derivative-clause observation) | Cloudflare Workers AI | 2026-12-11 | Released; voluntary open-weight distribution by a US cloud | developers.cloudflare.com changelog; huggingface.co/Cloudflare/clef-2 (above) |
+| Vercel AI Gateway Production Index: open-weight = 62% of tokens Nov 2026 (7% Dec 2025); US hosts took 96 cents of every dollar on Chinese open-weight models | Vercel AI Gateway | 2026-12-13 (report) | **CONFIRMED (primary: Vercel blog)**; production-volume evidence, indicator 10 data point | vercel.com/blog/the-state-of-production-ai-in-2026 (above) |
