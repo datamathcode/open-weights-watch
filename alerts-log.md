@@ -2,6 +2,72 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-13 — twelfth monitor run (07:00 ET; 17 RSS items; 2 material)
+
+17 items across queries (open-weights ×6, trace-act ×2, export-controls ×2,
+kill-switch ×2, state-bills ×5, kyc-ai ×1; the Polosukhin item appears under
+two queries — 16 unique). No feed failures. **No tripwire:** no item names a
+specific open-weight model as the tool in an intrusion campaign. **Two
+material filings; the rest stale, derivative, already-recorded, or
+commentary.**
+
+- **Cloudflare Clef 2 — CONFIRMED (primary: Cloudflare Workers AI changelog,
+  2026-12-11).** Second-generation open-weight decision model on Workers AI;
+  **Apache 2.0 weights on Hugging Face**; built on a **mixture-of-experts
+  Qwen4 backbone** (Clef 1 was a Qwen3.8-27B fine-tune). Multimodal, ~100 ms,
+  $0.24/M input tokens. Vendor benchmarks ahead of OpenAI/Microsoft/Google
+  decision models (not independently re-verified). Filed:
+  platform-distribution/index.md (entry + tracker) and a Cloudflare row in
+  stakeholders/open-weights-side.md. Why it matters: a US cloud voluntarily
+  distributing open weights while TRACE Act KYC pressure targets repository
+  channels; and a US company fine-tuning a PRC-origin open base is exactly
+  the pattern the TRACE derivative-model clause was written around (flagged
+  as analysis, not a legal conclusion).
+  https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/ ;
+  https://huggingface.co/Cloudflare/clef-2
+- **Nvidia Nemotron 4 — CONFIRMED (primary: Nvidia newsroom, GTC Washington
+  D.C. 2026-12-01).** "A family of open, frontier multimodal models built for
+  long-running coding and knowledge work agents"; Nemotron 4 Super debuts
+  early 2027; open weights confirmed, license TBD (The New Stack). Nemotron
+  Coalition includes Baseten, H Company, Mistral, NAVER, Nous Research,
+  Perplexity, plus new cybersecurity partners. First explicit US-lab plan to
+  aim open weights at the frontier. Filed: stakeholders/open-weights-side.md
+  (Nvidia row); **scenario-indicators row 5 status updated** (still NOT
+  TRIGGERED — announcement, not release; weights ship early 2027).
+  https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries
+
+Not filed (stale / derivative / already-recorded / commentary):
+
+- Nvidia/Microsoft "rally big tech" (Yahoo Finance 12/11) — derivative of the
+  Benzinga/Politico 9/28-lobbying-call story already filed in
+  federal-legislation (Industry lobbying section).
+- Polosukhin KYC "just math" (BigGo Finance 12/12, under two queries) —
+  already filed eleventh run from the MTS podcast primary.
+- TRACE Act items (TechGig 12/13; "Congress Signals AI Safety Rules"
+  Wisevoter 11/24) — re-surface H.R. 11301, already filed with full text
+  analysis; Wisevoter is aggregator commentary.
+- Spanberger commentary (Conner Brown via Digg 12/13) — derivative of the
+  12/10 governor's-press-release filing in state-legislation; no new primary
+  fact.
+- Kill-switch items (Newsmax "Rand Paul blocks Kennedy" 9/17; Anthropic
+  50-death-threshold bill pitch TechCrunch 10/20) — Kennedy floor clash
+  already filed in stakeholders/restriction-side.md (senate.gov primary);
+  Anthropic bill pitch is October commentary on the leaked-draft story
+  already filed (federal-legislation, Amodei 12/7 entry).
+- "Chinese Open-Weight Models: Delays and License Shift" (explainx.ai 12/13)
+  — aggregator synthesis of the withholding/licensing shift already filed
+  (capability-withholding: MiniMax M4, DeepSeek, GLM-5.3 entries); no new
+  primary fact located.
+- Older/stale commentary: Anthropic "denies ban charge" (Yellow.com 7/29),
+  Amodei responds (TechCrunch 7/27), China export-controls weighing
+  (Capacity Media 7/21), FAI open-source race essay (11/2024), token-cost
+  scramble (TechCrunch 6/5), Mistral free LLM (TechCrunch 9/2023),
+  OpenAI ChatGPT limits (TechCrunch 11/25) — query misfires or stale; no
+  new primary fact.
+
+No other indicator movement; scenario reading unchanged (A ~45-50%, B above
+50% (~55%), C under 10%).
+
 ## 2026-12-12 — eleventh monitor run (19:00 ET; 11 RSS items; 1 material)
 
 11 items across queries (trace-act ×3, export-controls ×1, state-bills ×6,

@@ -201,6 +201,36 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   repository channels (HF, GitHub). Distribution is shifting toward
   contract-gated enterprise platforms.
 
+### Cloudflare Workers AI distributes open-weight models: Clef / Clef 2 (Dec 2026)
+
+- **Clef 2 released 2026-12-11 (primary: Cloudflare Workers AI changelog).**
+  Cloudflare's second-generation open-weight **decision model** (classification,
+  routing, scoring, guardrails, agentic control flow), served on Workers AI and
+  on OpenRouter. **Open weights on Hugging Face under Apache 2.0**
+  (huggingface.co/Cloudflare/clef-2). Built on a **mixture-of-experts Qwen4
+  backbone** — i.e., a major US cloud's open release is a derivative of a
+  PRC-origin open base model (Clef 1 was documented as a Qwen3.8-27B
+  fine-tune). Multimodal (text/JSON/up to 32 images), ~100 ms responses,
+  $0.24/M input tokens, no output-token charge. Benchmarks: Cloudflare reports
+  Clef 2 ahead of OpenAI GPT-6 Luna (Decisions), Microsoft-Decision-1.1 and
+  Google Gemini Decision 1 on its Decision-Score comparison (vendor-run;
+  not independently re-verified).
+- **Why it matters for this repo:**
+  - A US infrastructure platform **voluntarily distributing open weights**
+    (Apache 2.0) while TRACE Act KYC pressure targets the public repository
+    channels — distribution keeps shifting toward platforms that host open
+    models on their own terms.
+  - TRACE Act observation (analysis, not a legal conclusion): the bill's
+    derivative-model clause reaches anything "created by fine-tuning… the
+    weights" of a covered foundation model. A US company fine-tuning a
+    Qwen-base model is exactly the pattern that clause was written around —
+    whether Qwen/Alibaba sits inside the "foreign entity of concern" gate is
+    a determination this repo has not made.
+- Sources: https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/ ;
+  https://developers.cloudflare.com/workers-ai/models/clef-2/ ;
+  https://huggingface.co/Cloudflare/clef-2 ;
+  https://blog.cloudflare.com/clef-decision-models (Clef/Clef-flash launch, Oct 2026)
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
@@ -217,3 +247,4 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | Abliterated-model advertisers | multiple | 2026 | Open advertising | cnas.org (above) |
 | General Compute "Abliterated": KYC-gated abliterated open-weight inference (Kimi K3.1 Pro Abliterated) + red/blue harness for vetted security teams; ZDR API; up to 545 tok/s (vendor claim) | General Compute (private platform) | 2026-12-11 | **CONFIRMED (primary: WebWire press release + abliterated.com)**; first commercial abliterated platform with KYC gating | webwire.com aId=365423; abliterated.com (above) |
 | Palantir AIP × Thinking Machines Inkling open weights + Tinker; customer owns fine-tuned weights | Palantir AIP | 2026-12-10 (models listed 12/03) | Announced; live for commercial enrollments | investors.palantir.com; palantir.com/docs (above) |
+| Cloudflare Clef 2 open-weight decision model on Workers AI + OpenRouter; Apache 2.0 weights on HF; Qwen4 MoE backbone (TRACE derivative-clause observation) | Cloudflare Workers AI | 2026-12-11 | Released; voluntary open-weight distribution by a US cloud | developers.cloudflare.com changelog; huggingface.co/Cloudflare/clef-2 (above) |
