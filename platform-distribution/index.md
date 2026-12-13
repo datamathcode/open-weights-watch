@@ -107,6 +107,11 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   flags no primary links for the individual quotes. Treat as
   UNVERIFIED pending pinning to primary posts.
   https://bibibi.cc/en/articles/aa2bec3c-2611-4904-adaf-2a03b8149c41
+- **12/12/2026 update:** Polosukhin's anti-TRACE position is now separately
+  CONFIRMED via his MTS podcast appearance (primary episode; filed in
+  stakeholders/open-weights-side.md); the bibibi.cc "models = speech" quote
+  itself remains unpinned. Ng resurfaced via Wisevoter (12/12) referencing a
+  Nov 2026 Stanford talk; primary not located — remains UNVERIFIED.
 - **Community detail from 36kr (secondary):** Reddit users mocking HF
   alternatives ("Hugging Pirate or Pirate Face"); bill draft described as
   11 pages importing financial-industry KYC into model distribution.

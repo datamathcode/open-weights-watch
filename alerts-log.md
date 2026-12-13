@@ -2,6 +2,57 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-12 — eleventh monitor run (19:00 ET; 11 RSS items; 1 material)
+
+11 items across queries (trace-act ×3, export-controls ×1, state-bills ×6,
+kyc-ai ×1; the Polosukhin item appears under two queries — 10 unique). No
+feed failures. **No tripwire:** no item names a specific open-weight model
+as the tool in an intrusion campaign (the DeepSeek V4 / BUGSTER tripwire
+fired on the tenth run; indicator #13 stands as filed). **One material
+filing; the rest stale, derivative, already-recorded, or unpinnable.**
+
+- **Polosukhin anti-TRACE position — CONFIRMED (primary: MTS podcast
+  episode, 2026-12-12; summary via BigGo Finance).** Resolves part of the
+  pushback-roster follow-up (federal-legislation text-watch item 6).
+  "You cannot effectively control math"; ~$30 open-market ID verification;
+  bill's real beneficiaries are closed-model labs; pluralism as safety
+  strategy; OpenRouter open-weight token share 78% (his claim, not
+  independently verified). Filed: stakeholders/open-weights-side.md;
+  follow-up item 6 and the platform-distribution roster note updated.
+  https://www.youtube.com/watch?v=Zm5O77b9VbY ;
+  https://finance.biggo.com/news/e0f74a308229944c
+
+Not filed (stale / derivative / already-recorded / unpinnable):
+
+- Microsoft "calls for AI laws" (TechCrunch 12/8) — derivative coverage of
+  Brad Smith's 12/08/2026 "AI safety can't wait" plan, already filed with
+  the primary source in stakeholders/, platform-distribution/,
+  federal-legislation/, and sovereign-ai-rsi/ (incl. the "neuralese" quote).
+- OpenCode breach (TechCrunch 10/19) — stale resurfacing. OpenCode
+  (open-source coding agent) was the *victim* of an API-key breach ("large
+  scale distillation attack," 1.4% of Console users) — NOT an open-weight
+  model named as an intrusion tool, so not a tripwire. The angle of safety
+  refusals pushing researchers toward foreign open-weight models is
+  consistent with existing filings; no new primary fact.
+- Andrew Ng "false AI safety" (Wisevoter 12/12) — aggregator resurfacing
+  of a Nov 2026 Stanford talk; primary not located → remains UNVERIFIED on
+  the roster; noted in the platform-distribution roster note.
+- State-lawmakers coalition anti-preemption letter (StateScoop 6/16) —
+  stale; preemption landscape already covered by the 2026-12-10 state
+  sweep (right-to-compute wave, TX HB 149).
+- Abliteration.ai guardrail-removal service (TechCrunch 9/3) — stale;
+  abliteration tooling scope already filed under the TRACE Act text
+  analysis (Sec. 2(f)(15) "tool" definition).
+- Peterson Institute "Fable of the Mythos saga" (7/2) and TechCrunch
+  "safety gap remains" (8/4) — stale analysis/commentary, no new primary
+  fact.
+- OpenAI ChatGPT usage limits (TechCrunch 11/25) — product news, query
+  misfire (state-bills). OpenAI reasoning-technique safety concerns
+  (TechCrunch 9/2) — stale, not open-weights-specific.
+
+No indicator movement; scenario reading unchanged (A ~45-50%, B above 50%
+(~55%), C under 10%).
+
 ## 2026-12-12 — tenth monitor run (15:00 ET; 15 RSS items; 1 tripwire fired)
 
 15 items across the queries (trace-act ×3, kill-switch ×1, state-bills ×1,

@@ -370,6 +370,8 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
 5. H.R. 11301 follow-ons: Commerce threshold rulemaking (1-year clock),
    designations, amendments before markup; enforcement reach over foreign
    hosts "serving users located in the United States."
-6. Silicon Valley pushback roster (Delangue confirmed; Masad, Raymond,
-   Polosukhin, Ng, Carmack quotes) — pin to primary posts before filing as
-   confirmed.
+6. Silicon Valley pushback roster (Delangue confirmed; Polosukhin pinned
+   12/12/2026 via MTS podcast — see stakeholders/open-weights-side.md;
+   Masad, Raymond, Ng, Carmack quotes) — still pin to primary posts before
+   filing as confirmed. Ng resurfaced via Wisevoter 12/12/2026 referencing a
+   Nov 2026 Stanford talk; primary not located.
