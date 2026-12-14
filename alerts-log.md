@@ -2,6 +2,47 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-13 — fifteenth monitor run (19:00 ET; 3 RSS items; 1 material)
+
+3 items (open-weights ×1, state-bills ×1, kyc-ai ×1). No feed failures this
+tick (failures.log last entry 12/11). **No tripwire:** no item names a
+specific open-weight model as the tool in an intrusion campaign. **One
+material filing; the rest stale or derivative.**
+
+- **David Sacks, All-In episode 300 — CONFIRMED (primary: episode,
+  youtube.com/watch?v=6wnC6cTiHW0, released 12/11/2026 evening US time;
+  corroborated by mlq.ai and BigGo Finance summaries).** "Dario has achieved
+  regulatory capture of Washington"; open models are "an endangered species
+  in Washington"; predicts no bill named "ban open source AI" will pass —
+  instead a new regulatory agency, with KYC as "the camel's nose under the
+  tent"; a Microsoft-style compromise (open models on approved clouds only)
+  is the "best case scenario"; "the next three months will be the final
+  battle." Cites researcher Kevin Bass's FEC/lobbying-disclosure
+  cross-reference (19 of 23 Senate Banking Committee members who attended
+  the 12/3 Huang hearing linked to ~$1.2M in Anthropic-related donations —
+  REPORTED, Sacks's claim via Bass, not independently verified). Filed:
+  stakeholders/open-weights-side.md (new row) + stakeholders/index.md. No
+  indicator movement — commentary, not a trigger.
+  https://www.youtube.com/watch?v=6wnC6cTiHW0 ;
+  https://mlq.ai/news/david-sacks-says-amodei-has-achieved-regulatory-capture-of-washington/
+
+Not filed (stale / derivative / not material):
+
+- ChainCatcher "Toppling Jensen Huang..." (12/13, kyc-ai query) — derivative
+  WSJ/Wall-Street-CN-style roundup. Everything in it except the Sacks
+  remarks above is already recorded: TRACE Act details + fines
+  (federal-legislation/index.md text analysis), Amodei 12/7 admission
+  (federal-legislation + stakeholders), Microsoft 12/8 KYC plan
+  (platform-distribution), Ryan Lee torrents (stakeholders), Nvidia–
+  Hugging Face ~$13B acquisition (stakeholders/index.md, Reuters 11/23).
+- "As US weighs response to Chinese AI..." (TechCrunch, 2026-07-24) — stale;
+  the July 24 industry open letter (Nvidia, Meta, Microsoft + 22 others) is
+  already recorded in federal-legislation/index.md.
+- Everpure execs 2027 predictions (IT Brief Asia, 12/13) — ANZ channel
+  vendor's predictive commentary (open-weight >50% of enterprise models;
+  in-country data mandates by end 2027). No government or industry action;
+  market/other. Not filed.
+
 ## 2026-12-13 — fourteenth monitor run (15:00 ET; 7 RSS items; 1 material)
 
 7 items across queries (open-weights ×2, kill-switch ×1, state-bills ×3,

@@ -34,6 +34,7 @@ battle. Each entry: role, documented position, evidence URL.
 | FIRE | Civil liberties | Opposes SAFE AI Act + TRACE Act on First Amendment grounds (statement 12/11/2026; prior restraint + anonymous-speech chill) | x.com/TheFIREorg/status/2131520504364225001 (see structural-parties.md) |
 | Mat Velloso | Docker CPO, ex-Microsoft/Nadella adviser | 12/12: Microsoft backs open weights only "as long as they never get powerful enough to compete" (REPORTED, secondary) | windowslatest.com; x.com/matvelloso (see open-weights-side.md) |
 | Jason Calacanis | Investor (This Week in Startups) | 12/11 podcast: TRACE KYC = regulatory capture, de facto open-source ban; OpenRouter ~20%→78% token-share claim | youtube.com/watch?v=SHxKAxeDpY0 (see open-weights-side.md) |
+| David Sacks | All-In co-host; former White House AI/crypto adviser | All-In ep. 300 (12/11): Anthropic has "achieved regulatory capture of Washington"; KYC = "camel's nose under the tent"; no "ban open source" bill — a new regulator instead; open models "an endangered species" | youtube.com/watch?v=6wnC6cTiHW0 (see open-weights-side.md) |
 | Sanjay Poonen | Cohesity CEO | 12/12: India must build open-weight models; cybersecurity use case | businessworld.in (see open-weights-side.md) |
 
 Baseline built 2026-12-10 from claim-verification research; federal/state
