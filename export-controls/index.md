@@ -141,7 +141,44 @@ enforcement, and authority-mapping analyses.
   https://www.theregister.com/ai-and-ml/2026/11/13/chinese-ai-labs-are-training-models-on-nvidias-blackwell-despite-export-controls-says-ex-openai-engineer/5309891 ;
   https://spectrum.ieee.org/ai-model-forensics-chip-origins ;
   https://github.com/Institute-for-Progress/checkpoint-forensics-verification-public ;
-  https://github.com/bojieli/checkpoint-forensics
+  https://github.com/bojieli/checkpoint-forensics ;
+  explainer (12/14/2026): https://techround.co.uk/artificial-intelligence/will-depue-says-chinese-ai-models-carry-nvidia-blackwell-fingerprints-how-does-that-work/
+
+### DeepSeek-V4.1-Flash-1214 — joint Nvidia + Ascend 950DT training disclosed (2026-12-14) — CONFIRMED (primary: HF model card; hardware claim = lab self-report via SCMP)
+
+- DeepSeek released **DeepSeek-V4.1-Flash-1214** on 2026-12-14: **763B
+  parameters, MIT license, 1M-token context** (max_tokens ≥256K), BF16/F32/
+  F8_E4M3/I8 tensors on Hugging Face (primary:
+  huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214). Upgraded release
+  building on DeepSeek-V4.1-Flash and -Flash-1017. Self-reported benchmarks:
+  Terminal-Bench 4.1 **61.1** (39.2 at the 1017 checkpoint), Terminal-Bench
+  Science 0.1 46.5, SWE-sweep 13.1, OSWorld V2.1 83.3, THU-ResearchMath 65.7 —
+  per SCMP it surpassed MiniMax M4 (released 12/03) on all five disclosed
+  benchmarks; DeepSeek's own framing: "on par with open-source models several
+  times its size, though it still trails leading proprietary models." Off-peak
+  pricing unchanged at US$0.15/$0.60 per 1M input/output tokens.
+- **Training hardware (SCMP, citing DeepSeek's Chinese-language announcement):**
+  the model was "jointly trained on Nvidia graphics processing units (GPU) and
+  **Ascend 950DT**" chips developed by Huawei. DeepSeek did **not** disclose the
+  chip mix, which part of training each chip served, or **which generation of
+  Nvidia chips** was used. US export controls prohibit exporting Nvidia's most
+  advanced chips to China.
+- Context: earlier in Dec 2026 DeepSeek open-sourced its internal inference
+  engine optimised for Ascend 950DT chips (SCMP). Announcement landed hours
+  before the G20 Miami summit Xi–Trump meeting.
+- **Why it matters for this repo:** a PRC open-weight release disclosing mixed
+  Nvidia + domestic-Ascend training is a data point for indicator 6 — China's
+  training capacity now runs domestic accelerators *alongside* Nvidia
+  hardware, not instead of it. The undisclosed Nvidia generation leaves open
+  whether export-restricted Blackwell-class chips were in the stack (see the
+  checkpoint-forensics entry above); the weights are public, so DePue's
+  fingerprint method could in principle be applied to this model — no such
+  test has been reported as of 2026-12-14.
+- Verdict: CONFIRMED for the release, license, and benchmarks (primary model
+  card); the joint Ascend 950DT + Nvidia training claim is a **lab
+  self-report** carried by SCMP — no independent verification located.
+- Sources: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 ;
+  https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips
 
 ### Gray-market chip network: Megaspeed ~$12B (WSJ-reported, Nov 2026) — REPORTED (secondary corroboration)
 
@@ -227,6 +264,7 @@ enforcement, and authority-mapping analyses.
 | DeepSeek federal exclusion | DHS | July 2026 (public Oct 2026) | In force per report | homeland.house.gov (above) |
 | **Model-weights controls RESCINDED** | BIS | effective 2026-11-19 | Final (IFR); comments due 2027-01-19 | federalregister.gov (above) |
 | Checkpoint forensics: Blackwell fingerprints in 6 Chinese models (DeepSeek V4, Kimi K3/K3.1-Pro, MiniMax-M3, Ling-3.1-flash) | Unemployment Labs (independent; ex-OpenAI researcher) | 2026-11-12 | Published report; **independently verified** by Institute for Progress + Bojie Li (IEEE Spectrum 12/11); no US government determination as of 2026-12-12 | unemploymentlabs.com/checkpoint-forensics; spectrum.ieee.org/ai-model-forensics-chip-origins (above) |
+| DeepSeek-V4.1-Flash-1214 released: 763B, MIT, 1M context; joint Nvidia GPU + Huawei Ascend 950DT training disclosed (chip mix and Nvidia generation undisclosed) | DeepSeek (release primary; hardware claim lab self-report via SCMP) | 2026-12-14 | CONFIRMED release/benchmarks (HF model card); hardware claim self-reported; indicator 6 data point | huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214; scmp.com (above) |
 | China draft controls — open-weight mechanics (thresholds; automatic licensing for new open-sourcing; public weights excluded) | MOFCOM/MOST | 2026-10-16 (comments closed 2026-11-15) | Draft; interim registration in effect | CSA research note; SCMP (above) |
 | Rhodium Group "Winter Is Coming" — Chinese models' open/cheap/good-enough edge eroding | Rhodium Group (analysis) | 2026-12-10 | Published analysis | rhg.com (above) |
 | CSET "Legal Limitations on the Use of Export Controls for AI Models" — Commerce deference; prerelease licensing recommendation; weights-vs-outputs clarity; internal-model controls likely incentivize secrecy | CSET (Georgetown; Micah Musser) | 2026-12-10 | Published issue brief | cset.georgetown.edu (above) |

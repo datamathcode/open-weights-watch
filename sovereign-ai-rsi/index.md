@@ -125,6 +125,37 @@ consensus, compute-access restrictions, export of training infrastructure.
   (TRACE Act H.R. 11301, SAFE AI draft) mounts.
 - Source: https://www.businessworld.in/article/india-must-build-open-weight-ai-models-cybersecurity-could-be-a-use-case-637926
 
+### DeepSeek discloses RSI-oriented work with the V4.1-Flash-1214 open release (2026-12-14) — CONFIRMED disclosure via SCMP
+
+- Alongside the 12/14 release of **DeepSeek-V4.1-Flash-1214** (763B, MIT —
+  see `export-controls/index.md`), DeepSeek disclosed **for the first time**
+  that it is working towards recursive self-improvement: it is "applying its
+  new model for RSI by testing its ability to autonomously write kernels —
+  software code for running AI chips — optimised for Ascend 950DT chips"
+  (SCMP).
+- The model was jointly trained on Nvidia GPUs and Huawei Ascend 950DT
+  (lab self-report; chip mix and Nvidia generation undisclosed). Announcement
+  landed hours before the G20 Miami summit Xi–Trump meeting.
+- Tension noted by SCMP: earlier in Dec 2026 DeepSeek released and quickly
+  retracted a safety policy suggesting future models could be kept
+  closed-source if they raise cyberattack, biological-threat, or
+  loss-of-control risks — and released V4.1-Flash-1214 **without publishing
+  safety-risk or internal-evaluation information**.
+- Counter-current: SCMP reports several Chinese companies including Tencent
+  and MiniMax have delayed open-sourcing flagship models citing safety
+  concerns amid AI-enabled cyberattacks hitting governments and banks —
+  DeepSeek's MIT release runs the other way (MiniMax M4 gating already filed
+  in stakeholders).
+- **Relevance:** the first PRC-lab RSI work disclosure tied to an open-weight
+  release. Against the RSI-governance picture (Amodei speed-limit principle,
+  Microsoft "off limits", Slotkin pause proposal), a state-linked lab is
+  moving the other direction. This echoes — but does not confirm — the viral
+  post's "RSI is ignitable now via open weights" claim: autonomous
+  kernel-writing tests are narrow RSI-adjacent work, not a closed loop (cf.
+  the RAND/FRI baseline above and `claim-verification/viral-post-2026-12-10.md`).
+- Sources: https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips ;
+  https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+
 ## Tracker
 
 | Item | Date | Detail | Source |
@@ -135,3 +166,4 @@ consensus, compute-access restrictions, export of training infrastructure.
 | BRICS open-source AI offer | 2026-09-13 | Xi: China to pioneer a BRICS AI open-source community (11 states) | cnbc.com (above) |
 | Türkiye BILGE open-weight family | 2026-12-11 | TÜBİTAK BİLGEM; 1B/9B trained from scratch + 27B translation model; larger model due 2027-06-13 | aa.com.tr (above) |
 | India open-weight push (industry) | 2026-12-12 | Cohesity CEO Poonen: India must build open-weight models; ecosystem snapshot (Sarvam, BharatGen, Fractal, Gnani.ai, Tech Mahindra) | businessworld.in (above) |
+| DeepSeek RSI disclosure + V4.1-Flash-1214 MIT release | 2026-12-14 | First PRC-lab RSI work disclosure tied to an open release (autonomous kernel-writing tests for Ascend 950DT); joint Nvidia + Ascend training disclosed; released without safety-eval info; runs against the Tencent/MiniMax delay current | scmp.com; huggingface.co (above) |

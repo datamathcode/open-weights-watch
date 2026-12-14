@@ -2,6 +2,83 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-14 — seventeenth monitor run (11:00 ET; 10 RSS items, 8 unique; 1 material)
+
+10 new items across queries (open-weights ×5, trace-act ×2, export-controls ×1,
+kyc-ai ×2; the KuCoin TRACE piece appears under trace-act + kyc-ai and the
+Medium "Who gets to download" piece under open-weights + kyc-ai — 8 unique
+articles). No feed failures this tick (failures.log last entry 12/11).
+**No tripwire:** no item names a specific open-weight model as the tool in an
+intrusion campaign. One material filing; the rest derivative, stale, or
+commentary.
+
+- **DeepSeek-V4.1-Flash-1214 released + joint Nvidia/Ascend training + first
+  RSI disclosure (Dec 14, 2026) — CONFIRMED (primary: HF model card for the
+  release; hardware + RSI claims = lab self-report via SCMP).** 763B
+  parameters, MIT license, 1M-token context; Terminal-Bench 4.1 61.1 (up from
+  39.2 at the 1017 checkpoint), beats MiniMax M4 on all five disclosed
+  benchmarks per SCMP. DeepSeek's Chinese-language announcement (via SCMP)
+  says the model was "jointly trained on Nvidia GPUs and Ascend 950DT" — chip
+  mix and Nvidia generation undisclosed; the undisclosed generation leaves
+  open whether export-restricted Blackwell-class chips were in the stack
+  (weights public → DePue's fingerprint method applicable; no test reported
+  yet). **First PRC-lab RSI work disclosure tied to an open release:**
+  autonomous kernel-writing tests optimised for Ascend 950DT. Released with
+  no safety-eval info, after DeepSeek retracted a potential-closure safety
+  policy earlier in Dec; runs against the SCMP-reported Tencent/MiniMax
+  delay-on-safety current. Announcement landed hours before the G20 Miami
+  Xi–Trump meeting. Filed: export-controls (entry + tracker row),
+  sovereign-ai-rsi (entry + tracker row), stakeholders/open-weights-side
+  (DeepSeek row). **Indicator rows 4 and 6 updated with the 12/14 data
+  points** (release-gate counter-signal; compute-flow data point) — no
+  trigger movement, no scenario-reading change.
+  https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 ;
+  https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips
+
+Not filed (stale / derivative / commentary):
+
+- "Cloudflare Releases Clef 2, a 57B Open-Weight Decision Model" (Technology
+  Org, 12/14) — derivative of the Clef 2 release already filed 12/13
+  (platform-distribution; primary: Cloudflare changelog + HF). The "57B"
+  parameter figure is new vs the filed entry but unverified against the
+  primary; noted, not filed.
+- "U.S. Lawmakers Introduce TRACE Act to Require Identity Checks for AI
+  Hacking Tools" (KuCoin, 12/14; appears under trace-act + kyc-ai — 1
+  duplicate) — derivative synthesis of H.R. 11301, already filed with the
+  full introduced text (federal-legislation, 12/11 text analysis). Its
+  framing detail (TRACE covering "AI hacking tools" incl. offensive-cyber
+  covered-use declaration; FBI ARTEX warning context) is already in the
+  filed entry. No new facts.
+- "Will DePue Says Chinese AI Models Carry Nvidia Blackwell Fingerprints. How
+  Does That Work?" (TechRound, 12/14) — explainer of the Unemployment Labs
+  checkpoint-forensics report already filed and independently verified
+  (export-controls). Added as a source link on the filed entry; no new
+  facts (its sigma figures 49–1,385 and B300 461/469-section detail are
+  consistent with the filed report).
+- "Krugman: open-weight AI undercuts the moats behind trillion-dollar bets"
+  (Dealroom, 12/14) — Paul Krugman opinion column (open weights prevent
+  super-profitable quasi-monopolies). Commentary; no government/industry
+  action. Not filed.
+- "Can the U.S. ban open-weight AI? Jacob Robinson puts the question to
+  free-speech lawyers" (Digg, 12/14; underlying X post 12/07) — Law of Code
+  podcast episode (~200 hrs; guests Floyd Abrams, Cindy Cohn, Eugene Volokh,
+  others; prior-restraint history: Printing Press, Pentagon Papers,
+  Bernstein/Junger, Corley, Defense Distributed; SAFE AI Act + export
+  controls/TikTok segments). Legal-education commentary, not a new filing;
+  complements the FIRE 12/11 objection already filed. Not filed as a
+  stakeholder row (podcast, not an actor position).
+- "Who gets to download an open-weight AI model?" (The Ai Consultancy,
+  Medium, 12/14; appears under open-weights + kyc-ai — 1 duplicate) —
+  consultancy commentary on download KYC; no primary-source verifiable
+  action. Not filed.
+- "Anthropic Grants METR Employee-Level Access to Assess AI Risks" (NewsCord
+  aggregator, pub. 10/16 under trace-act query) — stale (Oct) + aggregator
+  ("10 outlets compared"); Anthropic evaluation-access theme already covered
+  by filed items. Not filed.
+
+No indicator trigger moved. No tripwire. Watch/state untouched beyond the
+monitor's own writes.
+
 ## 2026-12-14 — sixteenth monitor run (07:00 ET; 14 RSS items, 13 unique; 5 material)
 
 14 new items across queries (open-weights ×3, state-bills ×5, trace-act ×3,
