@@ -277,6 +277,41 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic ;
   public data: https://vercel.com/ai-gateway/leaderboards/models
 
+### Fish Audio Realtime1-Mini-Thinker — open-weight voice-agent model under restricted license terms (filed 2026-12-14)
+
+- **Released on or about 2026-12-14 (primary: HF model card, live as of
+  12/14; The Defiant same-day coverage).** Fish Audio's **35B-total /
+  3B-active hybrid-MoE speech-in, text-out reasoning model** powers the
+  Realtime1-Mini full-duplex voice agent. Weights public on Hugging Face
+  (huggingface.co/fishaudio/realtime1-mini-thinker; bf16, ~36B params,
+  262,144-token context; 62 downloads in the card's first tracked month).
+- **License: Fish Audio Community License v1.1 — open weights, restricted
+  terms.** Research and non-commercial use free; commercial use free only
+  for licensees under **USD 500K annual gross revenue**; **hosted services
+  and commercial use at or above the threshold require a separate written
+  license.** A data point on the open-weights-vs-open-source spectrum:
+  publicly downloadable weights under commercial restrictions, not an
+  OSI-style license.
+- **Backbone: language model initialized from Qwen3.5-35B-A3B; audio
+  encoder converted from Qwen3-Omni-30B-A3B-Captioner** — i.e., a startup's
+  open release is a derivative of PRC-origin open base models (same TRACE
+  derivative-clause observation pattern as Cloudflare Clef 2; analysis,
+  not a legal conclusion).
+- **Performance:** 84.9 S2S Index on Artificial Analysis Speech-to-Speech
+  v2.1 (card table vs the Dec 11 2026 leaderboard; behind Gemini 4 Live
+  86.6 and Grok Voice 3.0 85.5 in that table). The Defiant: placed fifth
+  in Artificial Analysis voice rankings; task completion trails its
+  closest rivals.
+- **Why it matters for this repo:** (a) another voluntary open-weight
+  distribution on HF — this time under license restrictions a TRACE-style
+  covered-transfer regime would interact with (the bill's "download"
+  includes CLI/API transfer; Commerce's size/capability thresholds are
+  still pending); (b) open-weight voice agents nearing the top of closed
+  voice-agent leaderboards.
+- Sources: https://huggingface.co/fishaudio/realtime1-mini-thinker ;
+  https://huggingface.co/fishaudio/realtime1-mini-thinker/blob/main/LICENSE ;
+  https://thedefiant.io/frontier/ai/fish-audio-releases-weights-for-its-real-time-voice-agent
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
@@ -295,3 +330,4 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | Palantir AIP × Thinking Machines Inkling open weights + Tinker; customer owns fine-tuned weights | Palantir AIP | 2026-12-10 (models listed 12/03) | Announced; live for commercial enrollments | investors.palantir.com; palantir.com/docs (above) |
 | Cloudflare Clef 2 open-weight decision model on Workers AI + OpenRouter; Apache 2.0 weights on HF; Qwen4 MoE backbone (TRACE derivative-clause observation) | Cloudflare Workers AI | 2026-12-11 | Released; voluntary open-weight distribution by a US cloud | developers.cloudflare.com changelog; huggingface.co/Cloudflare/clef-2 (above) |
 | Vercel AI Gateway Production Index: open-weight = 62% of tokens Nov 2026 (7% Dec 2025); US hosts took 96 cents of every dollar on Chinese open-weight models | Vercel AI Gateway | 2026-12-13 (report) | **CONFIRMED (primary: Vercel blog)**; production-volume evidence, indicator 10 data point | vercel.com/blog/the-state-of-production-ai-in-2026 (above) |
+| Fish Audio Realtime1-Mini-Thinker: open-weight 35B-A3B voice-agent model on HF under Fish Audio Community License v1.1 (commercial/hosting restrictions; free under $500K revenue); Qwen3.5-35B-A3B backbone (TRACE derivative-clause observation) | Fish Audio (own weights on HF) | 2026-12-14 (card live; Defiant same-day) | Released; **CONFIRMED (primary: HF model card + license)** | huggingface.co/fishaudio/realtime1-mini-thinker (above) |

@@ -2,6 +2,81 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-14 — eighteenth monitor run (15:00 ET; 9 RSS items; 1 material)
+
+9 new items across queries (open-weights ×4, export-controls ×3, state-bills ×1,
+kyc-ai ×1). No feed failures this tick (failures.log last entry 12/11).
+**No tripwire:** no item names a specific open-weight model as the tool in an
+intrusion campaign; the Kimi K3.1 Pro / UK AISI cyber-range item is a capability
+assessment (Tier 1 on the evidence ladder), not an attribution.
+
+- **Fish Audio Realtime1-Mini-Thinker open-weight release (Dec 14, 2026) —
+  CONFIRMED (primary: HF model card + license file; The Defiant same-day).**
+  35B-total/3B-active hybrid-MoE speech-in/text-out model behind the
+  Realtime1-Mini full-duplex voice agent; weights public on HF (bf16, 262K
+  context). **Fish Audio Community License v1.1: research/non-commercial free;
+  commercial use free only under USD 500K annual gross revenue; hosted services
+  and larger commercial use need a separate written license** — an
+  open-weights-but-restricted-terms data point on the distribution spectrum.
+  Backbone initialized from Qwen3.5-35B-A3B, audio encoder from
+  Qwen3-Omni-30B-A3B-Captioner (TRACE derivative-clause observation pattern,
+  same as Clef 2; analysis not legal conclusion). 84.9 S2S Index on
+  Artificial Analysis Speech-to-Speech v2.1. Filed: platform-distribution
+  (section + tracker row).
+  https://huggingface.co/fishaudio/realtime1-mini-thinker ;
+  https://thedefiant.io/frontier/ai/fish-audio-releases-weights-for-its-real-time-voice-agent
+
+Not filed (derivative / stale / commentary / out-of-scope):
+
+- "Is open-weight AI friend or foe?" (The Times, Katie Prescott, 12/14) —
+  paywalled commentary column; regulator's-dilemma framing (restrict the "free
+  spirits" without consolidating Big Tech power). No new facts; body not
+  retrievable. Commentary only.
+- "Grafana Labs Introduces Specialized Open Weight and Decision Models"
+  (HPCwire, 12/14) — trade coverage of the Dec 10 Business Wire release
+  (O11y-1 Flash Apache 2.0 on Qwen3.8-27B; Gavel-1 Flash/Nano open-weight
+  decision models), already noted as a vendor release in earlier runs
+  (runs 2-3, 11, 17 "not material" lists). No new facts.
+- "Kimi K3.1 Pro Matches Mythos 5 on AISI Cyber Ranges" (OrcaRouter, 12/14) —
+  derivative of the UK AISI cyber-range parity finding already filed and
+  primary-verified (capability-withholding, 12/8; aisi.gov.uk). Capability
+  assessment, not an incident attribution — **not a tripwire**; indicator 13
+  stays as filed (triggered by the BUGSTER/DeepSeek V4 attribution of 12/12).
+- "China considers tighter export controls on AI models and chips, FT reports"
+  (Reuters, Jul 20-21 2026) — stale re-surfacing (~5 months old). The
+  underlying story (Beijing weighing curbs on overseas access to top AI models)
+  predates and is superseded in the record by the Oct 16 MOFCOM/MOST draft
+  controls already filed in export-controls.
+- "Kimi K3 is no reason for China panic" (Transformer/Substack, Jul 17 2026) —
+  stale commentary.
+- "Nvidia's $6b open-weight push highlights China's AI pressure" (Global
+  Times, Aug 24 2026) — stale expert-commentary piece; PRC-state-media
+  framing; the Nemotron open-weight push is already filed (run 12,
+  stakeholders/open-weights-side; indicator 5).
+- "ARA model bill would require licensee oversight of AI agents" (HousingWire,
+  12/14) — verified: American Real Estate Association's Real Estate AI Task
+  Force released "Codex Praedium" guidance + a model bill for licensed
+  human oversight of AI performing regulated real-estate brokerage activity
+  (supervising licensee, pre-send sign-off, subpoena authority for operator
+  logs; task-force site realestateaitaskforce.com). **Out of scope:** an
+  industry-association model bill on professional licensing of AI agents —
+  no open-weight-model hook (does not restrict weights or catch them through
+  frontier definitions). Logged here for the record; not filed in
+  state-legislation, whose scope is open-weight-restricting bills.
+- "Congress's bipartisan SAFE and TRACE bills aim to offer long-awaited AI
+  regulation" (Tom's Hardware, 12/14) — derivative synthesis of the SAFE AI
+  Act draft (filed 12/11 with primary text) and the TRACE Act H.R. 11301
+  (filed with full introduced text 12/11). Headline claims ("strict developer
+  liability", "block open-weight downloads", "bank-style ID checks on
+  HuggingFace") map to filed mechanics: SAFE Sec. 703/704 release-block + AG
+  suits; TRACE registration/KYC with $50K/$10K fines and safe harbor. Article
+  body unreachable (bot wall; no archive copy found via Wayback or
+  archive.today) — no new facts filed; both bills' filings stand as the
+  record.
+
+No indicator movement this run; no scenario-reading change. Watch/state
+untouched beyond the monitor's own writes.
+
 ## 2026-12-14 — seventeenth monitor run (11:00 ET; 10 RSS items, 8 unique; 1 material)
 
 10 new items across queries (open-weights ×5, trace-act ×2, export-controls ×1,
