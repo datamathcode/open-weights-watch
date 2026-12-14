@@ -276,7 +276,52 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
   recommendations incl. National American Open-Weight AI Initiative (rec 1),
   provenance standard + machine-readable AI bill of materials (rec 3), PRC-model
   federal exclusion (rec 4), "avoid overregulation" (rec 11).
-  https://homeland.house.gov/wp-content/uploads/2026/11/2026.11.20-Joint-Report-PRC-AI-Models.pdf
+  https://homeland.house.gov/wp-content/uploads/2026-11-20/2026.11.20-Joint-Report-PRC-AI-Models.pdf
+- **DOJ Super Intelligence (SI) Task Force — corporate-compliance guidance
+  (Dec 3, 2026) — CONFIRMED (primary: justice.gov).** DOJ, coordinating with
+  its SI Task Force (co-chaired by Associate Deputy AG Stephen Weiss), issued
+  guidance prosecutors will use when evaluating corporate compliance programs
+  at companies that develop, deploy, or use SI. AG Todd Blanche: SI "can
+  introduce new ways in which criminal conduct can occur"; the Department will
+  "continue investigating and prosecuting SI misconduct." Associate AG Stanley
+  Woodward: the guidance is "intended to encourage companies to safely adopt
+  Super Intelligence." Weiss: SI deployers "must do so responsibly… When
+  participants across the SI ecosystem scope agent authority, monitor impact
+  in real time, and welcome independent testing, we can better protect the
+  American people." A memorandum is linked from the release. **Relevance:**
+  the administration's enforcement-side framing of SI governance — compliance
+  guidance rather than statute; complements the White House SI Task Force
+  praised in Microsoft's 12/8 plan. Enforcement posture, not an
+  open-weight-specific control.
+  Source: https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance
+- **Sen. Elissa Slotkin (D-MI) — Joint Select Committee on AI + AI plan
+  (Dec 7 plan; Dec 10 caucus vote) — CONFIRMED (primary: slotkin.senate.gov).**
+  Slotkin rolled out an AI plan (Dec 7) calling for: (1) an immediate pause on
+  frontier-AI development and recursive self-improvement; (2) a pause on data
+  center build-out until states create guardrails; (3) a halt on sales of the
+  highest-capacity chips to China; plus a bipartisan, bicameral **Joint Select
+  Committee on AI** with full legislative authority, modeled on the 1946 Joint
+  Committee on Atomic Energy, and an AI Bill of Rights + codified
+  corporate/government accountability. The incoming Senate Democratic caucus
+  voted (Dec 10) to create the committee; formal establishment still requires
+  Senate and House action. Slotkin targets January for organizing to move
+  quickly. **Relevance:** a federal oversight-structure push with a
+  pause/chip-halt platform — restriction-side but not open-weight-specific;
+  the atomic-energy-committee model signals an institutional-capacity play for
+  AI legislation. No bill number; the plan itself does not restrict open
+  weights.
+  Sources: https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/ ;
+  https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/
+- **Public-opinion context — Pew Research Center (Dec 9, 2026) — CONFIRMED
+  (primary: pewresearch.org).** Survey of 5,273 US adults (Oct 12–18, 2026):
+  **72% say AI is moving too fast** (up from 63% in Feb 2026); Americans are
+  "largely worried that AI won't be regulated enough"; negative-impact
+  predictions rose across environment (25%→52%), K-12 education, the economy,
+  and jobs. Young adults (18–29) drive the shift. **Relevance:** the
+  political-climate substrate for the restriction current (TRACE Act, SAFE AI
+  Act, Slotkin oversight push); corroborates Slotkin's "urgent call for
+  guardrails" framing. Public opinion, not a government/industry action.
+  Source: https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/
 
 ## Industry lobbying (new 2026-12-10)
 

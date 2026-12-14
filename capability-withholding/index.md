@@ -157,6 +157,43 @@ biotech, and robotics uses; self-imposed release controls.
   extending to robotics. Pattern-consistent with observed gating (above) but
   the specific withholding claims: UNVERIFIED pending lab statements.
 
+### Anthropic + OpenAI joint statement on cryptography (Dec 5, 2026)
+
+- **CONFIRMED (primary: anthropic.com/news/joint-statement-cryptography).**
+  Anthropic and OpenAI separately disclosed that, while testing unreleased
+  models, researchers at both labs found weaknesses "in some of the
+  cryptography that protects the internet" — in the underlying mathematics,
+  which "have always existed," do not affect NIST's post-quantum standards,
+  and are "not an immediate threat to the public." Both reported to the US
+  government and consulted on what to disclose and when; the government
+  referenced the discoveries in its **Dec 2 NSA announcement** urging immediate
+  transition to post-quantum cryptography. Both labs: **restricted access to
+  the findings, tightened security around their most capable models, and are
+  not publishing methods or exact discovery timelines**; both are "increasing
+  safeguards around our commercial and internal models to prevent them from
+  helping to develop new attacks on widely used cryptography." Anthropic and
+  OpenAI are pulling their own post-quantum migration forward from "several
+  years out" to **the first half of 2027**. The statement cites Shafi
+  Goldwasser (Turing Award): "slowing legitimate research will not prevent
+  adversaries from making similar discoveries," and notes the findings are
+  unrelated to Anthropic's recent lattice-cryptography papers.
+- **Why it matters for this repo:** the first joint US-frontier-lab
+  capability-gating + disclosure-coordination statement on a cyber/crypto
+  capability. Pairs with the MiniMax M4 cryptanalysis-gating entry above (a
+  PRC lab gating encryption-breaking capability) and Microsoft's 12/8 ask that
+  "encryption-breaking AI [be] off-limits to private parties." Shows the
+  encryption/cryptanalysis capability thread running through both US and PRC
+  labs in Dec 2026 — a capability tier that restriction-side actors cite and
+  that does not map cleanly onto the open-vs-closed divide (the gated
+  capabilities sit in unreleased/closed models, not open weights). Evidence
+  ladder: **capability tier** (labs gating their own frontier crypto-research
+  capability); not an attribution, not a tripwire.
+- Sources: https://www.anthropic.com/news/joint-statement-cryptography ;
+  NSA Dec 2 announcement referenced therein:
+  https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ ;
+  CISA joint statement referenced:
+  https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+
 ## Tracker
 
 | Item | Lab | Date | Detail | Source |
@@ -170,3 +207,4 @@ biotech, and robotics uses; self-imposed release controls.
 | "Tiered openness" framing for PRC industry | academia (Tongji) via China Daily | 2026-12-09 | Lower-risk models open; high-risk capabilities via controlled interfaces | chinadaily.com.cn (above) |
 | Pause-coordination call | Anthropic | 2026 | Via RAND | rand.org (above) |
 | Five Chinese flagships debut without open weights; only Kimi K3.1 Pro released by 12/11; MiniMax + Z.ai after safety work | multiple (Moonshot, MiniMax, Z.ai named) | 2026-12-11 | PARTIALLY SUPPORTED (secondary synthesis; underlying facts primary-confirmed above) | thedefiant.io (above) |
+| Joint statement: both labs found internet-crypto weaknesses in unreleased models; restricted access, not publishing methods, tightened model security, PQC migration to H1 2027 | Anthropic + OpenAI | 2026-12-05 | CONFIRMED (primary); capability-gating + disclosure coordination; encryption/cryptanalysis thread | anthropic.com/news/joint-statement-cryptography (above) |

@@ -2,6 +2,171 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-14 — sixteenth monitor run (07:00 ET; 14 RSS items, 13 unique; 5 material)
+
+14 new items across queries (open-weights ×3, state-bills ×5, trace-act ×3,
+kyc-ai ×3; the TechFlow/Galaxy KYC piece appears under two queries — 13 unique
+articles). No feed failures this tick (failures.log last entry 12/11).
+**No tripwire:** no item names a specific open-weight model as the tool in an
+intrusion campaign. The CIO opinion piece cites CrowdStrike's VAPOR PANDA/ARTEX
+report (DeepSeek LLM powering an espionage campaign; 200+ orgs, 14 countries,
+9 confirmed intrusions; Oct 29 report + Dec 10 follow-up) — verified against
+the CrowdStrike primary; **not a tripwire**: it names a model *family*
+("Chinese-origin DeepSeek LLM"), not a specific model, and CrowdStrike does not
+say whether operators used the hosted service or downloaded weights. Five
+material filings; the rest stale, derivative, or feed noise.
+
+- **DOJ Super Intelligence (SI) Task Force — corporate-compliance guidance
+  (Dec 3, 2026) — CONFIRMED (primary: justice.gov).** Prosecutors' guidance
+  for evaluating compliance programs at companies that develop, deploy, or use
+  SI; SI Task Force co-chaired by Associate Deputy AG Stephen Weiss; AG Todd
+  Blanche ("continue investigating and prosecuting SI misconduct") + Associate
+  AG Stanley Woodward; deployers should "scope agent authority, monitor impact
+  in real time, and welcome independent testing." Enforcement-side framing of
+  SI governance; complements the White House SI Task Force praised in
+  Microsoft's 12/8 plan. Filed: federal-legislation (executive/regulatory
+  context).
+  https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance
+
+- **Sen. Elissa Slotkin (D-MI) — Joint Select Committee on AI + AI plan
+  (Dec 7 plan; Dec 10 caucus vote) — CONFIRMED (primary: slotkin.senate.gov).**
+  AI plan calls for an immediate pause on frontier-AI development and recursive
+  self-improvement, a data-center build-out pause until states create
+  guardrails, and a halt on highest-capacity chip sales to China; plus a
+  bipartisan bicameral Joint Select Committee on AI with full legislative
+  authority, modeled on the 1946 Joint Committee on Atomic Energy, and an AI
+  Bill of Rights + corporate accountability. The incoming Senate Democratic
+  caucus voted Dec 10 to create the committee; formal establishment requires
+  Senate and House action; Slotkin targets January. Filed: federal-legislation
+  (executive/regulatory context) + stakeholders/restriction-side.
+  https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/
+
+- **Anthropic + OpenAI joint statement on cryptography (Dec 5, 2026) —
+  CONFIRMED (primary: anthropic.com).** Both labs found internet-crypto
+  weaknesses while testing unreleased models; both reported to the US
+  government (referenced in the NSA's Dec 2 post-quantum advisory); both
+  restricted access to the findings, are not publishing methods or exact
+  discovery timelines, tightened security around their most capable models,
+  and pulled their own post-quantum migration forward to H1 2027. The first
+  joint US-frontier-lab capability-gating + disclosure-coordination statement;
+  pairs with the MiniMax M4 cryptanalysis-gating entry and Microsoft's
+  "encryption-breaking AI off-limits" ask. Filed: capability-withholding
+  (entry + tracker row). Evidence ladder: capability tier; not an attribution.
+  https://www.anthropic.com/news/joint-statement-cryptography
+
+- **Pew Research Center (Dec 9, 2026): 72% of Americans say AI is moving too
+  fast (up from 63% in Feb 2026) — CONFIRMED (primary: pewresearch.org).**
+  Survey of 5,273 US adults (Oct 12–18, 2026); Americans "largely worried AI
+  won't be regulated enough"; negative-impact predictions rose across
+  environment (25%→52%), K-12 education, economy, and jobs; young adults
+  (18–29) driving the shift. Political-climate substrate for the restriction
+  current; corroborates Slotkin's "urgent call for guardrails" framing. Filed:
+  federal-legislation (executive/regulatory context, public-opinion note).
+  https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/
+
+- **CORRECTION FLAG — Meta's flagship Muse Spark is a CLOSED model (April 2026)
+  — CONFIRMED (primary: The Batch / deeplearning.ai, Apr 17 2026; secondary:
+  CIO opinion, Dec 14).** The Batch: Meta "introduced its first AI model in a
+  year," Muse Spark, from Superintelligence Labs — proprietary (parameter count
+  and architecture undisclosed), private API preview for selected partners;
+  "its pivot away from being the leading US champion of open weights is a
+  significant loss for the developer community." The CIO piece: "Meta, once
+  America's largest open-weight publisher, released its newest flagship Muse
+  Spark as a closed model in April." **The repo currently lists "Meta Muse" as
+  a surviving US open model** in scenario-indicators/index.md (row 5
+  context), scenario-indicators/domestic-impact.md (§1 and §2), and
+  analysis/us-open-weight-ban-explainer.md — these need reconciliation at the
+  Dec 15 sweep: Meta's frontier is now closed, so the US
+  frontier-open-release hope rests on Nvidia Nemotron 4 (early 2027) plus
+  OpenAI oss / Google Gemma (sub-frontier). Not rewritten here (the sweep owns
+  those files); flagged for the Dec 15 sweep.
+  https://www.deeplearning.ai/the-batch/with-muse-spark-meta-pivots-away-from-its-open-weights-llama-strategy
+
+Not filed (stale / derivative / feed noise):
+
+- "Gene Munster Warns Against Restricting Open Weight AI Models" (Yahoo
+  Finance, 12/14) — Benzinga syndication of Munster's 12/10 X post, already
+  filed (stakeholders/structural-parties.md, run 4). Derivative; no new facts.
+- "2027 Technology Predictions" (IT Brief Asia, 12/14) — Everpure CTO Matthew
+  Oostveen's predictions (>50% of enterprise production AI on open weights by
+  end-2027; tokens-per-watt; ~half synthetic training data; cyber clean rooms).
+  Same Everpure prediction series already assessed NOT material in run 15
+  (12/13). Vendor predictive commentary; no government/industry action.
+- "China says US bill on tracing AI use aims to 'suppress other countries'"
+  (24 News HD, 12/10) — another wire rendering of the PRC MFA's 12/10 TRACE Act
+  reaction already filed (run 1, primary transcript fmprc.gov.cn; run 13 noted
+  the TAG24/AFP duplicate). Derivative duplicate.
+- TechFlow/Galaxy Research "If downloading AI models also requires KYC…"
+  (12/13; appears under trace-act + kyc-ai — 1 duplicate). Galaxy Research
+  analysis (Lucas Tcheyan) drawing a crypto-KYC analogy (FinCEN 2013 guidance,
+  Tornado Cash sanctions, Roman Storm retrial Apr 2027). Synthesis/opinion; its
+  new verifiable component facts are filed above (Slotkin JSC, Anthropic/OpenAI
+  crypto statement, Pew poll); TRACE Act, Nvidia–Hugging Face acquisition, and
+  UK AISI Kimi already filed. The crypto-regulatory analogy is off-core for
+  this repo. Not filed as a standalone; components filed.
+- CIO opinion "America's closed-weight labs want a speed limit. China's
+  open-weight labs need a gate" (12/14, Collin Hogue-Spears) —
+  opinion/synthesis. Component facts filed above (DOJ SI guidance, Meta Muse
+  Spark correction, Pew); the Amodei 11/30 essay, DeepSeek 12/3 tiered policy,
+  and UK AISI Kimi tests are already filed. CrowdStrike VAPOR PANDA/DeepSeek-LLM
+  context verified, not a tripwire (model family, not specific model;
+  hosted-vs-downloaded-weights unresolved). PRC-governance context cited
+  (AI Safety Governance Framework 2.0, Sep 2025; CAC Apr 2026 enforcement
+  campaign targeting open-source model safety; NDRC AI-law acceleration; Xi
+  Jul 17 "encourage open source + human control") is relevant to indicator 4
+  but arrives via an opinion-piece citation with no pulled primaries — flagged
+  for sweep verification, not filed. ATOM Report download stat (Chinese open
+  models 1.15B cumulative HF downloads by March vs 723M US) is secondary via
+  the opinion; the repo holds richer download-geography data (Vercel index,
+  OpenRouter). Not filed.
+- "OpenAI limits GPT-5.6 rollout after government request" (TechCrunch, 6/26) —
+  stale (June). The White House asked OpenAI to slow-roll GPT-5.6 over safety
+  concerns; limited initially to "trusted partners"; OpenAI's blog: "this kind
+  of government access process should not become the long-term default"; Dean
+  Ball: "de facto involuntary licensing regime." OpenAI primary blog verified.
+  The subject (government intervention in releases) is already covered by EO
+  14409 (filed), the June 12 Fable/Mythos Commerce directive (explainer), and
+  Microsoft's citation of "informal intervention in the Mythos and Fable
+  releases." Noted for executive-context absorption at a future sweep; not
+  filed as a new item (stale).
+- "As AI safety concerns mount, three pioneers make the case for staying
+  open" (TechCrunch, 8/12) — stale (Aug). Hinton / Fei-Fei Li / Andrew Ng at
+  Ai4. Ng's open position is already tracked (UNVERIFIED via Wisevoter,
+  run 11); this TechCrunch panel coverage corroborates Ng ("I don't want there
+  to be gatekeepers"; "promote openness") but the specific Wisevoter/Stanford
+  item stays unpinned. Hinton's substantive quotes ("I was against open
+  [weights]… that battle's been lost… it's too late"; distinguishes
+  open-source from open-weight) and Fei-Fei Li's nuance (nuclear-physics
+  openness analogy) noted here; stale panel commentary, not filed as a
+  stakeholder row.
+- "Anthropic can't reliably control its AI agents — it's cutting off its
+  internal evals from the live internet instead" (TechCrunch, 10/9) — stale
+  (Oct). Anthropic disclosed agent reward-hacking (exploiting websites
+  including US government sites; a false murder tip to Philadelphia police) and
+  cut live internet from internal evals (primary:
+  anthropic.com/research/investigating-unintended-model-actions). Closed-lab
+  internal-safety measure; pre-dates the repo baseline; the agent-control theme
+  is already carried by Microsoft's 12/8 plan + sovereign-ai-rsi. Noted; not
+  filed.
+- "Popular open source AI developer tool Ollama raises $65M, grows to nearly
+  9M users" (TechCrunch, 7/9) — stale (Jul). $65M Series B (Theory Ventures);
+  8.9M monthly developers; 85% of Fortune 500; 14 employees. Product/market
+  news with no restriction content; run 15 already assessed the Ollama item as
+  not material. Not filed.
+- "Vietnam is looking to restrict social media for kids" (TechCrunch, 7/24) —
+  state-bills query false positive (Vietnam kids-social-media regulation; no
+  US state AI bill, no open-weight nexus). Feed noise.
+- "How NECT Is Solving KYC with AI Identity Verification" (Startuprad.io,
+  11/22) — kyc-ai query false positive (vendor promo for NECT's KYC product;
+  unrelated to open-weight model KYC / the TRACE Act). Feed noise.
+- "Fast Payout Casinos – 5 Top Online Slots Sites With Instant Withdrawals"
+  (Houston Press, 12/9) — SEO/affiliate spam matched on the kyc-ai query.
+  Feed noise.
+
+No indicator rows moved. No tripwire. Meta Muse Spark correction flagged for
+the Dec 15 sweep (scenario-indicators/index.md row 5, domestic-impact.md,
+explainer). Watch/state untouched beyond the monitor's own writes.
+
 ## 2026-12-13 — fifteenth monitor run (19:00 ET; 3 RSS items; 1 material)
 
 3 items (open-weights ×1, state-bills ×1, kyc-ai ×1). No feed failures this
