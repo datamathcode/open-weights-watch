@@ -44,7 +44,14 @@ Individual Rights and Expression) statement 12/11/2026 (CONFIRMED, primary:
 x.com/TheFIREorg/status/2131520504364225001):** first major civil-liberties
 objection to both bills — SAFE AI Act pre-release review = prior restraint on
 open-weight development; TRACE Act KYC = chill on anonymous speech. Filed in
-stakeholders/structural-parties.md.
+stakeholders/structural-parties.md. **12/14/2026: Open Source AI Defense (OSAI
+Defense) launched** — Eric S. Raymond (Open Source Initiative co-founder) as
+President; first campaign directly targets H.R. 11301 ("Tell Congress: No ID
+Checks for Open Models"); the organization also states it is prepared to
+challenge open-weight restrictions in court. Moves neither indicator #1 (no
+markup/vote/floor action) nor #11 (no suit filed) — context only. Filed in
+stakeholders/open-weights-side.md.
+https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-ai-defense-launches-to-keep-ai-open-affordable-and-in-everyone-s-hands.html
 
 ## Bill tracker (verified 2026-12-10)
 

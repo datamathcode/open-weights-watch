@@ -2,6 +2,71 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-15 — twenty-first monitor run (11:00 ET; 10 RSS items; 2 material)
+
+10 items across queries (open-weights ×5, trace-act ×1, export-controls ×1,
+state-bills ×1, kyc-ai ×1, platforms ×0, kill-switch ×0, cyber-attribution ×0).
+No feed failures observed this tick. **No tripwire:** nothing names a specific
+open-weight model as the tool used in an intrusion or exploit campaign. No
+indicator trigger moved; one watch note added to row 5 (deployment signal).
+
+- **Accenture Federal Services × Reflection — sovereign open-weight SI for the
+  U.S. federal government — CONFIRMED (primary: Accenture newsroom press
+  release, 12/02/2026; Yahoo Finance 12/03).** AFS becomes Reflection's "First
+  Preferred Public Sector Partner"; deploys Reflection's frontier open-weight
+  "SI" models — named model **Beam** — across U.S. federal agencies on
+  sovereign, localized infrastructure with "total visibility into model
+  weights, training data, and system outputs"; co-developing customized models
+  for the US government, including a Reflection model at **a national-security
+  customer automating a mission workflow on air-gapped infrastructure**; 5,000+
+  AFS developers/forward-deployed engineers get Beam access; Reflection grants
+  early access to future models. Quotes: Ron Ash (AFS CEO), Misha Laskin
+  (Reflection CEO). First procurement-scale U.S. federal deployment channel
+  for a U.S. open-weight model; demand-side counterweight to TRACE Act / SAFE
+  AI draft pressure. Filed: sovereign-ai-rsi (section + tracker row),
+  stakeholders/open-weights-side (new entry), scenario-indicators row 5 watch
+  note (deployment/demand signal, not a release — #5 not triggered).
+  https://newsroom.accenture.com/news/2026/accenture-federal-services-and-reflection-partner-to-accelerate-sovereign-open-weight-si-across-the-u-s-federal-government
+- **Open Source AI Defense (OSAI Defense) launched — CONFIRMED (primary:
+  GlobeNewswire release 12/14/2026 12:28 ET; OSAIDefense.org).** Eric S.
+  Raymond (Open Source Initiative co-founder) as President; advisors Gregory
+  Kurtzer, Sean Hastings, Brittany Kaiser. Advocacy + education organization
+  defending open-source and open-weight AI; tracks Congress + state AI bills.
+  Two launch campaigns: "Tell Congress: No ID Checks for Open Models" (oppose
+  H.R. 11301 TRACE Act as written) and "Tell Congress: Keep AI Open." Launch
+  offerings: policy tracker (20 items, last verified 12/12), lobbying/
+  money-influence tracker, ZIP-code action center, plain-English explainers,
+  forum/wiki. Eight policy principles (rules should target harmful conduct,
+  not publishing; scale obligations to risk; volunteer maintainers exempt from
+  large-deployer compliance). **Prepared to challenge open-weight
+  restrictions in court.** Site source public (github.com/OSAIDefense/www,
+  BSD 2-Clause). First dedicated U.S. advocacy organization organized around
+  TRACE Act opposition — context for indicator #1 (no markup/vote/floor
+  action) and #11 (no suit filed); neither moved. Filed:
+  stakeholders/open-weights-side (new entry), federal-legislation (crux
+  finding, counter-vailing signals paragraph).
+  https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-ai-defense-launches-to-keep-ai-open-affordable-and-in-everyone-s-hands.html
+
+Not filed (derivative / duplicate / stale / already filed):
+
+- "Nvidia (NVDA) Leads Tech Push Against Proposed US Rules For Open Weight AI"
+  (Yahoo Finance/Simply Wall St, 12/14) — derivative video-summary of the
+  9/28/2026 Andrews/Humphries coalition call already filed (stakeholders
+  Nvidia row; Politico 12/10). No new facts.
+- "China's AI sector pushes back on US 'know your customer' bill for open
+  models" (SCMP, 12/11) ×3 (open-weights, trace-act, kyc-ai queries) — same
+  article 3377739 already filed 12/12 (Ryan Lee torrents, Wang Tiezhen,
+  Helmcode 68% stat; federal-legislation Foreign reactions +
+  stakeholders/open-weights-side).
+- "Amazon Launches Ergo…" (Briefs Finance, 12/01), "Amazon unveils… 'Ergo'
+  for agentic coding" (CNBC, 12/01), "Amazon Releases Ergo… as Possible U.S.
+  Curbs on Chinese Models Loom" (PrimeXBT, 12/01) — Ergo Dec 1 release and
+  license §3 $20M MaaS restriction already filed (baseline + run 20,
+  12/15). Derivative coverage, no new facts.
+- "China's AI bubble has burst. Your favourite AI tools may not be immune"
+  (Times of India, 11/03) — stale (~6 weeks) market commentary; no policy or
+  platform-action fact.
+
 ## 2026-12-15 — scenario sweep (12-15 run): 0 moved, 4 active; Meta Muse Spark correction reconciled
 
 - Sweep written: `scenario-indicators/sweeps/2026-12-15.md`. Sixteen rows

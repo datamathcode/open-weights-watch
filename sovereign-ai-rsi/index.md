@@ -156,6 +156,38 @@ consensus, compute-access restrictions, export of training infrastructure.
 - Sources: https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips ;
   https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
 
+### Accenture Federal Services × Reflection — sovereign open-weight SI for the U.S. federal government (2026-12-02) — CONFIRMED
+
+- **Strategic partnership (Accenture newsroom press release, 12/02/2026):**
+  Accenture Federal Services (AFS) becomes Reflection's **First Preferred
+  Public Sector Partner** to deploy "secure sovereign Super Intelligence (SI)"
+  across the U.S. federal government, built on Reflection's **frontier
+  open-weight SI models**.
+- Agencies can run SI "within their localized, secure infrastructures—ensuring
+  total visibility into model weights, training data, and system outputs,"
+  positioned as deployment flexibility for multi-model architectures meeting
+  security standards for sensitive workloads.
+- Named model: **Beam**. AFS will give **5,000+ developers and forward-deployed
+  engineers** access to Beam; Reflection grants AFS **early access to future
+  models**. The two are **co-developing customized models for the US
+  government**, including bringing a Reflection model to **a national-security
+  customer to automate a mission workflow on air-gapped infrastructure**.
+- Quotes: Ron Ash (CEO, Accenture Federal Services): open-weight models "give
+  our federal clients flexibility to bring advanced SI into the heart of their
+  mission"; Misha Laskin (CEO, Reflection): "We are proud to partner with
+  Accenture Federal Services to bring open-weights to America's federal
+  agencies."
+- Context: Nvidia is an investor in Reflection (first open model Oct 2026;
+  stakeholders/index.md Nvidia row). Secondary coverage: Yahoo Finance, 12/03.
+- **Relevance:** the first procurement-scale U.S. federal deployment channel
+  for a U.S. open-weight model, framed explicitly as sovereign AI. A
+  demand-side counterweight while TRACE Act H.R. 11301 and the SAFE AI draft
+  press on the supply side; also a data point against any assumption that
+  open weights cannot serve sensitive or air-gapped government work. Indicator
+  #5 touched (Reflection named; deployment/demand signal, not a release —
+  #5 not triggered); no other indicator moved.
+- Source: https://newsroom.accenture.com/news/2026/accenture-federal-services-and-reflection-partner-to-accelerate-sovereign-open-weight-si-across-the-u-s-federal-government
+
 ## Tracker
 
 | Item | Date | Detail | Source |
@@ -167,3 +199,4 @@ consensus, compute-access restrictions, export of training infrastructure.
 | Türkiye BILGE open-weight family | 2026-12-11 | TÜBİTAK BİLGEM; 1B/9B trained from scratch + 27B translation model; larger model due 2027-06-13 | aa.com.tr (above) |
 | India open-weight push (industry) | 2026-12-12 | Cohesity CEO Poonen: India must build open-weight models; ecosystem snapshot (Sarvam, BharatGen, Fractal, Gnani.ai, Tech Mahindra) | businessworld.in (above) |
 | DeepSeek RSI disclosure + V4.1-Flash-1214 MIT release | 2026-12-14 | First PRC-lab RSI work disclosure tied to an open release (autonomous kernel-writing tests for Ascend 950DT); joint Nvidia + Ascend training disclosed; released without safety-eval info; runs against the Tencent/MiniMax delay current | scmp.com; huggingface.co (above) |
+| AFS × Reflection sovereign open-weight SI partnership | 2026-12-02 | Reflection "First Preferred Public Sector Partner"; Beam + co-developed customized models for U.S. federal agencies incl. an air-gapped national-security mission workflow; 5,000+ AFS engineers get Beam access; early access to future Reflection models | newsroom.accenture.com (above) |
