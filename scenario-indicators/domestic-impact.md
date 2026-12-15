@@ -23,7 +23,7 @@ Everything below depends on which ban happens. The difference is not incremental
 | | **Ban A: Chinese-origin** | **Ban B: all open weights above a threshold** |
 |---|---|---|
 | **Scope** | Models from Chinese-domiciled labs | Any open model above 10^25 or 10^26 FLOP |
-| **Legal US open models survive?** | Yes — Meta Muse, Nvidia Nemotron, OpenAI oss, Google Gemma | No |
+| **Legal US open models survive?** | Yes — but sub-frontier only: Meta Muse-Glimmer-30B (frontier flagship Muse Spark closed April 2026), Nvidia Nemotron (Nemotron 4 Super early 2027), OpenAI oss, Google Gemma | No |
 | **On-prem frontier capability in the US** | Degraded but exists | Ends |
 | **Price effect** | Rises toward US open-model pricing | Rises to closed-model pricing |
 | **Who is politically targeted** | Moonshot, DeepSeek, Alibaba, Z.ai | Everyone, including US labs |
@@ -77,7 +77,7 @@ Large firms are the least damaged and the most advantaged.
 
 **The real casualty: air-gapped deployment.** Hospitals, banks, defence contractors, law firms and immigration legal aid cannot send client data to a hosted API. For them open weights are not a cheaper option. They are the only option that runs inside the perimeter. Ban B ends that capability outright. Ban A degrades it to whatever US open models can do, which is currently a step behind.
 
-**Political split.** Microsoft, Nvidia, Dell and Amazon signed pro-open letters; Google and Meta publish open weights; Anthropic did not sign. A ban would be fought inside the industry, not just outside it.
+**Political split.** Microsoft, Nvidia, Dell and Amazon signed pro-open letters; Google publishes open weights and Meta's open releases are sub-frontier (its frontier flagship Muse Spark closed in April 2026); Anthropic did not sign. A ban would be fought inside the industry, not just outside it.
 
 ---
 

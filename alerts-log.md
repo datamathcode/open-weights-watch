@@ -2,6 +2,32 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-15 — scenario sweep (12-15 run): 0 moved, 4 active; Meta Muse Spark correction reconciled
+
+- Sweep written: `scenario-indicators/sweeps/2026-12-15.md`. Sixteen rows
+  checked against primary sources. No indicator moved; no tripwire. Active:
+  #4 (China gate, in form), #6 (compute flow), #10 (download geography,
+  proxy), #13 (triggered 12-12, no new named-model attribution).
+- **Correction applied (flagged by the 12/14 monitor run):** Meta's frontier
+  flagship Muse Spark is CLOSED (April 2026; primary: The Batch /
+  deeplearning.ai). `scenario-indicators/index.md` row 5 and
+  `domestic-impact.md` (§1 table, political-split paragraph) updated: Meta's
+  surviving open releases are sub-frontier (Muse-Glimmer-30B, Apache).
+  `analysis/us-open-weight-ban-explainer.md` also lists Meta Muse but is
+  outside the sweep's write scope — left untouched, flagged here.
+- Indicator set: **unchanged**. No candidate addition produced a first data
+  point; closest is candidate 1 (state restriction) via the Virginia
+  Spanberger December package and the NM Frontier AI Safety & Accountability
+  Act announcement (both nmdoj.gov / governor.virginia.gov) — neither has
+  bill text nor restricts open weights on its face. Both noted as #14 leads
+  in the sweep, absence still the reading.
+- #6 data point labeled REPORTED (secondary): DOJ unsealed the Megaspeed
+  indictment 12/08 (AP, PBS NewsHour, CNN); the indictment document itself
+  was not read, and the DOJ press release located is the Dec 2025 Operation
+  Gatekeeper release, not this one.
+- Source-reach note: CISA advisories index page 404'd at check time; CISA
+  coverage for #13 continues via the monitor RSS feed.
+
 ## 2026-12-15 — twentieth monitor run (07:01 ET; 22 RSS items; 1 material)
 
 22 new items across queries (open-weights ×4, trace-act ×1, export-controls ×5,
