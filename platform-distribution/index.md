@@ -200,6 +200,26 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   fine-tuned derivatives — while TRACE Act KYC pressure targets the public
   repository channels (HF, GitHub). Distribution is shifting toward
   contract-gated enterprise platforms.
+- **12/15/2026 update — Palantir × Zeta Global expanded partnership
+  (CONFIRMED, primary: Zeta Global press release via Business Wire,
+  12/15/2026; secondary: Benzinga, Seeking Alpha).** Zeta Global (NYSE: ZETA)
+  and Palantir expanded their strategic partnership to include Tealium (Zeta's
+  $525M-upfront / up-to-$725M customer-data-platform acquisition, closed
+  12/08/2026; ~$170M mostly-recurring revenue). Planned post-training
+  capabilities are "designed to let eligible customers choose to fine-tune
+  **open-weight AI models** on their own first-party data, structured in the
+  Palantir Ontology," with customers retaining sovereignty over data and
+  models; Tealium connectors feed Foundry deployments. No financial terms or
+  launch timeline disclosed. Karp: "The future belongs to whoever best protects
+  their data and owns the models trained on it." This is the **second enterprise
+  open-weight fine-tuning channel announced within a week** of the 12/10
+  Thinking Machines deal above — the contract-gated-enterprise-platform pattern
+  is compounding, not a one-off. Context: Palantir Q3 U.S. commercial revenue
+  +148% YoY to $984M, surpassing U.S. government revenue for the first time
+  (Benzinga citing the Q3 report).
+  Sources: https://www.zetaglobal.com/news/zeta-global-and-palantir-expand-strategic-partners/ ;
+  https://www.businesswire.com/news/home/20261215246920/en/Zeta-Global-and-Palantir-Expand-Strategic-Partnership-to-Include-Tealium-Advancing-Customer-Data-and-AI-Sovereignty ;
+  https://www.benzinga.com/markets/tech/26/12/64168417/palantir-expands-zeta-partnership-to-help-businesses-train-and-own-their-ai-models
 
 ### Cloudflare Workers AI distributes open-weight models: Clef / Clef 2 (Dec 2026)
 
@@ -338,6 +358,111 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 - Sources: https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md ;
   https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/
 
+### OpenRouter "State of AI 2026" — open-weight majority of platform tokens (filed 2026-12-15)
+
+- **CONFIRMED (primary: OpenRouter's own report, openrouter.ai/state-of-ai/2026,
+  published 12/08/2026; secondary: The Register 12/09, Crypto Briefing 12/09 +
+  12/15).** Platform-wide figures for December 2025–November 2026: 3.13
+  quadrillion tokens, 209B requests (25× tokens YoY). Key open-weight data:
+  - **Open-weight token share: 31% (week of 12/01/2025) → 73% (week of 11/09)
+    → 78% (week of 11/23/2026).** Open-weight "reclaimed the majority in late
+    April and never gave it back." Driven by agentic API keys (19% → 79% of
+    tokens; agentic keys averaged 112 turns/conversation vs 6 for human keys;
+    91% of agentic input tokens read from cache by the week of 11/09).
+  - **Chinese labs dominate open-weight volume:** seven of the top ten
+    open-weight labs by tokens are China-based — 83% of open-weight tokens over
+    the full period, **87% in the last eight weeks**. DeepSeek led coding-token
+    share (3% → 36% over the year, peak 38% week of 11/09, leading since late
+    September); Moonshot AI (13%), Z.ai (12%) and DeepSeek (9%) combined for
+    34% of coding spend the week of 11/09, within five points of Anthropic's
+    39%.
+  - **Volume ≠ revenue:** closed-weight models still take nearly three-quarters
+    of every dollar spent on the platform. Paid open-weight tokens grew 123×
+    vs 15× for closed (Crypto Briefing); paid spend grew 8.4× while average
+    price per token fell 84%.
+  - **Churn:** 82% of October tokens went to models less than three months old
+    (52% in Nov 2025); ~1.8 new models went live per day.
+  - **Enterprise guardrails:** 100,000+ spend-limit guardrails in October, only
+    2% tripped; ZDR-enforcing accounts = 16% of tokens and 22% of spend (up
+    from 9% a year earlier) — ZDR becoming a prerequisite for enterprise
+    inference workloads.
+  - **Ownership context:** Stripe agreed to acquire OpenRouter (stripe.com
+    newsroom; OpenRouter blog "OpenRouter is Joining Stripe"; first reported
+    ~8/16/2026 by TechCrunch at $7B+; Crypto Briefing 12/09 describes it as
+    finished). A payments major now owns the largest cross-lab routing
+    platform — relevant to any future KYC/identity debate on the routing layer.
+- **Repo-significance:** this is platform-primary confirmation of the 78%
+  open-weight token-share figure the repo previously held only as an
+  unverified Polosukhin/Calacanis claim (stakeholders/open-weights-side.md,
+  annotated 12/15; Calacanis's ~20% December start differs from the report's
+  31%). Indicator 10 (download geography) data point: no fall in open-weight
+  share; the enforcement-leakage proxy is unchanged. Also the strongest
+  demand-side counterweight data point yet for the TRACE Act argument that KYC
+  targets a shrinking channel: 78% of tokens, 87% of the open-weight subset
+  China-lab-origin, while closed labs keep the revenue.
+- Sources: https://openrouter.ai/state-of-ai/2026 ;
+  https://www.theregister.com/ai-and-ml/2026/12/09/2026-was-the-year-open-weight-models-won-the-battle-for-tokens/5315656 ;
+  https://cryptobriefing.com/openrouter-open-weight-models-token-share-2026/ ;
+  https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter
+
+### Decentralized Hugging Face alternatives — OpenFace / NostrFace / PirateFace (filed 2026-12-15)
+
+- **REPORTED (secondary: It's FOSS list article, 12/15/2026, Abhishek
+  Prakash; OpenFace primary-verified via its GitHub README, fetched
+  12/15/2026).** First tracked wave of distributed fallback infrastructure for
+  the open-weight download channel, explicitly motivated by TRACE Act KYC
+  pressure (the article frames all three as responses to "what happens to local
+  AI if the most prominent website we all download from stops being open"):
+  - **OpenFace** (openface.co; github.com/openface-ai/openface, MIT): "the
+    permanent, censorship-resistant archival layer for open-source AI." Stores
+    only JSON manifests, search indexes and .torrent metadata — weights live in
+    community BitTorrent v2 swarms + HTTP WebSeeds, never on one billable
+    server. Drop-in `HF_ENDPOINT` proxy; pulls write SHA-256-verified weights
+    straight into the HF cache; zero-copy cross-seeding from Ollama/LM Studio/
+    ComfyUI/ModelScope/PirateFace by checksum; Ed25519 witness co-signing with
+    fail-closed key pinning; serverless BEP-44 signed-DHT fallback so archives
+    resolve "even if every domain, mirror and .onion goes offline"; Tor v3
+    mirror; automatic HTTPS mirror failover (openface.co + us/nl/se); ~2,000
+    models/datasets, 162.6 TB catalog (article's count); "Rescued" canary
+    promotes deleted/gated upstream repos to rescue priority.
+  - **NostrFace** (nostrface.co): listings published as cryptographically
+    signed Nostr events on permissionless relays — no central index to take
+    down; anyone can run a relay; imports OpenFace and PirateFace listings.
+    1,731 models/datasets, 138 TB. **Its own published availability number is
+    the caveat that matters: only 21% of the catalog was peer-available; 79%
+    relied on WebSeeds, many pointing at Hugging Face itself** (article's
+    measurement, 12/15).
+  - **PirateFace** (pirateface.co): largest magnet-link collection — 204,000+
+    links, ~48,000 seeders per its counter. License-compliance listing policy:
+    accepts only models whose license allows redistribution, honors takedown
+    requests, gates extra-term licenses behind sign-in. MIT-licensed Python
+    CLI; swarm-first downloads with HF fallback; `pf index --sync` exports a
+    local magnet index so discovery survives if the site goes offline.
+- **Security caveats (filed with the item):** SHA-256 checksums verify
+  integrity, not safety — a verified malicious file is still malicious (HF has
+  had malicious-GGUF incidents); pickle-based formats (.pt/.pth/.ckpt/.pkl,
+  many .bin) can execute code on load — prefer .safetensors; `trust_remote_code`
+  models run the author's code locally; BitTorrent exposes the downloader's IP
+  to peers and trackers (ironic for an anti-KYC workaround — the article
+  suggests a VPN); OpenFace and NostrFace have no named maintainers and suggest
+  curl|sh-style installs. The article's summary: "A torrent is only as alive as
+  its seeders" — with 79% of NostrFace's catalog riding HF WebSeeds, these
+  projects reduce but do not eliminate single-point dependence on Hugging
+  Face.
+- **Why it matters for this repo:** (a) the first organized, tooling-complete
+  civilian response to TRACE-Act-era distribution risk — evidence that the
+  download channel has adversarial-resilience planning attached, which raises
+  the enforcement cost of any KYC/gating regime; (b) relevant to indicator 12
+  (grey-market pricing) as infrastructure, **not** a triggered market: these
+  archives respect licenses and takedowns (PirateFace explicitly), so no
+  banned-model market is evidenced — row 12 not moved; (c) relevant to the
+  repo's core question: if the US gates the download channel, P2P archival is
+  the observed fallback, and its weakness (seeder dependence on HF WebSeeds)
+  is measurable.
+- Sources: https://itsfoss.com/hugging-face-decentralized-alternatives/ ;
+  https://github.com/openface-ai/openface ;
+  https://openface.co ; https://nostrface.co ; https://pirateface.co
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
@@ -358,3 +483,6 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | Vercel AI Gateway Production Index: open-weight = 62% of tokens Nov 2026 (7% Dec 2025); US hosts took 96 cents of every dollar on Chinese open-weight models | Vercel AI Gateway | 2026-12-13 (report) | **CONFIRMED (primary: Vercel blog)**; production-volume evidence, indicator 10 data point | vercel.com/blog/the-state-of-production-ai-in-2026 (above) |
 | Fish Audio Realtime1-Mini-Thinker: open-weight 35B-A3B voice-agent model on HF under Fish Audio Community License v1.1 (commercial/hosting restrictions; free under $500K revenue); Qwen3.5-35B-A3B backbone (TRACE derivative-clause observation) | Fish Audio (own weights on HF) | 2026-12-14 (card live; Defiant same-day) | Released; **CONFIRMED (primary: HF model card + license)** | huggingface.co/fishaudio/realtime1-mini-thinker (above) |
 | Amazon Ergo Open-Weights License §3: MaaS businesses over US$20M aggregate gross revenue (any consecutive 12 months) need a separate written Amazon agreement to offer Ergo/modified versions; internal + non-MaaS use unaffected; AUP Exhibit A (no abliteration circumvention; EU AI Act high-risk exclusions) | Amazon (weights on HF) | 2026-12-01 (release); license text verified 2026-12-15 | **CONFIRMED (primary: HF LICENSE.md)**; second revenue-gated US open-weight license after Fish Audio | huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md (above) |
+| OpenRouter State of AI 2026: open-weight = 78% of platform tokens by week of 11/23/2026 (31% Dec 2025); China-based labs = 87% of open-weight tokens last 8 weeks; closed weights keep ~3/4 of spend; agentic keys 79% of tokens; Stripe acquisition context | OpenRouter (routing platform; Stripe-acquired) | 2026-12-08 (report) | **CONFIRMED (primary: openrouter.ai/state-of-ai/2026)**; upgrades the previously-unverified 78% Polosukhin/Calacanis claim; indicator 10 data point (no fall) | openrouter.ai/state-of-ai/2026 (above) |
+| Decentralized HF alternatives: OpenFace (BitTorrent v2 archival + HF_ENDPOINT proxy, MIT), NostrFace (signed Nostr-event listings), PirateFace (204K+ magnets, license-compliance policy) — TRACE-Act-motivated distributed fallback infrastructure; caveat: 79% of NostrFace catalog still rides HF WebSeeds | openface.co / nostrface.co / pirateface.co | 2026-12-15 (article; projects live) | **REPORTED** (secondary: It's FOSS; OpenFace primary-verified via GitHub README); first tracked P2P distribution-resilience wave; indicator 12 not triggered (license-respecting archives) | itsfoss.com/hugging-face-decentralized-alternatives (above) |
+| Palantir × Zeta Global expanded partnership: planned post-training to fine-tune open-weight models on first-party data in the Palantir Ontology; customer keeps data + model sovereignty; integrates Tealium (Zeta acquisition closed 12/08) | Palantir Foundry / AIP | 2026-12-15 (announcement) | **CONFIRMED (primary: Zeta Global press release via Business Wire)**; second enterprise open-weight fine-tuning channel within a week of the Thinking Machines deal | zetaglobal.com/news (above) |

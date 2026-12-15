@@ -2,6 +2,96 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-15 — twenty-second monitor run (15:00 ET; 18 RSS items, 17 unique; 3 material)
+
+18 items across queries (open-weights ×9, trace-act ×1, export-controls ×3,
+kill-switch ×1, platforms ×2, kyc-ai ×2; the It's FOSS article duplicated across
+two queries). No feed failures. **No tripwire:** nothing names a specific
+open-weight model as the tool used in an intrusion or exploit campaign. No
+indicator trigger moved; row 10 (download geography) gained a data point only.
+
+- **OpenRouter "State of AI 2026" report — CONFIRMED (primary:
+  openrouter.ai/state-of-ai/2026, published 12/08/2026; secondary: Crypto
+  Briefing 12/15, The Register 12/09).** Platform-wide figures for Dec 2025–Nov
+  2026 (3.13 quadrillion tokens, 209B requests): open-weight token share 31%
+  (week of 12/01/2025) → 73% (week of 11/09) → **78% (week of 11/23/2026)**,
+  driven by agentic API keys (19% → 79% of tokens over the same period). Seven
+  of the top ten open-weight labs by tokens are China-based: 83% of
+  open-weight tokens over the full period, **87% in the last eight weeks**.
+  Closed-weight models still take nearly three-quarters of spend. 82% of October
+  tokens went to models less than three months old (52% in Nov 2025). Context:
+  Stripe agreed to acquire OpenRouter (stripe.com newsroom; Crypto Briefing
+  12/09 describes the acquisition as finished; first reported ~8/16/2026 per
+  TechCrunch at $7B+). **Upgrades the 78% figure previously held only as an
+  unverified Polosukhin/Calacanis claim to platform-primary confirmation**
+  (stakeholder rows annotated; Calacanis's ~20% start differs from the report's
+  31% for the week of 12/01/2025). Filed: platform-distribution (section +
+  tracker row), scenario-indicators row 10 data point.
+  https://openrouter.ai/state-of-ai/2026
+- **Decentralized Hugging Face alternatives (OpenFace, NostrFace, PirateFace) —
+  REPORTED (secondary: It's FOSS 12/15 list article; OpenFace primary-verified
+  via its GitHub README).** Three projects using BitTorrent/Nostr P2P to keep
+  open-weight models downloadable if centralized hubs go dark or gate them,
+  explicitly motivated by TRACE Act KYC pressure: **OpenFace** (openface.co;
+  MIT; stores only manifests + .torrent metadata, weights from community
+  seeders + HTTP WebSeeds; drop-in HF_ENDPOINT proxy; BitTorrent v2 + DHT
+  fallback; Ed25519 witness co-signing; Tor mirror; ~2,000 models/datasets,
+  162.6 TB catalog per the article), **NostrFace** (listings as signed Nostr
+  events on permissionless relays — no central index to take down; 1,731 models,
+  138 TB; **only 21% of catalog peer-available, 79% relies on WebSeeds many
+  pointing at Hugging Face itself** — the article's measurement), **PirateFace**
+  (largest magnet collection: 204,000+ links, ~48,000 seeders per its counter;
+  license-compliance listing policy honoring takedowns; MIT CLI; swarm-first
+  with HF fallback). Caveats filed with it: checksums verify integrity not
+  safety; pickle/.bin execution risk; torrent downloads expose the downloader's
+  IP; OpenFace/NostrFace have no named maintainers; a seed-less magnet is "a
+  bookmark to something that used to exist." First tracked wave of distributed
+  fallback infrastructure for the open-weight download channel; moves no
+  indicator row (license-respecting archives, not a banned-model market — row 12
+  not triggered). Filed: platform-distribution (section + tracker row).
+  https://itsfoss.com/hugging-face-decentralized-alternatives/ ;
+  https://github.com/openface-ai/openface
+- **Palantir × Zeta Global expanded partnership — CONFIRMED (primary: Zeta
+  Global press release via Business Wire, 12/15/2026; secondary: Benzinga,
+  Seeking Alpha).** Planned post-training capabilities "designed to let eligible
+  customers choose to fine-tune open-weight AI models on their own first-party
+  data, structured in the Palantir Ontology," with customers retaining
+  sovereignty over data and models; integrates Tealium (Zeta's $525M upfront /
+  up to $725M acquisition, closed 12/08; ~$170M recurring revenue). Second
+  enterprise open-weight fine-tuning channel within a week of the 12/10
+  Thinking Machines deal; no financial terms or launch timeline disclosed. Karp:
+  "The future belongs to whoever best protects their data and owns the models
+  trained on it." Filed: platform-distribution (Palantir section update +
+  tracker row).
+  https://www.zetaglobal.com/news/zeta-global-and-palantir-expand-strategic-partners/
+
+Not filed (derivative / duplicate / stale / out-of-scope):
+
+- "Palantir Brings Thinking Machines Open-Weights Models and Fine-Tuning to AIP"
+  (ERP Today 12/15) — derivative of the 12/10 partnership already filed.
+- "AWS adds open-weight AI model Ergo" (SiliconANGLE 12/01) — Ergo already
+  filed (release + license §3 sections and tracker rows).
+- "House AI Proposals Would Bring Bank-Style Identity Checks to Model Downloads"
+  (PYMNTS 12/15) — derivative synthesis of the TRACE Act and SAFE AI Act, both
+  already filed with primary text; no new facts.
+- "Washington Post editorial backs open-weight AI" (Digg 12/15) — re-cycle of
+  the 12/14 editorial-board opinion already passed over as commentary.
+- "'Fingerprints of Blackwell'" (WION 12/15) — derivative of the Blackwell
+  fingerprint thread already filed (indicator 6; Unemployment Labs report
+  11/12, IEEE Spectrum verification 12/11).
+- RUSI "Responding to the Risks of Open-Weight AI Models" (George Balston,
+  9/18) — stale relative to the December cycle; restriction-side commentary
+  worth a look at the next sweep, not filed here.
+- "Beijing's AI ambitions … nine months behind" (Tom's Hardware 11/27), "The
+  next China shock will come from open-source AI" (FT 8/17), "AI Singularity
+  Impact: Sam Altman" (The Cryptonomist 7/27), "smolmaxxing" local-AI tool
+  (GIGAZINE 11/13), Binance real-time risk piece (9/15, kyc-ai query mismatch)
+  — stale or out-of-scope.
+- "What Is Open-Weight AI?" (Built In 11/11), "Open-weight AI models are
+  getting cheaper and better" (VentureBeat 10/31) — stale explainers.
+- "Open-weights AI model explains blood test reports" (Kantesti 12/15) —
+  consumer-app item, out-of-scope, low-authority source.
+
 ## 2026-12-15 — twenty-first monitor run (11:00 ET; 10 RSS items; 2 material)
 
 10 items across queries (open-weights ×5, trace-act ×1, export-controls ×1,
