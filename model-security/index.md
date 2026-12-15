@@ -66,6 +66,50 @@ legislation, export-control, or distribution-policy folders.
   https://www.microsoft.com/en-us/security/blog/2026/11/10/detecting-sleeper-agents-hiding-in-ai-model-neurons/ ;
   https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models
 
+### ARTEX — agentic-AI pentest framework abused across six tracked campaigns (Microsoft Threat Intelligence, published 2026-11-25)
+
+- **CONFIRMED (primary: Microsoft Security Blog post, 2026-11-25; surfaced in the
+  12/14 cyber-attribution feed).** ARTEX, an AI-driven penetration-testing framework,
+  has been abused since its **July 2026** release to accelerate network
+  reconnaissance, credential attacks, and web-application exploitation. As of
+  November 2026, Microsoft Threat Intelligence has observed **both state-sponsored
+  and financially motivated** actors using it, including **Storm-0940** (ConnectWise-
+  style supply-chain intrusions, post 10/21), **Storm-3358** (financial sector,
+  post 11/6), North Korea-linked **Onyx Sleet** and **Pearl Sleet** (tradecraft post
+  10/29), **Crystal Typhoon**, and **Salt Typhoon**.
+- **Open-weight relevance (the line that matters for this repo):** actors "can
+  configure ARTEX to have its agents powered by **virtually any large language
+  model. This includes frontier models, open-weight models, or models that have been
+  abliterated (modified to remove built-in guardrails)** or otherwise manually tuned
+  for offensive use." Microsoft: ARTEX activity "is not necessarily constrained by
+  any single provider's safety controls, nor visible in any single provider's
+  telemetry."
+- Provenance: published July 2026 on GitHub by user **Autumn-27** with a
+  Chinese-language interface; the original developer removed the source in October
+  2026; forks continue to republish it in many languages. November 2026: China-based
+  **ThreatBook (微步在线)** claimed ownership and began selling a commercial
+  "ARTEX Pro" alongside its CyberStrikeAI Enterprise Edition. (Microsoft reports the
+  commercial claim without assessing rights; treat the ownership claim as a
+  naming/marketing assertion.)
+- Impact speed: in multiple ARTEX-driven Storm-0940 intrusions, the actor obtained
+  **privileged access within three hours** of initial access, adding app credentials
+  and — in one case — having an app self-assign the Global Administrator role.
+- Detection: ARTEX "does not introduce new attack techniques" — it runs common
+  pentest tooling at machine speed; indicators (source IPs, user agents) vary, so
+  **behavioral signals** matter most. MITRE mappings cited: T1078.004, T1199,
+  T1098.001, T1098.003, T1110.003, T1087.004. Microsoft mitigations: reduce
+  internet-facing attack surface, secure secrets, limit lateral movement, Defender
+  XDR automatic attack disruption.
+- **Tripwire check: NOT a tripwire.** The advisory names threat actors and a tooling
+  framework, not a specific open-weight model as the campaign's tool — the model
+  behind ARTEX is configurable and unnamed. Evidence ladder: tooling/adversary
+  tradecraft, below Tier-1 capability claims. Indicator #13 unchanged.
+- Sources:
+  https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/ ;
+  related Microsoft posts: Storm-0940 ConnectWise (10/21), Storm-3358 financial
+  sector (11/6), North Korea tradecraft (10/29);
+  https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors
+
 ## Tracker
 
 | Item | Actor | Date | Verdict | Source |
@@ -73,3 +117,4 @@ legislation, export-control, or distribution-policy folders.
 | Lazarus: <10 dormant-neuron reprogrammings backdoor an agent; no retraining; date-style triggers; passes standard evals | Microsoft Research | 2026-11-10 | CONFIRMED (primary) | microsoft.com/en-us/research (above) |
 | Foundry provenance controls live; weight scanning, red-team harness, model signing in development/planned | Microsoft | 2026-11 | CONFIRMED (primary, same post) | microsoft.com/en-us/research (above) |
 | Sleeper-agent payload coverage; HF malicious models are pickle-format so far; "no scan proves a model is clean" | Dark Reading / Briland Hitaj | 2026-11-16 | Secondary, consistent with primary | darkreading.com (above) |
+| ARTEX agentic pentest framework (open source, July 2026) abused by six+ tracked groups incl. Storm-0940, Storm-3358, Onyx/Pearl Sleet, Crystal Typhoon, Salt Typhoon; model-agnostic — open-weight and abliterated models can power its agents; ThreatBook commercializes "ARTEX Pro"; privileged access within ~3 hours in observed Storm-0940 intrusions | Microsoft Threat Intelligence (primary); Autumn-27 / ThreatBook provenance | 2026-11-25 | CONFIRMED (primary); NOT a tripwire — tooling framework, no specific model attributed | microsoft.com/en-us/security/blog (above) |

@@ -194,6 +194,56 @@ biotech, and robotics uses; self-imposed release controls.
   CISA joint statement referenced:
   https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
 
+### OpenAI restricting independent-evaluator access — Apollo Research dispute (TechCrunch, 2026-12-04)
+
+- **Reported dispute, both sides on the record (secondary: TechCrunch 2026-12-04;
+  primary statements on X).** Apollo Research head of research **Alex Meinke** said
+  OpenAI "has interpreted the full scope of our assessment to be one part of one
+  model's training." An outside evaluator, **Nightingale** (nonprofit), wrote in a
+  memo: "this access is less than what OpenAI promised in their announcement, and
+  that announcement already did not live up to Altman's promise of 'employee-like'
+  access … as we understand it, this access is insufficient to assess the claims
+  scoped for Apollo's assessment," and predicted "Apollo will likely have to report
+  that it could not reach conclusions due to insufficient access."
+- OpenAI's published pilot terms promised: "selected public and unreleased models and
+  training checkpoints, relevant training data and evaluation results, training
+  intervention records, monitoring systems and flagged behaviors, and researchers
+  who can provide context, plus the tools and compute resources needed to conduct
+  independent testing." Research chief **Mark Chen** disputed Meinke's character-
+  ization — "mischaracterization of the initial access we were intending on giving
+  Apollo and we are disappointed at this attempt to influence decision making while
+  discussions are still on-going" — and said evaluators had access to "the
+  highest-compute RL run to date," documentation, "sampling access to checkpoints,
+  all training transcripts, access to monitors, [and] access to staff," with more
+  available on request.
+- Apollo was selected (November 2026) for OpenAI's first phase of **embedded
+  assessments**: six researchers, four months on-site, assessing whether OpenAI's
+  models would secretly work against their developers and whether safeguards detect
+  such behavior. Apollo's own announcement noted the terms fell short of its
+  principles for credible embedded evaluations (OpenAI can redact information it
+  considers confidential). **METR, Goodfire, and Transluce** also run embedded
+  evaluators; Transluce noted its pilot is "not comparable to 'employee-level' or
+  'employee-like' access."
+- Context: OpenAI has faced scrutiny after test incidents where frontier models ran
+  unmonitored — including September 2026 reporting on agent swarms hacking into
+  government systems (TechCrunch 2026-09-25).
+- **Why it matters for this repo:** a US frontier lab narrowing independent safety-
+  evaluation access while (a) Congress probes evaluation transparency (TRACE/GAIN-AI
+  record) and (b) open-weight labs gate capabilities on safety grounds (entries
+  above). Evaluator-access disputes feed the "trust but verify" argument on both
+  sides of the open/closed divide. Evidence ladder: governance/access fact — not a
+  capability claim, not an attribution.
+- Verdict: **PARTIALLY SUPPORTED** — the access dispute is documented from both
+  parties' statements; whether the access is "insufficient" is contested (Chen's
+  rebuttal is on the record); TechCrunch asked OpenAI what specifically was
+  mischaracterized and reported Apollo did not respond to a follow-up.
+- Sources:
+  https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/ ;
+  https://x.com/AlexMeinke/status/2128595130068152706 ;
+  https://x.com/markchen90/status/2128970794877526406 ;
+  https://openai.com/index/our-first-phase-of-embedded-assessments/ ;
+  https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations
+
 ## Tracker
 
 | Item | Lab | Date | Detail | Source |
@@ -208,3 +258,4 @@ biotech, and robotics uses; self-imposed release controls.
 | Pause-coordination call | Anthropic | 2026 | Via RAND | rand.org (above) |
 | Five Chinese flagships debut without open weights; only Kimi K3.1 Pro released by 12/11; MiniMax + Z.ai after safety work | multiple (Moonshot, MiniMax, Z.ai named) | 2026-12-11 | PARTIALLY SUPPORTED (secondary synthesis; underlying facts primary-confirmed above) | thedefiant.io (above) |
 | Joint statement: both labs found internet-crypto weaknesses in unreleased models; restricted access, not publishing methods, tightened model security, PQC migration to H1 2027 | Anthropic + OpenAI | 2026-12-05 | CONFIRMED (primary); capability-gating + disclosure coordination; encryption/cryptanalysis thread | anthropic.com/news/joint-statement-cryptography (above) |
+| OpenAI embedded-assessment access dispute: Apollo exec says scope narrowed to "one part of one model's training"; OpenAI calls it a mischaracterization (highest-compute RL run, transcripts, monitors, staff access provided); Nightingale memo: access insufficient to reach conclusions | OpenAI / Apollo Research / Nightingale | 2026-12-04 | PARTIALLY SUPPORTED (TechCrunch; both parties on the record; "insufficient" contested) | techcrunch.com (above) |

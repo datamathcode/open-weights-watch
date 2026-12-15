@@ -2,6 +2,89 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-14 — nineteenth monitor run (20:16 ET; 10 RSS items; 3 material)
+
+10 new items across queries (open-weights ×2, export-controls ×1, kill-switch ×1,
+state-bills ×2, platforms ×2, kyc-ai ×1, cyber-attribution ×1). No feed failures this
+tick (failures.log last entry 12/11).
+**No tripwire:** nothing names a specific open-weight model as the tool used in an
+intrusion campaign. The Microsoft ARTEX advisory names threat actors and a tooling
+framework, not a model — ARTEX is model-agnostic by design ("virtually any large
+language model, including frontier models, open-weight models, or models that have
+been abliterated"), so it sits below the evidence ladder for indicator #13 (already
+TRIGGERED since the 2026-12-12 BUGSTER tripwire; unchanged). No other indicator
+moved; non-tripwire runs do not touch the scoreboard.
+
+- **Microsoft Threat Intelligence: ARTEX agentic-AI pentest framework abused across
+  six tracked campaigns (post 2026-11-25; surfaced in the 12/14 cyber-attribution
+  feed) — CONFIRMED (primary: microsoft.com/en-us/security/blog).** Released open
+  source July 2026 by GitHub user Autumn-27 (Chinese-language interface); source
+  removed October 2026, forks continue; ThreatBook (微步在线) claimed ownership
+  November 2026 and sells commercial "ARTEX Pro". Observed users: Storm-0940
+  (ConnectWise-style supply chain), Storm-3358 (financial sector), Onyx Sleet +
+  Pearl Sleet (North Korea-linked tradecraft), Crystal Typhoon, Salt Typhoon. In
+  multiple ARTEX-driven Storm-0940 intrusions the actor reached **privileged access
+  within three hours** of initial access. **Open-weight relevance:** actors can
+  power ARTEX with "virtually any large language model, including frontier models,
+  open-weight models, or models that have been abliterated" — activity "not
+  necessarily constrained by any single provider's safety controls, nor visible in
+  any single provider's telemetry". "Does not introduce new attack techniques";
+  behavioral detection; MITRE T1078.004, T1199, T1098.001/.003, T1110.003,
+  T1087.004. Filed: model-security (entry + tracker row). **Not a tripwire** —
+  tooling/adversary tradecraft, no named model.
+  https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
+- **OpenAI restricting independent evaluators — Apollo Research dispute (TechCrunch
+  2026-12-04) — PARTIALLY SUPPORTED (secondary; both parties' statements on the
+  record).** Apollo head of research Alex Meinke: OpenAI "interpreted the full scope
+  of our assessment to be one part of one model's training"; Nightingale memo: access
+  "insufficient to assess the claims scoped for Apollo's assessment" — Apollo "will
+  likely have to report that it could not reach conclusions". OpenAI's Mark Chen:
+  "mischaracterization"; evaluators had "the highest-compute RL run to date,"
+  documentation, "sampling access to checkpoints, all training transcripts, access to
+  monitors, [and] access to staff". Apollo (six researchers, four months embedded) is
+  testing whether models would secretly work against their developers; METR, Goodfire,
+  Transluce also embedded. Filed: capability-withholding (entry + tracker row).
+  https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+- **Viral claim: "DoD banned DeepSeek models for all primes and subs" (circulated
+  2026-12-14; relayed by Interconnects #26 from an X post) — UNVERIFIED RUMOR as a
+  new DoD-wide order; underlying statute CONFIRMED.** No DoD notice, Federal
+  Register document, DFARS clause, or named official located; a direct memorandum
+  search returned nothing. Verified substrate: FY2026 NDAA §1532 (PL 119-60, enacted
+  2025-12-18; contractor prohibition in force since 2026-01-17 per legal summaries —
+  text binds "no contractor", subcontractors not named) plus the DHS civilian-agency
+  exclusion (already filed). The claim maps onto tier 3 of the cyber-and-the-cudgel
+  ratchet ("contractor flow-down") with no new instrument. Also flagged:
+  cyber-and-the-cudgel.md §8's "No DeepSeek on Government Devices Act, enacted" line
+  conflates §1532 with H.R. 1121 (separate bill, no enactment recorded) — left for
+  the sweep to reconcile; the analysis doc was not edited. Filed:
+  claim-verification/dod-deepseek-contractor-ban-claim-2026-12-14.md (new file +
+  index.md tracker row).
+  https://www.congress.gov/bill/119th-congress/senate-bill/1071/text
+
+Not filed (derivative / stale / commentary / out-of-scope):
+
+- Washington Post editorial-board opinion "America's AI giants need competition, not
+  protection" (12/14) — commentary.
+- VentureBeat "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License"
+  (12/14) — derivative of the seventeenth-run V4.1-Flash-1214 filing (joint Nvidia +
+  Ascend 950DT disclosure; indicator rows 4/6 updated 12/14). **Parameter-count
+  discrepancy across derivatives:** repo records 763B (HF card at filing time);
+  VentureBeat ~700B; Interconnects 550B MoE — re-verify the HF model card at the
+  next sweep; do not overwrite without a primary.
+- Indian Express "Nvidia's export-banned Blackwell chips … in Chinese AI models"
+  (11/12) — stale; thread already filed (indicator 6: Blackwell fingerprints, IEEE
+  Spectrum verification 12/11).
+- Washington Times "Bill Gates says a kill switch won't stop AI's worst-case
+  scenario" (9/28) — stale commentary.
+- TechCrunch "Cybersecurity vets protest 'dangerous' US government ban on
+  Anthropic's most powerful models" (6/15) — stale; the Anthropic export directive
+  is already filed in export-controls.
+- news.lavx.hu "DeepSeek V4.1 Flash 1214 lands amid new U.S. bills" (12/14) —
+  derivative aggregator of the seventeenth-run filing.
+- Sherafy.com "Did Anthropic Oust Jensen Huang? $40M Money Trail Explained" (11/15)
+  — stale speculative content-farm piece; money-trail claims unverified (the repo's
+  Huang entry in stakeholders/index.md is sourced from Reuters 11/23).
+
 ## 2026-12-14 — eighteenth monitor run (15:00 ET; 9 RSS items; 1 material)
 
 9 new items across queries (open-weights ×4, export-controls ×3, state-bills ×1,
