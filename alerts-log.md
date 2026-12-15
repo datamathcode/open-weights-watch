@@ -2,6 +2,92 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-15 — twentieth monitor run (07:01 ET; 22 RSS items; 1 material)
+
+22 new items across queries (open-weights ×4, trace-act ×1, export-controls ×5,
+kill-switch ×1, state-bills ×8, platforms ×1, kyc-ai ×2). No feed failures this
+tick (trace-act and kyc-ai returned 429 on a read-only re-diff after the tick,
+but the monitor's own run delivered items from both queries).
+**No tripwire:** nothing names a specific open-weight model as the tool used in
+an intrusion campaign. The CrowdStrike/Google botnet item (5/27/2026) is stale
+and model-agnostic; the MEXC KYC face-swap item (9/28/2026) is a crypto-exchange
+story, out of scope. No indicator row moved.
+
+- **Amazon Ergo Open-Weights License §3 — $20M "Model as a Service" reseller
+  restriction — CONFIRMED (primary: license text on HF, fetched 2026-12-15;
+  The Decoder 12/01).** Companies whose MaaS business (API/hosted access for
+  third parties) exceeds US$20M aggregate gross revenue over any consecutive
+  12-month period must sign a separate written agreement with Amazon before
+  offering Ergo or modified versions as part of that service; internal use and
+  non-MaaS product features unaffected. Exhibit A AUP: no cyberattacks, no
+  abliteration circumvention, EU AI Act high-risk exclusions. The repo's prior
+  Ergo entry ("free license, commercial use allowed") was an oversimplification;
+  corrected in stakeholders/open-weights-side.md. Second revenue-gated US
+  open-weight license after Fish Audio's $500K threshold (filed 12/14) — a
+  voluntary-restriction data point for indicator 10 context, not a trigger.
+  Filed: platform-distribution (section + tracker row) + stakeholders correction.
+  https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md ;
+  https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/
+- **DeepSeek Dec 3 risk-based open-weight release policy — already filed**
+  (stakeholders entry + analysis explainer + indicator row 4 counter-signal,
+  all 12/14). The Information briefing (Juro Osawa, 12/03) and WSJ corroborate
+  the policy-summary PDF; added both as evidence links on the DeepSeek entry.
+  The PDF itself 403s from this host. No new facts beyond the filed record.
+
+Not filed (derivative / stale / commentary / out-of-scope):
+
+- "Hugging Face lists over 3 million open-weight models as labs publish copy
+  files" (TechGig, 12/15) — ETB-aggregator piece restating a platform-count
+  statistic ("about three times the count two years prior", attributed to
+  "platform data" with no citable primary; Qwen 471-model figure unverifiable
+  against a public API count from this host). Ecosystem-scale color only; no
+  policy or platform-action fact. Not filed.
+- "Washington Wants ID Checks for AI Models. The Internet Has Already Found
+  Another Route." (Vocal, 12/15) — commentary on TRACE-Act-era KYC evasion;
+  the underlying bill, Microsoft KYC proposal, and MiniMax/Polosukhin
+  anti-KYC positions are all already filed. No new facts.
+- "Negotiating AI with China: Video and Transcript" (Vals AI, 12/15) — event
+  transcript, commentary.
+- "Beijing seeks tighter grip on AI exports amid US rivalry" (Reuters, 10/16)
+  — stale; the Oct 16 MOFCOM/MOST draft controls are already filed in
+  export-controls.
+- "Industrial-Scale Model Distillation as a National Security Problem" (CSA,
+  9/10) — stale commentary; CISA AA26-251A already filed.
+- "Unemployment Labs Reports Blackwell Patterns in Chinese AI Models"
+  (Unite.AI, 11/12) — stale derivative of the Blackwell-fingerprint thread
+  already filed (indicator 6, IEEE Spectrum verification 12/11).
+- "Anthropic Proposes AI Safety Bill as Congress Weighs Federal Oversight"
+  (Demokratis.co.id, 10/17) — stale aggregator piece.
+- "OpenAI and Anthropic Limit New AI Models to Trump-Approved Customers"
+  (SecurityWeek, 6/29) — stale; the Anthropic export directive is already filed.
+- "Former White House AI Chief Accuses Anthropic of 'Regulatory Capture'…
+  Open-Source Ecosystem Faces Siege" (BigGo Finance, 12/13) — derivative of
+  the Sacks All-In ep. 300 remarks already filed 12/14 (run fifteen).
+- "OpenAI's Astra model… very good at breaking into computer systems"
+  (TechCrunch, 9/01) — stale capability assessment; not an incident
+  attribution.
+- "It's not about Anthropic vs. OpenAI anymore" (TechCrunch, 6/26) — stale.
+- "California's OS-based age verification law challenges open-source community"
+  (Biometric Update, 3/06) — stale; CA age-verification cluster covered in the
+  12/10 state sweep.
+- "OpenAI calls DeepSeek 'state-controlled'" (TechCrunch, 3/13/2025) — stale
+  (~21 months).
+- "OpenAI adds new teen safety rules" (TechCrunch, 12/19/2025) — stale.
+- "India lauds Chinese AI lab DeepSeek, plans to host its models on local
+  servers" (TechCrunch, 1/30/2025) — stale (~11 months).
+- "CrowdStrike and Google take down botnet…" (TechCrunch, 5/27/2026) — stale;
+  botnet takedown, no open-weight-model hook.
+- "Is Taking Down Jensen Huang Just the Start? … Microsoft Fires Fuse to
+  'Strangle' Open Source" (36Kr, 12/15) — sensational aggregator piece
+  recycling the filed Huang/Velloso/Microsoft-KYC material; no new facts.
+- "Full Story of $340,000 Stolen from MEXC User: AI Face Swap Bypasses KYC"
+  (深潮TechFlow, 9/28) — crypto-exchange KYC theft; out of scope (no model
+  distribution hook).
+- "National ID Download Service Restored With OTP Verification" (TechPana,
+  6/22) — stale, out of scope.
+- "Open Weights and American AI Leadership" (Microsoft blog, 7/24) — stale
+  position piece; Microsoft's position already filed.
+
 ## 2026-12-14 — nineteenth monitor run (20:16 ET; 10 RSS items; 3 material)
 
 10 new items across queries (open-weights ×2, export-controls ×1, kill-switch ×1,

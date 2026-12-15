@@ -312,6 +312,32 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   https://huggingface.co/fishaudio/realtime1-mini-thinker/blob/main/LICENSE ;
   https://thedefiant.io/frontier/ai/fish-audio-releases-weights-for-its-real-time-voice-agent
 
+### Amazon Ergo license — $20M "Model as a Service" reseller restriction (filed 2026-12-15)
+
+- **Primary: the license text itself** (Amazon Ergo Open-Weights License,
+  huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md, fetched 2026-12-15;
+  The Decoder 12/01 coverage). Ergo (1.1T-param MoE, 55B active, 1M context,
+  released 2026-12-01) is freely usable commercially **except Section 3**:
+  a licensee (or affiliate) operating a **"Model as a Service" business** —
+  providing third parties API/hosted access to models for inference or
+  fine-tuning — whose **aggregate gross revenue exceeds US$20,000,000 over
+  any consecutive 12-month period must sign a separate written agreement
+  with Amazon** before offering Ergo or customized versions as part of that
+  service. Internal use, research, and non-MaaS product features are
+  unaffected.
+- **Why it matters for this repo:** a US hyperscaler's open-weight release
+  with a revenue-gated reseller carve-out — the second such case after Fish
+  Audio's $500K threshold (above). Open weights are not license-free
+  distribution: the largest US vendor so far conditions large-scale
+  commercial resale on a private agreement. Relevant to TRACE-Act-era
+  questions about what "download" transfers actually carry, and to
+  indicator 10 (enforcement/market leakage) as a voluntary-restriction
+  data point. License also carries an Acceptable Use Policy (Exhibit A,
+  dated 2026-12-01): no cyberattacks, no abliteration-circumvention,
+  EU-AI-Act high-risk exclusions.
+- Sources: https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md ;
+  https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
@@ -331,3 +357,4 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | Cloudflare Clef 2 open-weight decision model on Workers AI + OpenRouter; Apache 2.0 weights on HF; Qwen4 MoE backbone (TRACE derivative-clause observation) | Cloudflare Workers AI | 2026-12-11 | Released; voluntary open-weight distribution by a US cloud | developers.cloudflare.com changelog; huggingface.co/Cloudflare/clef-2 (above) |
 | Vercel AI Gateway Production Index: open-weight = 62% of tokens Nov 2026 (7% Dec 2025); US hosts took 96 cents of every dollar on Chinese open-weight models | Vercel AI Gateway | 2026-12-13 (report) | **CONFIRMED (primary: Vercel blog)**; production-volume evidence, indicator 10 data point | vercel.com/blog/the-state-of-production-ai-in-2026 (above) |
 | Fish Audio Realtime1-Mini-Thinker: open-weight 35B-A3B voice-agent model on HF under Fish Audio Community License v1.1 (commercial/hosting restrictions; free under $500K revenue); Qwen3.5-35B-A3B backbone (TRACE derivative-clause observation) | Fish Audio (own weights on HF) | 2026-12-14 (card live; Defiant same-day) | Released; **CONFIRMED (primary: HF model card + license)** | huggingface.co/fishaudio/realtime1-mini-thinker (above) |
+| Amazon Ergo Open-Weights License §3: MaaS businesses over US$20M aggregate gross revenue (any consecutive 12 months) need a separate written Amazon agreement to offer Ergo/modified versions; internal + non-MaaS use unaffected; AUP Exhibit A (no abliteration circumvention; EU AI Act high-risk exclusions) | Amazon (weights on HF) | 2026-12-01 (release); license text verified 2026-12-15 | **CONFIRMED (primary: HF LICENSE.md)**; second revenue-gated US open-weight license after Fish Audio | huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md (above) |
