@@ -36,6 +36,9 @@ battle. Each entry: role, documented position, evidence URL.
 | Jason Calacanis | Investor (This Week in Startups) | 12/11 podcast: TRACE KYC = regulatory capture, de facto open-source ban; OpenRouter ~20%→78% token-share claim | youtube.com/watch?v=SHxKAxeDpY0 (see open-weights-side.md) |
 | David Sacks | All-In co-host; former White House AI/crypto adviser | All-In ep. 300 (12/11): Anthropic has "achieved regulatory capture of Washington"; KYC = "camel's nose under the tent"; no "ban open source" bill — a new regulator instead; open models "an endangered species" | youtube.com/watch?v=6wnC6cTiHW0 (see open-weights-side.md) |
 | Sanjay Poonen | Cohesity CEO | 12/12: India must build open-weight models; cybersecurity use case | businessworld.in (see open-weights-side.md) |
+| Open Intelligence Foundation | Advocacy org (SF 501(c)(3)) | Open side | 12/15-16: open letter + petition vs TRACE Act; 60+ signatories incl. Ng, LeCun, Delangue, Raymond, Polosukhin, 4 Nvidia VPs; cites First Amendment precedents | openintelligence.foundation/protect-open-models/ (see open-weights-side.md) |
+| Jack Clark | Anthropic co-founder | Restriction | Sky News 12/15: open-weight safety gaps unfixable with current tech; classifiers can't reach downloadable weights; government should decide; pushes transparency/pre-deployment-testing/independent-audit rules | cryptobriefing.com/jack-clark-open-weight-ai-safety-gaps/ (see restriction-side.md) |
+| Amazon FAR | Amazon (robotics AI) | Open | Ora 9B open-weight VLA (Qwen3.5-9B base, Apache 2.0, 30 Hz dual-arm) — unrestricted, unlike sister-arm Ergo §3 gate | huggingface.co/Amazon-FAR/Ora-BF16 (see open-weights-side.md) |
 
 Baseline built 2026-12-10 from claim-verification research; federal/state
 sweeps will extend it.

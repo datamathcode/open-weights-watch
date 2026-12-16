@@ -52,6 +52,21 @@ challenge open-weight restrictions in court. Moves neither indicator #1 (no
 markup/vote/floor action) nor #11 (no suit filed) — context only. Filed in
 stakeholders/open-weights-side.md.
 https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-ai-defense-launches-to-keep-ai-open-affordable-and-in-everyone-s-hands.html
+- **12/15-16/2026: Open Intelligence Foundation open letter + public
+  petition — CONFIRMED (primary: openintelligence.foundation/protect-open-models/,
+  live 12/16; coverage MLQ.ai 12/16, Digg 12/15).** SF 501(c)(3) (ED Matt
+  White) urges Congress to reject H.R. 11301 in its current form, citing
+  First Amendment precedents (Lamont 1965, Bernstein 1996, Junger 2000,
+  Sorrell 2011, McIntyre 1995); 60+ named signatories incl. Ng, LeCun,
+  Delangue, Raymond, Polosukhin, Stoica, Liang, Zaharia, Casado (a16z),
+  Biderman (EleutherAI), Kanter (MLCommons), and 4 Nvidia VPs. Letter also
+  names Ban Artificial Superintelligence Act, MONITOR Act, RSI Safety Act,
+  Remote Access Security Act + Commerce regs — unverified leads (follow-up
+  gap 7). Second advocacy org in 48h after OSAI Defense; resolves the
+  Ng/Raymond primary-pinning gap. Moves neither indicator #1 nor #11
+  (advocacy only). Filed in stakeholders/open-weights-side.md.
+  https://openintelligence.foundation/protect-open-models/ ;
+  https://mlq.ai/news/open-intelligence-foundation-urges-congress-to-reject-trace-act/
 
 ## Bill tracker (verified 2026-12-10)
 
@@ -424,6 +439,14 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
    hosts "serving users located in the United States."
 6. Silicon Valley pushback roster (Delangue confirmed; Polosukhin pinned
    12/12/2026 via MTS podcast — see stakeholders/open-weights-side.md;
-   Masad, Raymond, Ng, Carmack quotes) — still pin to primary posts before
-   filing as confirmed. Ng resurfaced via Wisevoter 12/12/2026 referencing a
-   Nov 2026 Stanford talk; primary not located.
+   Masad, Raymond, Ng, Carmack quotes) — **12/16 update: Ng + Raymond now
+   primary-pinned as signatories of the Open Intelligence Foundation open
+   letter (signatory roster, openintelligence.foundation/protect-open-models/);
+   Delangue + Polosukhin also signed. Masad/Carmack quotes still unpinned.**
+   Ng resurfaced via Wisevoter 12/12/2026 referencing a Nov 2026 Stanford
+   talk; primary not located.
+7. **Bill names surfaced by the OIF letter (12/16) — unverified leads, check
+   against congress.gov next sweep:** Ban Artificial Superintelligence Act,
+   MONITOR Act, RSI Safety Act, Remote Access Security Act (SAFE AI Act already
+   tracked above as a discussion draft; Commerce regs = the BIS IFR trail).
+   None located in the 12/10 sweep — verify existence, numbers, sponsors.

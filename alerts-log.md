@@ -2,6 +2,146 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-16 — twenty-fourth monitor run (07:00 ET; 19 RSS items; 4 material)
+
+19 items across queries (open-weights ×5, trace-act ×6, state-bills ×2,
+platforms ×3, kyc-ai ×3). No feed failures. **No tripwire:** no item names a
+specific open-weight model as the tool used in an intrusion or exploit campaign
+(the Clark remarks are a safety/capability assessment — evidence-ladder tier 1
+at most; Ora is a release). **No indicator moved** (row 1 annotated with the OIF
+letter — advocacy, not legislative action; row 5 considered for Ora —
+sub-frontier 9B; row 11 considered — letter builds a First Amendment case, no
+suit filed). Four material filings.
+
+- **Open Intelligence Foundation open letter + petition vs TRACE Act —
+  CONFIRMED (primary: openintelligence.foundation/protect-open-models/, live
+  12/16; coverage: MLQ.ai 12/16, Digg 12/15 21:19 GMT, Stocktwits/Yahoo/
+  tokenpost/AD HOC NEWS 12/15-16).** SF 501(c)(3) (Executive Director Matt
+  White) launches an open letter + public petition urging Congress to: reject
+  H.R. 11301 in its current form (remove compulsory identity registration for
+  lawful access/publication of publicly available models); protect First
+  Amendment freedoms (cites Lamont v. Postmaster General 1965, Bernstein 1996,
+  Junger v. Daley 2000, Sorrell v. IMS Health 2011, McIntyre 1995); preserve
+  open-source/open-weight AI; prevent regulatory capture; ensure proportionate
+  evidence-based regulation. **60+ named signatories** incl. Andrew Ng, Yann
+  LeCun, Clément Delangue, Eric S. Raymond (OSAI Defence), Ion Stoica, Percy
+  Liang, Matei Zaharia, Martin Casado (a16z), Anima Anandkumar, Stella
+  Biderman (EleutherAI), David Kanter (MLCommons), Sebastian Raschka, Chip
+  Huyen, Travis Oliphant, Eric Xing, Sara Hooker, Illia Polosukhin (NEAR),
+  Mark McQuade (Arcee AI), Emad Mostaque, David Heinemeier Hansson, Daniel Han
+  (Unsloth), + 4 Nvidia VPs (Catanzaro, Boitano, Khalil, Coumans) and
+  Fireworks/Google staff. Letter also names Ban Artificial Superintelligence
+  Act, SAFE AI Act, MONITOR Act, RSI Safety Act, Remote Access Security Act +
+  Commerce regs — unverified leads, added to federal follow-up gaps. **Resolves
+  part of the pushback-roster pinning gap:** Ng + Raymond now primary-pinned as
+  signatories (the Wisevoter Stanford-talk quote itself remains unpinned;
+  Masad/Carmack still UNVERIFIED). Polosukhin's signature confirms his
+  anti-TRACE position a second time (podcast 12/12 + letter). Tension noted
+  (analysis): Nvidia lobbies against open-weight rules (federal-legislation)
+  while 4 of its VPs sign an anti-TRACE letter. Largest organized signatory
+  roster vs the bill to date; second advocacy org in 48h after OSAI Defense.
+  Indicator #1: no markup/vote/floor action — advocacy only, row annotated.
+  Filed: stakeholders/open-weights-side.md (OIF entry + Polosukhin/Delangue/
+  OSAI row updates), federal-legislation/index.md (counterweight + gap #6/#7),
+  stakeholders/index.md tracker.
+  https://openintelligence.foundation/protect-open-models/ ;
+  https://mlq.ai/news/open-intelligence-foundation-urges-congress-to-reject-trace-act/
+
+- **Jack Clark (Anthropic co-founder) — Sky News interview, restriction-side
+  position — CONFIRMED (interview: Sky News / Rowland Manthorpe, recorded
+  12/14, published 12/15/2026, 24:52 segment; secondary: Crypto Briefing 12/15
+  20:50 EST, dealroom.co 12/16).** Clark: with today's technology it is not
+  clear how to fix open-weight safety issues; classifiers/filters cannot be
+  applied once weights are downloadable (run locally, no intermediary);
+  governments — not companies — should decide whether to restrict; frames it as
+  a national-security question; pushes US rules for transparency, third-party
+  pre-deployment testing, independent auditing. Also: AI in 2027 will "feel
+  like 10 times this year"; open weights = economic-sovereignty tool with
+  unresolved risks, correct policy response "not yet known"; government control
+  will grow; third-party testing involving national security "inevitable."
+  Context: follows Anthropic's 12/10 internal risk-assessment update (higher,
+  still-low misalignment risk; defense gaps). Why it matters: the clearest
+  statement yet from a closed-lab co-founder that open-weight safety is
+  unfixable with current tech — the safety-framed restriction argument (Ban A
+  substrate) in its strongest personal form; the disclosed tension (Anthropic
+  sells closed models) is noted. Not a tripwire (capability assessment, not
+  attribution). Filed: stakeholders/restriction-side.md (new row),
+  stakeholders/index.md tracker.
+  https://cryptobriefing.com/jack-clark-open-weight-ai-safety-gaps/ ;
+  https://dealroom.co/news/182209-anthropic-s-clark-ai-in-2027-will-feel-like-10-times-this-year/
+
+- **Mozilla × Mistral — Firefox Smart Window ships open-weight Mistral Small 4
+  — CONFIRMED (primary: mistral.ai/news/mistral-x-mozilla/, 9/16/2026, joint
+  Mozilla-Mistral post; Mozilla blog; secondary: InfoQ 11/27/2026 — the
+  monitor-surfaced copy; Cybernews reach estimate via InfoQ).** Firefox Smart
+  Window (beta AI browsing assistant) powered by Mistral models: **Mistral
+  Small 4** (Apache 2.0 — HF API verified 12/16; 119B-2603 checkpoint listed)
+  is the recommended model in France/US/Canada, UK/Germany planned later.
+  Privacy: conversations not stored on Mozilla servers by default; Mistral
+  agreed to **zero data retention** for the partnership. Multi-model picker
+  (Gemini, **Qwen**, Mistral Small 4, others) framed as the anti-lock-in
+  differentiator vs Chrome+Gemini / Edge+Copilot / Opera+Aria single-vendor
+  coupling ("a browser shouldn't be a one-way funnel" — joint post). Cybernews
+  (via InfoQ): ~200K active monthly Firefox users reached — Mistral's first
+  large consumer channel outside Le Chat. **Date caveat:** announced 9/16/2026;
+  the InfoQ article (11/27) is a re-cycle the monitor surfaced 12/16; filed
+  because the repo had not recorded it. Why it matters: (a) another voluntary
+  open-weight consumer-distribution channel — a major browser shipping open
+  weights with privacy guarantees while TRACE Act KYC pressure targets
+  repository channels; (b) Qwen sits in the picker — a PRC-origin open base
+  inside a US-browser AI feature (origin/derivative observation pattern: Clef
+  2, Fish Audio, Ora); (c) Mozilla's framing — "open technology needs open
+  distribution" — aligns the open-weights side with a major non-AI platform.
+  Filed: platform-distribution/index.md (section + tracker row).
+  https://mistral.ai/news/mistral-x-mozilla/ ;
+  https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/
+
+- **Amazon FAR Ora — 9B open-weight VLA robot model on a Qwen base — CONFIRMED
+  (primary: HF model cards + API — Amazon-FAR/Ora-BF16, Ora-FP8, Ora-NVFP4,
+  Ora-DFlash2-BF16/FP8/NVFP4; `license:apache-2.0` tag and
+  `base_model:finetune:Qwen/Qwen3.5-9B` verified via huggingface.co API
+  12/16; lastModified 2026-12-16T03:18Z; secondary: explainx.ai 12/16).** Ora
+  is a **9B vision-language-action model that reasons in words and controls two
+  robot arms at 30 Hz**; BF16/FP8/NVFP4 checkpoints plus a 1B DFlash2 variant;
+  HF Space demo live; paper/training code/RL infra marked "coming soon";
+  6-item collection updated ~19h before filing. Why it matters: (a) a US
+  hyperscaler's second open-weight release in two weeks — and unlike Amazon FMR
+  Ergo (§3 $20M MaaS reseller gate), Ora is unrestricted Apache 2.0; Amazon's
+  two December releases take opposite licensing postures; (b) **Qwen3.5-9B base
+  = PRC-origin open base under a US release** — TRACE derivative-clause
+  observation (would reach a US company's Qwen finetune if Qwen/Alibaba sits
+  inside the "foreign entity of concern" gate; analysis, not a legal
+  conclusion); (c) open weights reaching embodied AI/robotics at control-loop
+  rates (30 Hz dual-arm). **Indicator 5 considered, NOT triggered** — 9B VLA is
+  sub-frontier. Filed: platform-distribution/index.md (section + tracker row),
+  stakeholders/open-weights-side.md (Amazon FAR row), stakeholders/index.md.
+  https://huggingface.co/Amazon-FAR/Ora-BF16 ;
+  https://explainx.ai/blog/ora-9b-open-weight-robot-model-amazon-far-roma-30hz-apache-robocolosseum-december-2026
+
+Not filed (stale / derivative / duplicate / out-of-scope):
+
+- Nvidia Nemotron 3.5 Decision (KarloBag.eu 12/16) — duplicate of the 12/15
+  filing (platform-distribution).
+- Amazon Ergo agentic-coding (Unite.AI 12/01) — duplicate of the 12/15 Ergo
+  license filing.
+- Gene Munster backs Nvidia open models (scanx.trade 12/10) — already recorded
+  (stakeholders, 12/10 X post via Benzinga/Wisevoter).
+- Garbarino–Moolenaar joint report (.gov re-surfacing, 11/20) — already
+  recorded (federal-legislation, stakeholders, export-controls).
+- Polosukhin/tokenpost + AD HOC NEWS "NEAR Protocol price" copies — same OIF
+  letter story; folded into the OIF filing (crypto-price angle adds nothing).
+- Mass. Senate social-media bill (WBUR 7/10) — state-bills query misfire; not
+  AI/open-weight legislation.
+- SenseNova U1 (GIGAZINE, 4/30/2026), AniSora bilibili (GIGAZINE, 5/2025),
+  TripoSR Stability (GIGAZINE, 3/2024) — stale product news, not
+  policy/distribution actions.
+- Anthropic "Agents for financial services" (product page, 5/2026) — out of
+  scope (kyc-ai query misfire).
+- OnlyFake $15 fake-ID toolkit (HackerNoon, 2/2024) — stale; KYC-adjacent but
+  not open-weight distribution policy.
+- HyperVerge liveness PAD Level 2 / ISO 30107-3 (ANI) — KYC vendor
+  certification news, not open-weight related.
+
 ## 2026-12-15 — twenty-third monitor run (19:00 ET; 7 RSS items; 1 material)
 
 7 items across queries (open-weights ×4, trace-act ×1, export-controls ×1,

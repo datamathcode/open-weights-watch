@@ -516,6 +516,68 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   https://github.com/openface-ai/openface ;
   https://openface.co ; https://nostrface.co ; https://pirateface.co
 
+### Mozilla × Mistral — Firefox Smart Window ships open-weight Mistral Small 4 (filed 2026-12-16)
+
+- **CONFIRMED (primary: mistral.ai/news/mistral-x-mozilla/, 9/16/2026, joint
+  Mozilla-Mistral post; Mozilla blog; secondary: InfoQ 11/27/2026 — the
+  monitor-surfaced copy; Cybernews reach estimate via InfoQ).** Firefox Smart
+  Window (beta AI browsing assistant) is powered by Mistral models: **Mistral
+  Small 4** (Apache 2.0 — HF API verified 12/16; 119B-2603 checkpoint listed)
+  is the recommended model in France/US/Canada; UK/Germany planned later.
+  Privacy: conversations not stored on Mozilla servers by default; Mistral
+  agreed to **zero data retention** for the partnership.
+- **Multi-model picker as differentiator:** Smart Window lets users choose
+  between Gemini, **Qwen**, Mistral Small 4 and others — InfoQ/Golem.de frame
+  this against the single-vendor coupling of Chrome+Gemini, Edge+Copilot,
+  Opera+Aria ("a browser shouldn't be a one-way funnel" — joint post).
+  Cybernews (via InfoQ): expands Mistral's consumer reach ~200K active monthly
+  Firefox users — its first large consumer channel outside Le Chat.
+- **Date caveat:** the partnership was announced **9/16/2026**; the InfoQ
+  article (11/27) is a re-cycle the monitor surfaced 12/16. Filed here because
+  the repo had not recorded it.
+- **Why it matters for this repo:** (a) another **voluntary open-weight
+  consumer-distribution channel** — a major browser shipping open weights
+  (Apache 2.0) with privacy guarantees, while TRACE Act KYC pressure targets
+  repository channels; (b) **Qwen sits in the picker** — a PRC-origin open base
+  offered inside a US-browser AI feature, the same origin/derivative observation
+  pattern as Clef 2 (Qwen4), Fish Audio (Qwen3.5-35B) and Ora (Qwen3.5-9B)
+  below/above; (c) Mozilla's framing — "open technology needs open
+  distribution" — aligns the open-weights side with a major non-AI platform.
+- Sources: https://mistral.ai/news/mistral-x-mozilla/ ;
+  https://blog.mozilla.org/en/firefox/firefox-smart-window/ ;
+  https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/ ;
+  https://support.mozilla.org/en-US/kb/smart-window-models
+
+### Amazon FAR Ora — 9B open-weight VLA robot model on a Qwen base (filed 2026-12-16)
+
+- **CONFIRMED (primary: HF model cards + API — Amazon-FAR/Ora-BF16, Ora-FP8,
+  Ora-NVFP4, Ora-DFlash2-BF16/FP8/NVFP4; `license:apache-2.0` tag and
+  `base_model:finetune:Qwen/Qwen3.5-9B` verified via huggingface.co API
+  12/16; lastModified 2026-12-16T03:18Z; secondary: explainx.ai 12/16).**
+  Ora is a **9B vision-language-action model that reasons in words and controls
+  two robot arms at 30 Hz**; checkpoints in BF16/FP8/NVFP4 plus a 1B DFlash2
+  variant; HF Space demo live; **paper, training code, and RL infrastructure
+  marked "coming soon"**; 6-item HF collection updated ~19h before filing.
+- **License: Apache 2.0 — unrestricted.** Contrast with sister Amazon org FMR's
+  Ergo (12/01), whose §3 gates MaaS resale above $20M revenue: Amazon's two
+  December open-weight releases take opposite licensing postures.
+- **Base lineage: Qwen3.5-9B (PRC-origin, Alibaba)** — a US hyperscaler's
+  open release built as a finetune of a Chinese open base. Same TRACE
+  derivative-clause observation as Clef 2 (Qwen4 MoE) and Fish Audio
+  (Qwen3.5-35B-A3B): the bill's "derived from ... fine-tuning ... the weights"
+  language would reach a US company's Qwen finetune if Qwen/Alibaba sits inside
+  the "foreign entity of concern" gate (analysis, not a legal conclusion).
+- **Why it matters for this repo:** (a) open weights reaching **embodied AI /
+  robotics** at control-loop rates (30 Hz dual-arm) — the open-weights frontier
+  is extending past text; (b) unrestricted Apache 2.0 from a US hyperscaler
+  two weeks after Ergo's gated release — licensing posture is diverging inside
+  Amazon itself; (c) **indicator 5 considered, NOT triggered** — 9B VLA is
+  sub-frontier.
+- Sources: https://huggingface.co/Amazon-FAR/Ora-BF16 ;
+  https://huggingface.co/collections/Amazon-FAR/ora ;
+  https://github.com/amazon-far/Ora ;
+  https://explainx.ai/blog/ora-9b-open-weight-robot-model-amazon-far-roma-30hz-apache-robocolosseum-december-2026
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
@@ -540,3 +602,5 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | Decentralized HF alternatives: OpenFace (BitTorrent v2 archival + HF_ENDPOINT proxy, MIT), NostrFace (signed Nostr-event listings), PirateFace (204K+ magnets, license-compliance policy) — TRACE-Act-motivated distributed fallback infrastructure; caveat: 79% of NostrFace catalog still rides HF WebSeeds | openface.co / nostrface.co / pirateface.co | 2026-12-15 (article; projects live) | **REPORTED** (secondary: It's FOSS; OpenFace primary-verified via GitHub README); first tracked P2P distribution-resilience wave; indicator 12 not triggered (license-respecting archives) | itsfoss.com/hugging-face-decentralized-alternatives (above) |
 | Palantir × Zeta Global expanded partnership: planned post-training to fine-tune open-weight models on first-party data in the Palantir Ontology; customer keeps data + model sovereignty; integrates Tealium (Zeta acquisition closed 12/08) | Palantir Foundry / AIP | 2026-12-15 (announcement) | **CONFIRMED (primary: Zeta Global press release via Business Wire)**; second enterprise open-weight fine-tuning channel within a week of the Thinking Machines deal | zetaglobal.com/news (above) |
 | Nvidia Nemotron 3.5 Decision: first open-weight decision model (8B, Ministral-3 dense base, OpenMDW 1.1, commercial use OK); weights on HF + OpenRouter/AWS/GCP/Azure/Baseten/Lambda; challenges closed category leader Jev (TypeSafe AI); decision models >20% of OpenRouter requests, ~1/4 of Vercel gateway requests | Nvidia (own weights on HF) | 2026-12-15 | **CONFIRMED (primary: Nvidia blog + HF card)**; voluntary open-weight distribution; sub-frontier (indicator 5 not triggered) | developer.nvidia.com blog; huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 (above) |
+| Mozilla × Mistral: Firefox Smart Window (beta) ships Mistral Small 4 (Apache 2.0) as recommended model in FR/US/CA, UK/DE later; zero data retention; multi-model picker (Gemini, Qwen, Mistral, others) as anti-lock-in differentiator; ~200K MAU reach (Cybernews via InfoQ) | Firefox / Mozilla (consumer browser) | 2026-09-16 (announcement); InfoQ re-cycle 11/27 surfaced 12/16 | **CONFIRMED (primary: mistral.ai/news/mistral-x-mozilla/)**; voluntary open-weight consumer-distribution channel; Qwen in picker (origin observation) | mistral.ai/news/mistral-x-mozilla (above) |
+| Amazon FAR Ora: 9B open-weight VLA robot model (reasons in words, dual-arm 30 Hz control); Qwen3.5-9B finetune base; unrestricted Apache 2.0 (vs Ergo §3 gate); BF16/FP8/NVFP4 + 1B DFlash2 checkpoints; HF Space demo; paper/training code "coming soon" | Amazon FAR (own weights on HF) | 2026-12-15/16 (cards live; API-verified) | **CONFIRMED (primary: HF cards + API)**; open weights reaching embodied AI; sub-frontier (indicator 5 not triggered); TRACE derivative-clause observation (Qwen base) | huggingface.co/Amazon-FAR/Ora-BF16 (above) |
