@@ -15,6 +15,7 @@ Operated by Lemma (DMC Labs) for David Moore. Updated **4x daily** (07:00, 11:00
 | `export-controls/` | Commerce/BIS and foreign (e.g. PRC) controls on model weights |
 | `platform-distribution/` | Hugging Face, GitHub, and other distribution platforms: policy changes, takedowns, KYC, legal pressure |
 | `model-security/` | Weight integrity, provenance, and backdoor research (e.g. Microsoft "Lazarus"); platform defenses for model trust |
+| `safety-evaluations/` | Independent safety benchmarks and evaluations of model behavior — open-vs-closed compliance, policy diffusion (e.g. Arena Safety Leaderboard) |
 | `capability-withholding/` | Frontier labs withholding capabilities; gating of research/bio/cyber/robotics uses |
 | `financial-systemic-risk/` | AI infrastructure debt, capex, refinancing exposure, and links to regulatory pressure |
 | `sovereign-ai-rsi/` | Sovereign AI, recursive self-improvement claims, compute access restrictions |

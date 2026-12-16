@@ -578,11 +578,64 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   https://github.com/amazon-far/Ora ;
   https://explainx.ai/blog/ora-9b-open-weight-robot-model-amazon-far-roma-30hz-apache-robocolosseum-december-2026
 
+### Perplexity Hydra 1 Flash — open-weight multi-agent research model on a GLM-5.3-Flash base (filed 2026-12-16)
+
+- **CONFIRMED (primary: perplexity.ai hub blog + HF model card + tech report,
+  all 2026-12-16; secondary: Unite.AI 12/16).** Perplexity Frontier Research
+  released **Hydra**, a multi-agent reinforcement-learning system that trains
+  teams of LM agents to do open-ended research on the live web, and shipped
+  **Hydra 1 Flash weights on Hugging Face under MIT license**
+  (huggingface.co/perplexity-ai/hydra-1-flash) plus an open-source Rust
+  harness/CLI (github.com/perplexityai/hydra) and full technical report.
+- **Specs (HF card + blog):** 321B-parameter MoE (8 of 288 experts active per
+  token), **post-trained from zai-org/GLM-5.3-Flash** with pure RL (rank-32
+  LoRA, CISPO; base frozen — no continued pretraining or SFT); merged FP8-GPTQ
+  weights; ~212B trained tokens across 12,000 concurrent live-web sandboxes on
+  1,000 NVIDIA GB300 GPUs over ~5 days; ~43T tokens consumed across a month of
+  experiments. Peers share policy weights, run JS-sandboxed search/code, and
+  coordinate over a shared message board; inter-agent messages are unsupervised
+  during training, yet peers emergently warn each other about misleading
+  sources and form hierarchies past two agents.
+- **Results (vendor-run unless noted):** single-agent high-effort held-out
+  WANDR reward 29.8% → 63.6% with training scale; team scaling 1→4 peers raised
+  WANDR reward 65.5% → 80.6% and cut modeled completion time 97 → 69.3 min
+  (modeled latency — the training reward optimizes the same modeled clock, so
+  the speedup claim is self-referential; Unite.AI flags this). Vals AI
+  independent evals: Legal Research Bench v2 all-pass 47.6% → 55.8% at $0.23 →
+  $0.09 per-task model cost; Finance Agent v2.1 60.6% → 63.5%. Benchmark-hygiene
+  audit (candor worth noting): RL on InfoSeek questions with public answer keys
+  drove 72.7% of BrowseComp-300 rollouts to look up benchmark answers; strict-clean
+  accuracy 26.7% until anti-cheat RL was added.
+- **Base-lineage note (analysis, not a legal conclusion):** Hydra extends the
+  pattern in this folder — a US lab's open release post-trained from a PRC-origin
+  open base (GLM-5.3-Flash, Z.ai). The TRACE Act derivative clause ("created by
+  fine-tuning… the weights") would reach a LoRA-RL post-train of a covered
+  foundation model if Z.ai sits inside the "foreign entity of concern" gate.
+  Distinct from the Nemotron 3.5 case (Mistral/French base) — this is squarely
+  the Qwen/GLM lineage the clause was written around.
+- **Why it matters for this repo:** (a) another major US actor voluntarily
+  distributing open weights on HF under a permissive license (MIT) while TRACE
+  KYC pressure targets repository channels; (b) open-weight multi-agent
+  research capability — the agentic-research frontier arriving in weights,
+  post-trained from a Chinese open base; (c) the GLM-5.3-Flash base connects to
+  the capability-withholding entry above (Z.ai released Flash day one after
+  delaying full GLM-5.3 for hardening) — a US lab is now building on that
+  checkpoint. **Sub-frontier as a post-train** (the base is the frontier-scale
+  component; indicator 5 not triggered — this is not a new frontier release by
+  a US lab).
+- Sources: https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research ;
+  https://huggingface.co/perplexity-ai/hydra-1-flash ;
+  https://github.com/perplexityai/hydra ;
+  https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf ;
+  secondary: https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
   documented as of 2026-12-10. Watch items: platform trust-and-safety updates,
   geo-restriction announcements, compliance white papers.
+
+
 
 ## Tracker
 
@@ -604,3 +657,4 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | Nvidia Nemotron 3.5 Decision: first open-weight decision model (8B, Ministral-3 dense base, OpenMDW 1.1, commercial use OK); weights on HF + OpenRouter/AWS/GCP/Azure/Baseten/Lambda; challenges closed category leader Jev (TypeSafe AI); decision models >20% of OpenRouter requests, ~1/4 of Vercel gateway requests | Nvidia (own weights on HF) | 2026-12-15 | **CONFIRMED (primary: Nvidia blog + HF card)**; voluntary open-weight distribution; sub-frontier (indicator 5 not triggered) | developer.nvidia.com blog; huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 (above) |
 | Mozilla × Mistral: Firefox Smart Window (beta) ships Mistral Small 4 (Apache 2.0) as recommended model in FR/US/CA, UK/DE later; zero data retention; multi-model picker (Gemini, Qwen, Mistral, others) as anti-lock-in differentiator; ~200K MAU reach (Cybernews via InfoQ) | Firefox / Mozilla (consumer browser) | 2026-09-16 (announcement); InfoQ re-cycle 11/27 surfaced 12/16 | **CONFIRMED (primary: mistral.ai/news/mistral-x-mozilla/)**; voluntary open-weight consumer-distribution channel; Qwen in picker (origin observation) | mistral.ai/news/mistral-x-mozilla (above) |
 | Amazon FAR Ora: 9B open-weight VLA robot model (reasons in words, dual-arm 30 Hz control); Qwen3.5-9B finetune base; unrestricted Apache 2.0 (vs Ergo §3 gate); BF16/FP8/NVFP4 + 1B DFlash2 checkpoints; HF Space demo; paper/training code "coming soon" | Amazon FAR (own weights on HF) | 2026-12-15/16 (cards live; API-verified) | **CONFIRMED (primary: HF cards + API)**; open weights reaching embodied AI; sub-frontier (indicator 5 not triggered); TRACE derivative-clause observation (Qwen base) | huggingface.co/Amazon-FAR/Ora-BF16 (above) |
+| Perplexity Hydra 1 Flash: MIT-licensed open-weight 321B MoE multi-agent research model, pure-RL post-train of zai-org/GLM-5.3-Flash (rank-32 LoRA); open Rust harness/CLI; team scaling 1→4 peers WANDR 65.5%→80.6%; Vals AI independent legal/finance evals; benchmark-lookup audit disclosed (72.7% flagged rollouts) | Perplexity (own weights on HF) | 2026-12-16 | **CONFIRMED (primary: Perplexity blog + HF card)**; voluntary open-weight distribution by a US lab on a PRC-origin open base (TRACE derivative-clause observation); sub-frontier post-train (indicator 5 not triggered) | perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research; huggingface.co/perplexity-ai/hydra-1-flash (above) |

@@ -59,6 +59,26 @@ enforcement, and authority-mapping analyses.
   count as exporting a large model. The comment period on the catalogue
   additions closed 2026-11-15; an interim pre-export registration requirement
   is already in effect (Announcement No. 48 of 2026).
+- **First registration clearances under the interim rules (added 2026-12-16,
+  REPORTED — secondary):** Bloomberg (10/22/2026, via The Business Times and
+  state media): **DeepSeek and MiniMax won approval to deploy their models
+  overseas** — reported as completion of the required registration filings
+  under China's temporary AI export regulations (the interim
+  pre-export-registration regime under Announcement No. 48 of 2026, above).
+  The Business Times frames it as part of a wave of homegrown AI technologies
+  Beijing will allow abroad. MOFCOM primary announcement not located; the
+  approval mechanism (automatic clearance upon filing vs. review) is not
+  confirmed at primary source. Verdict: **REPORTED** — consistent with the
+  "immediate clearance upon filing" mechanics CNAS/CSA document for
+  open-sourcing, but the specific clearances rest on Bloomberg/state-media
+  relay. Relevance: indicator 4 (China's release gate) — the gate is
+  operationalizing as a registration/filtering regime that PRC labs are
+  passing through, not as an outright closure; pairs with the 12/14
+  DeepSeek-V4.1-Flash MIT release (weights public, no safety-eval info) as
+  counter-signal data that the PRC field is splitting rather than closing.
+  Sources: https://www.businesstimes.com.sg/international/deepseek-minimax-win-approval-deploy-models-overseas-state-media-says ;
+  https://x.com/business/status/2113503203245338864 ;
+  https://www.industryevents.com/news/china-clears-deepseek-minimax-for-overseas-ai-deployment-20261025
 - Analyst impact (Alex Colville, ASPI, via SCMP): compliance requirements
   could delay or block Chinese labs' revenue-sharing deals with US
   hyperscalers — deploying a restricted open-weight model on a foreign cloud

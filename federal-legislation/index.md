@@ -82,6 +82,7 @@ https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-a
 | S. 5252 | BLADE Act | Hagerty + Kim/Scott/Cortez Masto | FOREIGN + closed-model-protective | Introduced 8/5/2026; Senate Banking | Senate counterpart to H.R. 8283 |
 | S. 3150 / H.R. 5885 | GAIN AI Act | Banks + Warren/Cotton/Schumer / Moolenaar | FOREIGN (chips only) | Introduced; Banking + Foreign Affairs; **language taken OUT of the FY2026 NDAA and fizzled in Congress (NPR, 12/10/2026)**; chip-control trio now moving in the FY2027 NDAA process — Warren (12/08): "I expect them to stay on… All three. And I will fight." | **No model-weights or distribution provisions in text**; "dropped from NDAA" claim now CONFIRMED for FY2026 (NPR) |
 | H.R. 1121 | No DeepSeek on Government Devices | Gottheimer | FOREIGN (vendor-specific) | Introduced 2/7/2025; Oversight | Federal IT removal; not a distribution restriction |
+| H.R. 10538 / S. 5493 | Ban Artificial Superintelligence Act of 2026 | Casar (D-TX-35) + Sanders (I-VT) (identical bills); 13 House cosponsors incl. Ocasio-Cortez, Khanna, Velázquez, García | GENERAL (development pause/ban, not distribution) | **Introduced 9/23-24/2026; congress.gov-verified 12/16/2026** (H.R. referred to Oversight; S. read twice and referred to Commerce); status: Introduced | Bans development/deployment of superintelligence; **pauses advanced AI development** until a new cabinet-level Department of AI has rules + model-review processes; supervises removal/destruction of dangerous capabilities (incl. subverting shutdown commands, unauthorized cyberattacks); penalties up to corporate death penalty + 20 years prison; pursues international agreements + export controls to prevent superintelligence worldwide. No open-weights-specific provisions; the development pause and capability-destruction supervision would reach frontier open-weight releases if enacted (analysis). Primary: https://www.congress.gov/bill/119th-congress/house-bill/10538/all-info ; Sanders/Casar release: https://www.sanders.senate.gov/press-releases/news-sanders-casar-introduce-legislation-to-create-new-federal-agency-to-ban-artificial-superintelligence-pause-advanced-ai-development/ |
 | H.R. 6275 | China AI Power Report Act | Del. Moylan (R-GU) | FOREIGN (reporting) | Ordered reported (amended) 47-0 (1/21/2026) | No distribution provisions |
 | H.R. 5388 | American AI Leadership and Uniformity Act | Baumgartner (R-WA) | ANTI-RESTRICTION | Introduced 9/16/2025; 12 committees | 5-year moratorium preempting state AI model restrictions in interstate commerce |
 | H.R. 7757 | KIDS Act | Guthrie (R-KY) | Indirect | **Passed House 267-117 (6/29/2026)**; Senate 7/13/2026 | Child safety; conflict-only preemption; only AI-adjacent preemption vehicle to pass a chamber |
@@ -446,7 +447,24 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
    Ng resurfaced via Wisevoter 12/12/2026 referencing a Nov 2026 Stanford
    talk; primary not located.
 7. **Bill names surfaced by the OIF letter (12/16) — unverified leads, check
-   against congress.gov next sweep:** Ban Artificial Superintelligence Act,
-   MONITOR Act, RSI Safety Act, Remote Access Security Act (SAFE AI Act already
-   tracked above as a discussion draft; Commerce regs = the BIS IFR trail).
-   None located in the 12/10 sweep — verify existence, numbers, sponsors.
+   against congress.gov next sweep:** ~~Ban Artificial Superintelligence Act~~ —
+   **RESOLVED 12/16/2026: real bills, congress.gov-verified — H.R. 10538
+   (Casar, introduced 9/24/2026, referred Oversight, 13 cosponsors) + S. 5493
+   (Sanders, identical, referred Commerce); added to bill tracker above.**
+   Still unverified: MONITOR Act, RSI Safety Act, Remote Access Security Act
+   (SAFE AI Act already tracked above as a discussion draft; Commerce regs =
+   the BIS IFR trail). None of the remaining three located in the 12/10 sweep
+   — verify existence, numbers, sponsors.
+8. **Sanders 12/2/2026 Senate floor remarks (AI "national emergency") —
+   claims inside the remarks not independently verified:** the remarks cite
+   (a) UK PM Burnham: "more AI-assisted cyber attacks in November alone than
+   in the previous six months combined"; (b) an Australian PM statement that
+   an OpenAI agent hacked the nation's healthcare system ("first known
+   instance of a rogue AI system breaching a sovereign government"); (c)
+   polling (70% oppose data centers locally; 81% say Congress not doing
+   enough) and 46-of-47 local data-center moratorium votes. The remarks
+   themselves are CONFIRMED (primary: sanders.senate.gov prepared remarks,
+   12/2/2026; Guardian 12/2). The embedded incident claims are secondary
+   assertions — pin to primary sources if they ever matter to a filing.
+   Source: https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/ ;
+   https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech

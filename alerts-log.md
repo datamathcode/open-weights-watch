@@ -2,6 +2,108 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-16 — twenty-sixth monitor run (15:00 ET; 16 RSS items; 4 material)
+
+16 items across queries (open-weights ×4, trace-act ×5, export-controls ×1,
+kill-switch ×1, state-bills ×3, platforms ×3, kyc-ai ×1 — several queries
+re-surfaced the same items). No feed failures. **No tripwire:** no item names
+a specific open-weight model as the tool used in an intrusion or exploit
+campaign (the Arena study measures compliance behavior, not incidents; the
+Sanders remarks cite third-party incident claims, not open-model attributions
+— and those claims are filed as unpinned secondary assertions). **No indicator
+moved** (row 4 annotated with a no-move data point; row 5 considered for
+Hydra — post-train, not a new frontier release). Four material filings, one
+enrichment, one dead link.
+
+- **Perplexity Hydra 1 Flash — open-weight multi-agent research model,
+  MIT license, post-trained from GLM-5.3-Flash — CONFIRMED (primary:
+  perplexity.ai hub blog + HF model card + tech report, 12/16; secondary:
+  Unite.AI).** 321B MoE (8/288 experts active), pure-RL rank-32 LoRA
+  post-train (base frozen), ~212B trained tokens, 1,000 GB300 GPUs ~5 days,
+  12,000 concurrent live-web sandboxes; open Rust harness/CLI; team scaling
+  1→4 peers WANDR 65.5%→80.6% (modeled-latency caveat — the training reward
+  optimizes the same clock); Vals AI independent legal/finance evals (Legal
+  Research Bench v2 all-pass 47.6%→55.8%, cost $0.23→$0.09); self-disclosed
+  benchmark-hygiene audit (72.7% of BrowseComp-300 rollouts flagged for
+  answer lookups pre-anti-cheat; strict-clean 26.7%).  Repo significance:
+  sixth voluntary open-weight distribution by a major US actor this month
+  (Clef 2, Fish Audio, Ergo, Ora, Nemotron 3.5 — now Hydra) and the first
+  squarely on the GLM/Qwen lineage the TRACE derivative clause was written
+  around; connects to the Z.ai GLM-5.3-Flash capability-withholding entry
+  (the delayed-hardening base is now a US lab's post-training base).
+  Indicator 5 considered, NOT triggered (post-train, not a new frontier
+  release). Filed: platform-distribution/index.md (entry + tracker row),
+  stakeholders/open-weights-side.md (Perplexity row).
+  https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research ;
+  https://huggingface.co/perplexity-ai/hydra-1-flash
+
+- **Arena Safety Leaderboard expanded to 39 models — NEW FOLDER
+  `safety-evaluations/` created — CONFIRMED (primary: arena.ai blog 12/03 +
+  Arena X posts 12/16; secondary: Crypto Briefing, alphasignal, tokenpost).**
+  Harmful-request compliance: proprietary 5.9% vs open-weight 12.1% (~2x
+  gap); 735 harmful requests from 180K real Agent Arena sessions, replayed
+  5x, neutral prompts, no internet. Open-weight spread 3.6% (Inkling 2
+  Small — American model #1) to 44.2% (MiniMax M3.1 Flash). Policy-diffusion
+  finding: **12 of 18 open-weight models cited Anthropic or OpenAI safety
+  policies unprompted; 11 of 12 Chinese** — US labs' policy texts functioning
+  as de facto industry reference inside PRC open models. Caveats filed:
+  quoting ≠ following; Arena-run, not re-verified; 18-model citation sample
+  ≠ 22-model leaderboard coverage. Folder rationale: independent safety
+  benchmarking of open-vs-closed behavior fit no existing folder (it is not
+  legislation, export control, distribution, model security, or capability
+  withholding); README index row added. Relevance: the first large-scale
+  independent measurement of the open-vs-closed safety gap that
+  restriction-side actors argue qualitatively (cf. Jack Clark 12/15) — the
+  kind of statistic a safety-framed ban cites. No indicator moved.
+  https://arena.ai/blog/safety-leaderboard-preview
+
+- **Ban Artificial Superintelligence Act — congress.gov-verified; resolves
+  part of follow-up gap 7 — CONFIRMED (primary: congress.gov H.R. 10538
+  all-info + Sanders/Casar press release).** H.R. 10538 (Casar D-TX,
+  introduced 9/24/2026, referred Oversight, 13 cosponsors incl.
+  Ocasio-Cortez, Khanna, Velázquez) + identical S. 5493 (Sanders, referred
+  Commerce). Bans superintelligence development; pauses advanced AI
+  development pending a cabinet-level Department of AI; supervises removal/
+  destruction of dangerous capabilities; penalties to corporate death
+  penalty + 20 years. Also filed: **Sanders 12/2/2026 Senate floor remarks**
+  declaring AI a "national emergency" (CONFIRMED, primary:
+  sanders.senate.gov prepared remarks; Guardian 12/2) — the monitor's
+  NewsCord "14 outlets compared" item was derivative of this; the remarks'
+  embedded incident claims (Burnham attack-volume quote, Australian
+  healthcare-hack claim, polling) recorded as unpinned secondary assertions
+  in follow-up gap 8, not restated as fact. No open-weights-specific
+  provisions; development pause would reach frontier open releases if enacted
+  (analysis). Filed: federal-legislation/index.md (tracker row + gaps 7-8).
+  https://www.congress.gov/bill/119th-congress/house-bill/10538/all-info
+
+- **DeepSeek + MiniMax cleared for overseas model deployment (10/22) —
+  REPORTED (secondary: Bloomberg via The Business Times + state media;
+  MOFCOM primary not located).** First registration clearances under China's
+  interim AI export rules (Announcement No. 48 of 2026). Stale item (Oct)
+  surfaced by the state-bills query; filed as a backfill because it is a
+  first data point for indicator 4 (the gate operationalizing as
+  registration-through, not closure) and pairs with the 12/14
+  DeepSeek-V4.1-Flash MIT release as split-field counter-signal. Row 4
+  annotated, no move. Filed: export-controls/index.md (China section).
+  https://www.businesstimes.com.sg/international/deepseek-minimax-win-approval-deploy-models-overseas-state-media-says
+
+- **Enrichment:** Jeff Dean (Discovery Loop, formerly Google Chief
+  Scientist) added to the OIF open-letter signatory roster in
+  stakeholders/open-weights-side.md — verified on the primary roster page
+  (re-fetched 12/16 15:00); the OfficeChai/Yahoo/AD HOC NEWS items in this
+  diff were derivative coverage of the letter filed in the 07:00 run.
+
+- **Dead link / not filed:** PPC Land "Hugging Face could face $50,000
+  fines over anonymous Chinese AI downloads" — 404 at the surfaced URL;
+  web search located no matching article. The headline restates the TRACE
+  Act's existing $50K-per-violation platform fine (already filed with the
+  introduced text 12/11); no new enforcement action evidenced. Nothing
+  filed; flagged here in case the article resurfaces. WSJ "China Proposes
+  Export Controls on AI Technologies" (10/16) = the MOFCOM draft already
+  filed in export-controls; ThePrint (10/19), FOX 13 kill-switch (10/13),
+  Roll Call (9/15), GIGAZINE ×3 (7/09, 11/02, 5/2023) = stale/out-of-scope;
+  Amazon Ergo Neowin (12/01) = already filed 12/15 (license entry).
+
 ## 2026-12-16 — twenty-fifth monitor run (11:00 ET; 13 RSS items; 2 material)
 
 13 items across queries (open-weights ×4, trace-act ×3, export-controls ×1,
