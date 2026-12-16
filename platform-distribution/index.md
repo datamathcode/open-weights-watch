@@ -358,6 +358,59 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 - Sources: https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md ;
   https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/
 
+### Nvidia Nemotron 3.5 Decision — first open-weight decision model (filed 2026-12-15)
+
+- **CONFIRMED (primary: Nvidia Technical Blog + Hugging Face model card,
+  2026-12-15; secondary: TechCrunch 12/15, Crypto Briefing 12/15, The Defiant,
+  mlq.ai).** Nvidia's first **decision model** and the first open-weight,
+  post-trainable entrant in the category: **Nemotron 3.5 Decision**, an 8B model
+  (8.49B params) that scores a fixed option set and returns probabilities instead
+  of generating text — for agent tool/model selection, pre-action security checks,
+  document/ticket/alert triage, and escalate-to-larger-model-or-human calls.
+- **Specs (HF model card):** Ministral 3 dense Transformer with bidirectional
+  attention; 131,072-token (128K) max input per read; BF16 (~17 GB) + NVFP4
+  checkpoints; **license OpenMDW 1.1**, "ready for commercial or non-commercial
+  use" (card). Base model listed as nvidia/Nemotron-Labs-Diffusion-8B; the card
+  notes the underlying **Ministral-3-8B-Instruct (Mistral AI) is Apache 2.0**.
+  Benchmarks (vendor-run, NVFP4 throughput mode): Artificial Analysis Decision
+  Index v2.1 = 66; HF Decision Index 0.4.1 = 56.53. Nvidia reports ~18 ms median
+  latency per decision on one RTX PRO 6000 — the fastest of any 5–10B-parameter
+  model on the HF Decision Index.
+- **Distribution (voluntary, broad):** weights on Hugging Face (NVFP4 + BF16);
+  hosted on OpenRouter, Amazon SageMaker JumpStart, Google Cloud (Gemini business /
+  GKE), Microsoft Foundry, and neoclouds Baseten, Crusoe, DeepInfra, GMI, Lambda;
+  runnable via NIM/NGC, vLLM, SGLang, llama.cpp; open post-training recipes in
+  NeMo AutoModel + PyTorch. Early-access partners post-training it: CrowdStrike
+  (security-detection triage: 15% relative accuracy gain at ~1/5 the compute),
+  Docusign, Factory, Harvey, Plurai, SAP, ServiceNow, Thoughtworks, WRITER.
+- **Category context — the decision-model race (TechCrunch / Nvidia blog):** the
+  category was defined by **Jev** (TypeSafe AI, San Francisco; founder Diogo
+  Almeida, an ex-OpenAI researcher who worked on RLHF/ChatGPT), released Sept 2026
+  as a **closed** API model. Decision models reached **>20% of all OpenRouter
+  requests** mid-Sept–late Oct 2026 (Nvidia blog citing OpenRouter data) and, as of
+  November, **~a quarter of all Vercel AI Gateway model requests — mostly Jev**
+  (TechCrunch citing Vercel's November Production Index). Nemotron 3.5 Decision is
+  Nvidia's bid to take the category open-weight: freely downloadable and
+  post-trainable, unlike Jev.
+- **Base-lineage note (analysis, not a legal conclusion):** unlike the Qwen-based
+  (PRC-origin) Clef 2 and Fish Audio entries above, Nemotron 3.5 Decision builds on
+  Mistral's Ministral-3 (French, Apache 2.0) — a US lab's open release on a
+  non-PRC open base. The TRACE Act derivative-model clause's "foreign entity of
+  concern" framing would not reach this lineage the same way.
+- **Why it matters for this repo:** (a) another major US lab voluntarily
+  distributing open weights on HF + every major cloud while TRACE Act KYC pressure
+  targets repository channels; (b) open weights are arriving in a fast-growing new
+  category (decision models) that currently defaults to a closed leader (Jev) —
+  relevant to the open-vs-closed battle as agentic traffic shifts toward small
+  decision/routing models. **Sub-frontier release** (8B decision model), so scenario
+  indicator 5 is not triggered.
+- Sources: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/ ;
+  https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 ;
+  https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 ;
+  https://techcrunch.com/2026-12-15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/ ;
+  https://thedefiant.io/frontier/ai/nvidia-releases-nemotron-3-5-decision-with-open-weights ;
+  category context: https://typesafe.ai/ ; https://vercel.com/blog/ai-gateway-production-index-november-2026
+
 ### OpenRouter "State of AI 2026" — open-weight majority of platform tokens (filed 2026-12-15)
 
 - **CONFIRMED (primary: OpenRouter's own report, openrouter.ai/state-of-ai/2026,
@@ -486,3 +539,4 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | OpenRouter State of AI 2026: open-weight = 78% of platform tokens by week of 11/23/2026 (31% Dec 2025); China-based labs = 87% of open-weight tokens last 8 weeks; closed weights keep ~3/4 of spend; agentic keys 79% of tokens; Stripe acquisition context | OpenRouter (routing platform; Stripe-acquired) | 2026-12-08 (report) | **CONFIRMED (primary: openrouter.ai/state-of-ai/2026)**; upgrades the previously-unverified 78% Polosukhin/Calacanis claim; indicator 10 data point (no fall) | openrouter.ai/state-of-ai/2026 (above) |
 | Decentralized HF alternatives: OpenFace (BitTorrent v2 archival + HF_ENDPOINT proxy, MIT), NostrFace (signed Nostr-event listings), PirateFace (204K+ magnets, license-compliance policy) — TRACE-Act-motivated distributed fallback infrastructure; caveat: 79% of NostrFace catalog still rides HF WebSeeds | openface.co / nostrface.co / pirateface.co | 2026-12-15 (article; projects live) | **REPORTED** (secondary: It's FOSS; OpenFace primary-verified via GitHub README); first tracked P2P distribution-resilience wave; indicator 12 not triggered (license-respecting archives) | itsfoss.com/hugging-face-decentralized-alternatives (above) |
 | Palantir × Zeta Global expanded partnership: planned post-training to fine-tune open-weight models on first-party data in the Palantir Ontology; customer keeps data + model sovereignty; integrates Tealium (Zeta acquisition closed 12/08) | Palantir Foundry / AIP | 2026-12-15 (announcement) | **CONFIRMED (primary: Zeta Global press release via Business Wire)**; second enterprise open-weight fine-tuning channel within a week of the Thinking Machines deal | zetaglobal.com/news (above) |
+| Nvidia Nemotron 3.5 Decision: first open-weight decision model (8B, Ministral-3 dense base, OpenMDW 1.1, commercial use OK); weights on HF + OpenRouter/AWS/GCP/Azure/Baseten/Lambda; challenges closed category leader Jev (TypeSafe AI); decision models >20% of OpenRouter requests, ~1/4 of Vercel gateway requests | Nvidia (own weights on HF) | 2026-12-15 | **CONFIRMED (primary: Nvidia blog + HF card)**; voluntary open-weight distribution; sub-frontier (indicator 5 not triggered) | developer.nvidia.com blog; huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 (above) |

@@ -2,6 +2,62 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-15 — twenty-third monitor run (19:00 ET; 7 RSS items; 1 material)
+
+7 items across queries (open-weights ×4, trace-act ×1, export-controls ×1,
+state-bills ×2; the Nvidia decision-model story ran twice — TechCrunch + Crypto
+Briefing). No feed failures. **No tripwire:** no item names a specific
+open-weight model as the tool used in an intrusion or exploit campaign. **No
+indicator moved** (row 5 considered — see below). One material filing.
+
+- **Nvidia Nemotron 3.5 Decision — CONFIRMED (primary: Nvidia Technical Blog +
+  Hugging Face model card, both 2026-12-15; secondary: TechCrunch, Crypto
+  Briefing, The Defiant, mlq.ai).** Nvidia's first decision model and the first
+  open-weight, post-trainable entrant in the category: 8B (8.49B params),
+  Ministral-3 dense Transformer with bidirectional attention, 128K input,
+  **OpenMDW 1.1 license, commercial use OK** (card); weights on HF (BF16 +
+  NVFP4) and hosted across OpenRouter, SageMaker JumpStart, Google Cloud,
+  Microsoft Foundry, Baseten, Crusoe, DeepInfra, GMI, Lambda. Category context:
+  decision models defined by **Jev** (TypeSafe AI, ex-OpenAI founder, closed,
+  Sept 2026) reached >20% of OpenRouter requests mid-Sept–late Oct and ~1/4 of
+  Vercel AI Gateway requests in November (mostly Jev) — Nemotron 3.5 Decision
+  challenges the closed leader with open weights. CrowdStrike among early
+  post-trainers (security-detection triage). Filed: platform-distribution/index.md
+  (section + tracker row) and stakeholders/open-weights-side.md (Nvidia row).
+  **Indicator 5 considered, NOT triggered:** this is a sub-frontier 8B decision
+  model, not a frontier open release (Nemotron 4 Super, early 2027, remains the
+  frontier-aim data point). Base-lineage note filed as analysis: builds on
+  Mistral's Ministral-3 (French, Apache 2.0), not a PRC base — the TRACE
+  derivative-clause "foreign entity of concern" framing would not reach this
+  lineage the way it would the Qwen-based Clef 2 / Fish Audio releases.
+  https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/ ;
+  https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 ;
+  https://techcrunch.com/2026-12-15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/
+
+Not filed (stale / derivative / dead-link / already-recorded):
+
+- Nvidia decision-model story, Crypto Briefing copy — duplicate of the TechCrunch
+  item above; folded into the one filing.
+- "Rent or Own Your AI? Distilling Mistral's Open-Weight Pitch" (CDOTrends
+  12/15) — page 404s on fetch; commentary regardless, no new primary fact.
+- "TRACE Act Would Require Registration for Some AI Model Downloads" (Unite.AI
+  12/15) — page 410 Gone on fetch; re-surfaces H.R. 11301, already filed with
+  full introduced text (federal-legislation + platform-distribution). Indicator 1
+  rechecked in this morning's sweep: no hearing/markup/floor action, no Senate
+  companion — no movement.
+- "China's outbound AI strategy starts with models and governance and ends with
+  chips" (Bruegel, 2026-10-20) — think-tank analysis, ~2 months old; context for
+  indicator 4/6 already captured; no new primary fact.
+- "I can't help rooting for tiny open source AI model maker Arcee" (TechCrunch,
+  2026-04-07) — stale human-interest piece under the state-bills query (query
+  misfire); no new primary fact.
+- "The lawmaker behind California's vetoed AI bill, SB 1047, has harsh words for
+  Silicon Valley" (TechCrunch, 2024-10-02) — very stale (2024); SB 1047 already
+  recorded in state-legislation/sweep-2026-12-10.md (vetoed by Newsom 2024-09-29;
+  SB 53 is the successor).
+
+Scenario reading unchanged: A ~45-50%, B above 50% (~55%), C under 10%.
+
 ## 2026-12-15 — twenty-second monitor run (15:00 ET; 18 RSS items, 17 unique; 3 material)
 
 18 items across queries (open-weights ×9, trace-act ×1, export-controls ×3,
