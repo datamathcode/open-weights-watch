@@ -2,6 +2,77 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-16 — twenty-fifth monitor run (11:00 ET; 13 RSS items; 2 material)
+
+13 items across queries (open-weights ×4, trace-act ×3, export-controls ×1,
+kill-switch ×1, state-bills ×1, platforms ×3). No feed failures. **No tripwire:**
+no item names a specific open-weight model as the tool used in an intrusion or
+exploit campaign (the Murati interview discusses open-weight safety; the SAFE AI
+analysis cites the Kimi K3.1 Pro cyber-range parity as context — capability
+assessment, evidence-ladder tier 1 at most). **No indicator moved** (row 1: the
+Digg/RuntimeWire petition pieces are derivative coverage of the OIF letter filed
+in the 07:00 run — advocacy, no legislative action; row 5 considered for the
+GuruFocus Nemotron 3.5 re-cycle — already filed 12/15, sub-frontier; no cyber
+indicator movement). Two material filings.
+
+- **SAFE AI Act draft — no open-weight exemption; Title VIII strict liability —
+  PARTIALLY SUPPORTED as a secondary reading (analysis: Pillitteri art. 43309,
+  12/16; primary text unchanged: sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf,
+  filed 12/10 sweep).** Section-level analysis of the 12/02 discussion draft
+  (Jacobs/Maloy/Beyer; 108 pp; not introduced): no exemption for open-weight or
+  research models anywhere — "weights" defined Sec. 3(20), the term "open-weight"
+  never appears; Sec. 4(b)(2) continuity rule makes unretractable distribution
+  "remains deployed" (publishing weights does not exit the perimeter); **Title
+  VIII Sec. 802 strict liability for reasonably foreseeable third-party harm
+  "regardless of the degree of care"** — non-waivable (803(d)), compliance is not
+  a defense (804), additive to State law (805), outlives the 10-year sunset
+  (807(b)/907), 3-year discovery SOL; penalties up to $100K/$1M/$10M per day
+  (702(d)); derivative author liable only at ≥30% of the compute threshold or
+  ≥$10M spend (801(b)(2)) — hobbyist quantization harm falls back on the
+  originating lab (801(b)(3)). Analyst flags the load-bearing ambiguity: whether
+  Sec. 802 liability for an already-downloaded model lapses when the lab leaves
+  coverage (4(b)(3) vs 801(b)(3)/807(c) read in opposite directions). Verdict
+  note: the analysis is secondary and its section cites were not re-checked
+  against the PDF line-by-line this run — filed as annotation of the existing
+  draft entry, consistent with the 12/10 sweep reading (GENERAL via
+  derived-model clause); the liability-after-release and no-expiry points are the
+  new content. Filed: federal-legislation/index.md SAFE AI Act row (12/16 note).
+  https://pasqualepillitteri.it/en/news/43309/safe-ai-act-draft-open-weight-models-no-exemption
+
+- **Mira Murati (Thinking Machines) — Wired interview, first wide-ranging since
+  leaving OpenAI — CONFIRMED (primary: wired.com, Steven Levy, published 12/16
+  6:00 AM ET; secondary: explainx.ai summary — the monitor-surfaced copy).**
+  Positions: Inkling 2 is "the best open-weight model outside of China" (her
+  claim); the danger is "one or two superintelligent models that everybody
+  consumes and everybody rents" — centralization of decisionmaking power and
+  reduced intellectual diversity; on open-weight safety the risk is inherent
+  ("you cannot take it back once it's released") but "there is a path here where
+  we have safe, open-weight models"; regulation "absolutely" needed "but you have
+  to come up with the right form," with incumbent-capture skepticism ("who does
+  it benefit the most? Who does it hurt the most?"); did NOT confirm the reported
+  $40B-valuation round (earlier reported $50B ambition) — long-term success over
+  highest price; Tinker reportedly at a $100M annual run rate, Bridgewater a
+  customer (Wired citing aimagazine — not independently verified here); Nvidia
+  partnership unaffected by the Huang situation; on the *Artificial* portrayal:
+  "I didn't betray anyone." Relevance: the highest-profile US open-weight lab CEO
+  on the record for open weights + a pro-regulation-but-skeptical stance — a
+  demand-side counterweight to TRACE/SAFE pressure, and the first Murati
+  interview to address open-weight safety head-on. Not a tripwire, no indicator
+  movement (Inkling 2 released Nov 2026; sub-frontier by the board's reading;
+  row 5 unchanged). Filed: stakeholders/open-weights-side.md + stakeholders/index.md.
+  https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/
+
+Rest duplicate/stale/out-of-scope: GuruFocus Nemotron 3.5 (dup of 12/15 filing);
+RuntimeWire + Digg + Yahoo/Stocktwits TRACE-petition pieces (derivative of the OIF
+letter/petition filed 07:00 this run — Digg page verified: 37 sources, Ng/Stoica/
+DHH/Raschka/Raymond signatories, Matt White 12/15 promote; no new content);
+explainx.ai Murati item is the secondary copy of the Wired primary (filed under
+the primary); ThePrint India-export-controls op-ed (10/19, stale); FOX 13
+kill-switch segment (10/13, stale); SAFE AI Act appears twice (open-weights +
+state-bills queries, same article — filed once); GIGAZINE ×3 (PocketPal 3/30,
+Tencent Hy4 8/31, MiniCPM5-2B 9/8, Janus Pro 1/2025 — stale, out-of-scope model
+news with no US-policy hook).
+
 ## 2026-12-16 — twenty-fourth monitor run (07:00 ET; 19 RSS items; 4 material)
 
 19 items across queries (open-weights ×5, trace-act ×6, state-bills ×2,
