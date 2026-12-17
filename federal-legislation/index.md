@@ -57,7 +57,8 @@ https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-a
   live 12/16; coverage MLQ.ai 12/16, Digg 12/15).** SF 501(c)(3) (ED Matt
   White) urges Congress to reject H.R. 11301 in its current form, citing
   First Amendment precedents (Lamont 1965, Bernstein 1996, Junger 2000,
-  Sorrell 2011, McIntyre 1995); 60+ named signatories incl. Ng, LeCun,
+  Sorrell 2011, McIntyre 1995); 60+ named signatories at filing (12/16),
+  incl. Ng, LeCun,
   Delangue, Raymond, Polosukhin, Stoica, Liang, Zaharia, Casado (a16z),
   Biderman (EleutherAI), Kanter (MLCommons), and 4 Nvidia VPs. Letter also
   names Ban Artificial Superintelligence Act, MONITOR Act, RSI Safety Act,
@@ -65,6 +66,8 @@ https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-a
   gap 7). Second advocacy org in 48h after OSAI Defense; resolves the
   Ng/Raymond primary-pinning gap. Moves neither indicator #1 nor #11
   (advocacy only). Filed in stakeholders/open-weights-side.md.
+  **12/17 roster recheck: 161 unique signatories (up from 60+), incl. John
+  Carmack (→ primary-pinned, resolves part of gap 6); Masad still absent.**
   https://openintelligence.foundation/protect-open-models/ ;
   https://mlq.ai/news/open-intelligence-foundation-urges-congress-to-reject-trace-act/
 
@@ -72,8 +75,8 @@ https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-a
 
 | Bill | Short title | Sponsor | Scope | Status | Open-weights effect |
 |---|---|---|---|---|---|
-| H.R. 11301 | TRACE Act | Gottheimer (D-NJ) + Moolenaar (R-MI) | FOREIGN-targeted: foreign-entity-of-concern gate + derivative clause + covered-use declaration | Introduced 12/09/2026; referred E&C; official title posted 12/10; **full introduced text obtained 12/11** from sponsor's office (GPO print 12/07; congress.gov posting pending) — see text-analysis section | KYC registration for uploads/downloads on platforms (HF, GitHub named in press); $50K/$10K fines CONFIRMED in text; US-origin models covered only via derivation or covered-use declaration |
-| H.R. 10152 | Open-Source AI Leadership Act | Evans (R-CO) | FOREIGN-targeted + pro-US-open | **Ordered reported by E&C 26-21 (9/16/2026)**; CBO score 12/1/2026 | Commerce risk assessments of China/Iran/NK/Russia open models; **Sec. 4 bars banning/restricting any open model** |
+| H.R. 11301 | TRACE Act | Gottheimer (D-NJ) + Moolenaar (R-MI) | FOREIGN-targeted: foreign-entity-of-concern gate + derivative clause + covered-use declaration | Introduced 12/09/2026; referred E&C; official title posted 12/10; **full introduced text obtained 12/11** from sponsor's office (GPO print 12/07; congress.gov posting pending) — see text-analysis section. **12/17 recheck:** congress.gov still shows 2 actions (introduced + referred, 12/09) — no floor action; the "House Passes 2 Bills…KYC Rules to Online Platforms that Use Certain AI Models" headline (Credit Union Daily 12/17) is misleading: the bill the House passed 12/16 by voice vote was the Safe Access to Cash Act (S. 3798, ATM crimes); the AI half is PYMNTS/Tom's Hardware synthesis of pending bills | KYC registration for uploads/downloads on platforms (HF, GitHub named in press); $50K/$10K fines CONFIRMED in text; US-origin models covered only via derivation or covered-use declaration |
+| H.R. 10152 | Open-Source AI Leadership Act | Evans (R-CO) | FOREIGN-targeted + pro-US-open | **Ordered reported by E&C 26-21 (9/16/2026)**; CBO score 12/1/2026; **Senate companion introduced by Sen. Cotton (R-AR) 12/10/2026** (cotton.senate.gov press release + bill-text PDF; S. number not yet located on congress.gov as of 12/17) | Commerce risk assessments of China/Iran/NK/Russia open models; **Sec. 4 bars banning/restricting any open model**; Cotton companion: Commerce to support adoption of U.S. open AI models + publish foreign-adversary-model adoption risks |
 | H.R. 9917 | AI Kill Switch Act | Lieu (D-CA) + Moran (R-TX); 15 cosponsors | GENERAL via DHS rulemaking | Introduced 7/23/2026; Homeland subcommittee | Shutdown capability; weights-availability a rulemaking factor; personal/academic/non-commercial exemption; "open-weight" never appears in text |
 | S. 5471 | AI Systems Transparency Act | Coons + Britt/Schatz/Lankford | GENERAL (transparency) | Introduced 9/23/2026; Senate Commerce | First Senate definition of "open weight model"; FTC disclosure duties at ≥1M US monthly users (≥100K if minors) |
 | H.R. 9925 | FRONTIER Act | Obernolte + 5 | GENERAL (compute threshold) | Introduced 7/23/2026; E&C + Science; **presidential opposition signaled 8/7/2026** (Punchbowl interview, via Tech Times) | >10^26 FLOP cumulative; "deploy" includes third-party availability; open-weight treatment unverified |
@@ -457,7 +460,10 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
    language was taken out of the FY2026 NDAA; watch the FY2027 NDAA chip trio.
 4. S. 765 Senate companion; SST/Kratsios hearing 1/14/2026; KIDS Act sponsor
    line; Senate companions to H.R. 11301/H.R. 9917; OBBBA strip roll call
-   (363, 99-1); CBO score dollars for H.R. 10152 (cbo.gov 62943).
+   (363, 99-1); CBO score dollars for H.R. 10152 (cbo.gov 62943);
+   **S. number for the Cotton Open Source AI Leadership Act Senate companion
+   (introduced 12/10/2026; not yet located on congress.gov as of 12/17 —
+   bill-text PDF: cotton.senate.gov/wp-content/uploads/2026/12/12.10.26-Open-AI-Bill.pdf).**
 5. H.R. 11301 follow-ons: Commerce threshold rulemaking (1-year clock),
    designations, amendments before markup; enforcement reach over foreign
    hosts "serving users located in the United States."
@@ -466,7 +472,10 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
    Masad, Raymond, Ng, Carmack quotes) — **12/16 update: Ng + Raymond now
    primary-pinned as signatories of the Open Intelligence Foundation open
    letter (signatory roster, openintelligence.foundation/protect-open-models/);
-   Delangue + Polosukhin also signed. Masad/Carmack quotes still unpinned.**
+   Delangue + Polosukhin also signed. 12/17 update: roster re-fetched —
+   161 unique signatories (up from 60+ at filing), and John Carmack is now
+   listed (CEO/CTO, Keen Technologies/Keen Systems) → Carmack primary-pinned.
+   Masad still absent/unpinned.**
    Ng resurfaced via Wisevoter 12/12/2026 referencing a Nov 2026 Stanford
    talk; primary not located.
 7. **Bill names surfaced by the OIF letter (12/16) — unverified leads, check

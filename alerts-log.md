@@ -2,6 +2,151 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-17 — twenty-eighth monitor run (07:00 ET; 32 RSS items; 3 material)
+
+32 items across queries (open-weights ×11, kyc-ai ×6, platforms ×4,
+export-controls ×4, kill-switch ×4, trace-act ×1, state-bills ×1,
+cyber-attribution ×1). No feed failures this tick (failures.log last entry
+is yesterday's kill-switch 429). **No tripwire:** no item names a specific
+open-weight model as the tool used in an intrusion or exploit campaign (the
+Reuters item names GLM-5.3 in *controlled tests* — capability assessment,
+evidence-ladder tier 1, stale Oct 28; the Delangue account of HF's July 2026
+agent attack names no model and casts HF as victim/defender). **No indicator
+moved** (row 1 annotated with a 12/17 recheck + misleading-headline
+disproof; row 13 no new attribution). Three material filings: one new
+federal bill action, one petition-roster enrichment resolving a tracked
+pinning gap, one stakeholder-position record.
+
+- **Sen. Tom Cotton introduces the Open Source AI Leadership Act (Dec 10,
+  2026) — Senate companion to H.R. 10152 — CONFIRMED (primary:
+  cotton.senate.gov press release + bill-text PDF at
+  cotton.senate.gov/wp-content/uploads/2026/12/12.10.26-Open-AI-Bill.pdf;
+  derivative: Benzinga 12/16-17 on his 12/16 X post).** First Senate
+  companion on a pro-open-weights bill: directs the Secretary of Commerce to
+  take action to support adoption of U.S. open AI models and to identify and
+  publish risks related to adoption of foreign-adversary models (e.g.,
+  Chinese open models). Companion to H.R. 10152 (Evans R-CO-8, introduced
+  8/27/2026, ordered reported by E&C 26-21 on 9/16/2026, CBO score 12/1) —
+  whose Sec. 4 bars Commerce from banning/restricting any open model (repo
+  12/10 sweep reading). S. number not yet located on congress.gov as of
+  12/17. **Resolves the repo's UNVERIFIED Cotton lead** (Baseten row, 12/10
+  interview reference). Cotton chairs the Senate Select Committee on
+  Intelligence (per Benzinga) — a restriction-side figure sponsoring a
+  pro-U.S.-open bill; tension noted, not resolved. Filed:
+  federal-legislation/index.md (tracker row + gap note),
+  stakeholders/open-weights-side.md (Baseten row), stakeholders/index.md
+  (new Cotton row). Does NOT trigger indicator 1 (companion to H.R. 10152,
+  not H.R. 11301).
+  https://www.cotton.senate.gov/news/press-releases/cotton-introduces-bill-to-accelerate-american-open-ai-model-development-and-adoption/
+
+- **OIF anti-TRACE petition roster recheck: 161 unique signatories; John
+  Carmack now listed — CONFIRMED (primary: openintelligence.foundation/
+  protect-open-models/, re-fetched 12/17; programmatic count of roster
+  entries; derivative headlines "75 of 100 AI Leaders" HackerNoon 12/16 and
+  "Jeff Dean & Andrew Ng Join 75 Top Industry Leaders" 12/16-17 are
+  secondary framings).** Roster grew from 60+ at the 12/16 filing to 161
+  unique entries in ~24h as the petition circulated. **Resolves part of
+  follow-up gap 6: Carmack is now primary-pinned** (CEO/CTO, Keen
+  Technologies/Keen Systems); Masad still absent/unpinned. New notable
+  names: Travis Kalanick (Atoms), Misha Laskin (Reflection — links to the
+  Accenture/Reflection row), Jeffrey Morgan (Ollama), Timothee Lacroix
+  (Mistral CTO), Robin Rombach (Black Forest Labs), Igor Babuschkin, Philip
+  Rosedale, Sarah Guo (Conviction), Alex Gladstein (Human Rights
+  Foundation), Erik Voorhees, Mark Saroufim (Core Automation), Anastasios
+  Angelopoulos (Arena), Jennifer Chayes (UC Berkeley dean), Pedro Domingos,
+  Vyas Sekar (CMU), Leo Laporte, Jeff Jarvis, Taylor Lorenz; Ng/LeCun/
+  Delangue/Raymond/Polosukhin/Biderman/Kanter/Oliphant/Zaharia all still
+  listed. Indicator 1: advocacy only, no legislative action — no move.
+  Filed: stakeholders/open-weights-side.md (OIF entry), stakeholders/index.md,
+  federal-legislation/index.md (gap 6).
+  https://openintelligence.foundation/protect-open-models/
+
+- **Clem Delangue (Hugging Face CEO) — Big Technology Podcast, Dec 16,
+  2026 — CONFIRMED (primary: episode, youtube.com/watch?v=2zjsNsweoH4,
+  Alex Kantrowitz, "The Case For Open Source AI"; secondary: BigGo Finance
+  summary finance.biggo.com/news/be3c1286ebe50e25).** Delangue: 90-95% of
+  AI risk is "concentrated in frontier labs behind closed doors" —
+  explicitly his intuition, not a measured benchmark; open weights are the
+  only realistic check on the concentration of capability and wealth in a
+  handful of frontier labs; reaching dangerous cyber capability with an open
+  model would require hundreds of millions of dollars of compute (his
+  estimate); cited HF's July 2026 disclosure of the first agent-driven cyber
+  attack — repelled with a Chinese open-weight model after being blocked
+  from frontier APIs (his account; the repo's HF row holds the incident as
+  unverified — his first-person characterization adds detail, does not
+  independently verify it); predicted open source could lead the frontier
+  within ~5 years (low confidence). Unresolved tension noted (BigGo): his
+  defense assumes open models trail the frontier and act as defenders'
+  tools — an assumption he himself says could invert. Why it matters: the
+  CEO of the platform named in the TRACE Act making the strongest
+  quantitative form of the open-weights risk-inversion argument (risk sits
+  at the frontier, not in weights), on the record, days after the OIF
+  petition peak. Not a tripwire (no model named as intrusion tool). Filed:
+  stakeholders/open-weights-side.md (HF/Delangue row), stakeholders/index.md.
+  https://www.youtube.com/watch?v=2zjsNsweoH4 ;
+  https://finance.biggo.com/news/be3c1286ebe50e25
+
+Not filed (stale / derivative / duplicate / commentary / out-of-scope):
+
+- "House Passes 2 Bills: 1 Would Extend Version of KYC Rules to Online
+  Platforms that Use Certain AI Models" (Credit Union Daily 12/17) —
+  **misleading headline; no legislative action.** The House passed the Safe
+  Access to Cash Act (S. 3798, ATM-related crimes) by voice vote 12/16
+  (repcloackroom.house.gov leader daily digest; govinfo text); the AI half
+  is PYMNTS/Tom's Hardware synthesis of the pending TRACE Act + SAFE AI
+  draft, both already filed with primaries. congress.gov H.R. 11301 rechecked
+  12/17: still 2 actions (introduced + referred E&C, 12/09). Indicator row 1
+  annotated; no move. Headline disproved here so a future run does not
+  misread it as floor action.
+- Reuters "Chinese AI model carries out complex cyberattacks in controlled
+  tests" (Oct 28-29, Eduardo Baptista) — stale (~7 weeks) + capability
+  assessment (tier 1): GLM-5.3 developed working attacks against software
+  vulnerabilities in 12% of attempts in Anthropic tests vs 14% for Mythos;
+  NIST described GLM-5.3 as the most capable open-weight cyber model, ~4
+  months behind leading US systems. Substance already on file (GLM-5.3
+  capability-withholding entry; indicator 15 NIST note; analysis explainer
+  Mythos-Preview comparison). Not a tripwire (controlled tests, not an
+  intrusion). Not filed.
+- "Anthropic to restore Claude Fable access on Wednesday"
+  (BleepingComputer) — stale June 30, 2026 article; the June 12 directive +
+  June 30 restoration are already filed (export-controls tracker; analysis
+  explainer). Side detail (Anthropic identity verification via Persona
+  Identities, government photo ID + live selfie) is closed-model access KYC,
+  not open-weight distribution; June; not filed.
+- DeepSeek "trained on Huawei and Nvidia chips" (Dataconomy 12/17) —
+  derivative of the Dec 14 V4.1-Flash-1214 filing (joint Nvidia + Ascend
+  training, SCMP primary). MiniMax M4 at 0.47× cost (OrcaRouter 12/17) —
+  derivative benchmarking; M4 already filed (capability-withholding).
+  Nemotron 3.5 Decision (YourStory 12/16) — duplicate of the 12/15 filing.
+- Tencent Hy3 open release (platforms feed 12/17) — GIGAZINE article dated
+  July 7, 2026 (gigazine.net/gsc_news/en/20260707-tencent-ai-hy3/); stale
+  ~5 months (Hy3 295B/21B-active Apache 2.0 per community reports — noted,
+  not filed; PRC release news with no new policy hook).
+- Kill-switch cluster: Senate blocks Kennedy bill (.gov feed) + Just The
+  News Rand Paul piece (September, already filed in stakeholders/
+  restriction-side with the senate.gov primary); Futuri "50 people"
+  (October commentary on the leaked-draft story, already noted); "AI
+  Researcher Warns... 2030" (aggregator, stale) — all stale/duplicate.
+- Export-controls re-surfacings: CSA MOFCOM Announcement No. 48 (Oct 23,
+  already filed), Startup Fortune Blackwell fingerprints (Nov 12, derivative
+  of the indicator-6 thread), CFR "Latest in U.S.-China AI Competition"
+  (Jul 31, stale), ThePrint India (Oct 19, stale, previously passed over).
+- TRACE Act re-surfacing: TechGig (12/13) — derivative of H.R. 11301, filed
+  with full introduced text.
+- Commentary/explainers: IT Pro "benefits and risks" (12/17), Stanford HAI
+  "Five Questions" (12/15), Manhattan Institute "Safe Harbor" (Oct 23),
+  Modern Diplomacy Europe/Nvidia-HF (12/17), UncoverAlpha "AI Model Moat"
+  (Nov 29) — opinion/analysis, no new primary fact.
+- Out-of-scope: GIGAZINE Unique3D (Jun 2024) + Irodori-TTS (local TTS
+  tool) + Qwenputer (CPU-in-AI research demo), It's FOSS "Local AI Weekly
+  #14" (listicle), Jagran Josh Aadhaar e-KYC (Indian state scheme, KYC-query
+  misfire — logged before), Cybernews fake-selfie KYC toolkit (crypto/KYC
+  fraud, no open-weight hook; cf. MEXC item passed over 12/15).
+
+No tripwire. No indicator movement; scenario reading unchanged (A ~45-50%,
+B above 50% (~55%), C under 10%). Watch/state untouched beyond the monitor's
+own writes.
+
 ## 2026-12-16 — twenty-seventh monitor run (19:00 ET; 11 RSS items; 3 material)
 
 11 items across queries (open-weights ×5, kill-switch ×2, state-bills ×1,
