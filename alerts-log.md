@@ -2,6 +2,58 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-17 — twenty-ninth monitor run (11:00 ET; 28 RSS items; 0 material — quiet tick)
+
+28 items across queries (open-weights ×4, state-bills ×4, platforms ×3,
+cyber-attribution ×13, kill-switch ×1; 25 displayed). No feed failures this
+tick (failures.log last entry is yesterday's kill-switch 429). **No tripwire:**
+no item names a specific open-weight model as the tool used in an intrusion or
+exploit campaign. Nothing material — all derivative, stale, already-recorded,
+or out of scope:
+
+- Vercel "Five best open weight AI models to try in 2027" (12/17) — vendor
+  listicle (GLM 5.3, Amazon Ergo 1.0, …); commentary, no new primary fact.
+- MarkTechPost "Perplexity Releases Hydra 1 Flash" (12/17) — derivative of
+  the Hydra 1 Flash filing in the twenty-sixth run (primary: perplexity.ai
+  blog + HF card, 12/16).
+- Dataconomy "Nvidia Releases Open-weight Nemotron 3.5 Decision Model"
+  (12/17) — derivative of the Nemotron 3.5 Decision filing in the
+  twenty-fifth run (primary: Nvidia Technical Blog + HF model card, 12/15).
+- Traders Union "Companies test open-weight AI models to cut costs" (12/17) —
+  generic aggregation; no primary fact.
+- MLQ.ai "Spanberger seeks power to cut compute…" (12/10) — derivative of
+  the 12/10 governor's-press-release filing in state-legislation.
+- Express Tribune "US Senate blocks AI 'kill switch' bill" (9/17) — stale;
+  the Sept/Oct kill-switch cluster is already filed.
+- State-bills stale/misfit: CAP Action data-center preemption piece (8/24,
+  data centers not open weights), Timothy B. Lee California open-weight bill
+  (7/26/2024 — very stale re-surface), CNN "US wants the world to pick a
+  side" (9/26, commentary).
+- Platforms noise: GIGAZINE TRELLIS 3D (12/2024) and Amazing Hand robotic
+  hand (7/2025) — query misfires; news.lavx.hu "MAPLE prunes Gemma 4's MoE
+  experts" (11/8) — model-compression technique news, out of scope.
+- Cyber-attribution cluster (13 items) — no tripwire. Darktrace "Testing
+  ARTEX Against Autonomous Response" (12/4) is a vendor test report; ARTEX
+  is an open-source offensive *framework* (Go/Next.js agentic pentest C2
+  platform per Google GTIG), not an open-weight model, and the post reports
+  Darktrace response containing simulated attacks, not an attribution.
+  Risky Business "Network of 10,000 AI servers masks Chinese malicious
+  activity" (9/23) — Team Cymru proxy-server research; no specific model
+  named. Kingy AI "GLM-5.3's Open-Weight Reality Check" (8/13) —
+  capability/vulnerability-claim assessment, not an attributed incident;
+  stale; Kingy AI is an aggregator already flagged. CIO Dive / Cybersecurity
+  Dive / Reuters "OpenAI hack" items (7/22) — proprietary-model testing
+  incident, July HF cluster already filed; the CIO piece was already noted
+  in the sixteenth run. The Hacker News ThreatsDay (10/1), Brief IA (11/16),
+  shattered.io FBI–North-Korea Binance piece (11/1, query mismatch), NCSC
+  adversarial-attacks guidance (4/29), SecurityWeek DeepMind web-attacks
+  mapping (4/6) and TrendAI zero-day (5/22) — stale or out of scope. WEF
+  "Open-weight AI turns rented access into owned infrastructure" (9/4) —
+  commentary.
+
+No indicator movement; scenario reading unchanged. Watch/state untouched
+beyond the monitor's own writes.
+
 ## 2026-12-17 — twenty-eighth monitor run (07:00 ET; 32 RSS items; 3 material)
 
 32 items across queries (open-weights ×11, kyc-ai ×6, platforms ×4,
