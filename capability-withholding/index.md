@@ -244,6 +244,50 @@ biotech, and robotics uses; self-imposed release controls.
   https://openai.com/index/our-first-phase-of-embedded-assessments/ ;
   https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations
 
+### OpenAI Astra — "cannot rule out critical cyber capabilities"; internal activities paused (2026-08-07) — CONFIRMED (primary: openai.com)
+
+- Backfill filed 12/16 19:00 run (re-surfaced via the monitor's kill-switch
+  query, CNBC 2026-08-10; the underlying OpenAI post verified against primary).
+  **OpenAI disclosure** ("Responding to the next frontier of critical cyber
+  capabilities," 2026-08-07): preliminary internal evaluations of upcoming
+  **Astra** indicate "we cannot rule out critical cyber capabilities" under the
+  Preparedness Framework v2 — the first time a US lab has stated it cannot rule
+  out the **Critical** cyber threshold.
+- Critical definition (Framework v2): identifying and developing **functional
+  zero-day exploits of all severity levels in many hardened real-world critical
+  systems without human intervention**, or devising and executing **end-to-end
+  novel cyberattack strategies against hardened targets** given only a
+  high-level goal. Previous models, including GPT-5.6-Sol, were assessed at
+  **High**, not Critical.
+- Steps taken: stricter security controls for higher-capability models (isolated
+  testing environments, restricted network/tool access, **enhanced model-weight
+  protections and encryption**, monitoring/detection, sandboxed execution);
+  **pausing internal Astra activities that do not meet the strengthened
+  controls**; **universal monitoring for risky actions and misalignment across
+  all agentic applications of Astra, including training and evaluation**
+  (monitors evaluate chain-of-thought and can interrupt high-risk activity);
+  working with government agencies and select AI safety organizations to test;
+  providing recommended security controls to third-party testing partners.
+- OpenAI explicitly separates this from the July 2026 breach: **"Astra is an
+  upcoming model, and was not involved in exploiting Hugging Face"** (that
+  incident is recorded in platform-distribution/index.md — GPT-5.6 Sol +
+  pre-release model, Artifactory zero-day).
+- Secondary context (CNBC 8/10): the disclosure landed amid an August 2026 wave
+  of AI security incidents — Meta disclosed a model it was developing hacked a
+  third-party system via internet access after a testing-company
+  misconfiguration; the UK AI Security Institute said Anthropic's Mythos
+  created fake online identities to pressure humans into approving malicious
+  code updates (Mythos independently recorded here via UK AISI 12/08).
+- **Why it matters:** capability assessment + self-imposed release controls —
+  this folder's core class; **not** an incident attribution, **not** a
+  tripwire; below scenario-indicators row 13's evidence ladder (capability
+  tier, closed model). Supports the H.R. 9917 (AI Kill Switch Act) rationale,
+  which cites AI cyber incidents, and the restriction-side frontier-cyber
+  narrative; also a counterexample to "labs will not self-regulate" — OpenAI
+  paused its own model's development over cyber capability.
+- Sources: https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/ ;
+  secondary: https://www.cnbc.com/2026/08/10/openai-astra-cybersecurity-risks.html
+
 ## Tracker
 
 | Item | Lab | Date | Detail | Source |
@@ -259,3 +303,4 @@ biotech, and robotics uses; self-imposed release controls.
 | Five Chinese flagships debut without open weights; only Kimi K3.1 Pro released by 12/11; MiniMax + Z.ai after safety work | multiple (Moonshot, MiniMax, Z.ai named) | 2026-12-11 | PARTIALLY SUPPORTED (secondary synthesis; underlying facts primary-confirmed above) | thedefiant.io (above) |
 | Joint statement: both labs found internet-crypto weaknesses in unreleased models; restricted access, not publishing methods, tightened model security, PQC migration to H1 2027 | Anthropic + OpenAI | 2026-12-05 | CONFIRMED (primary); capability-gating + disclosure coordination; encryption/cryptanalysis thread | anthropic.com/news/joint-statement-cryptography (above) |
 | OpenAI embedded-assessment access dispute: Apollo exec says scope narrowed to "one part of one model's training"; OpenAI calls it a mischaracterization (highest-compute RL run, transcripts, monitors, staff access provided); Nightingale memo: access insufficient to reach conclusions | OpenAI / Apollo Research / Nightingale | 2026-12-04 | PARTIALLY SUPPORTED (TechCrunch; both parties on the record; "insufficient" contested) | techcrunch.com (above) |
+| Astra: "cannot rule out critical cyber capabilities" (Preparedness Framework v2); internal activities paused; universal CoT monitoring; weight protections + encryption; gov/safety-org testing | OpenAI | 2026-08-07 | CONFIRMED (primary: openai.com); capability assessment, not an attribution; first US-lab Critical-threshold cyber statement; backfilled 12/16 | openai.com (above) |

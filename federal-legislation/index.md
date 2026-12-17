@@ -345,6 +345,29 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
   Act, Slotkin oversight push); corroborates Slotkin's "urgent call for
   guardrails" framing. Public opinion, not a government/industry action.
   Source: https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/
+- **Gov. JB Pritzker (D-IL) — "Fighting for Illinois: Day One Agenda" calls for
+  federal AI regulations — CONFIRMED (primary: gov-pritzker-newsroom press
+  release 11/04/2026; secondary: Capitol News Illinois 11/09).** Backfill filed
+  12/16 19:00 run (first surfaced by the monitor). Pritzker's 200-proposal
+  agenda for the incoming Democratic Congress includes three digital action
+  points: (1) a durable federal privacy law; (2) **federal requirements for AI
+  risk assessment, testing, and monitoring**; (3) data-center energy- and
+  water-efficiency requirements. **Anti-preemption framing:** federal action
+  should build on state leadership and not override what Illinois and other
+  states have already done. Rep. Daniel Didech (D-IL): robust federal
+  AI catastrophic-risk regulation preferable to a 50-state patchwork; CCIA state
+  director Megan Stokes: expects more proposals/oversight in 2027; concern about
+  conflicting laws on frontier models, chatbots, and specific uses (education,
+  therapy). Context: Illinois enacted SB 315 (AI Safety Measures Act) 2026-07-06
+  — first-in-nation annual independent third-party frontier audits (recorded in
+  state-legislation/sweep-2026-12-10.md). **Relevance:** a major state executive
+  calling for federal AI risk-assessment requirements under a Democratic
+  Congress — restriction-side political current, but framed as building on
+  states rather than preempting them; no bill number; no open-weight-specific
+  provisions. Political context alongside the Slotkin 12/7 plan and Pew 12/9
+  polling.
+  Sources: https://gov-pritzker-newsroom.prezly.com/gov-pritzker-releases-fighting-for-illinois-day-one-agenda ;
+  https://capitolnewsillinois.com/news/with-new-democratic-congress-incoming-pritzker-calls-for-federal-ai-regulations/
 
 ## Industry lobbying (new 2026-12-10)
 

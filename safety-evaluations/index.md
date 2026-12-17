@@ -61,3 +61,66 @@ distribution, model-security, or capability-withholding folders.
   secondary: https://cryptobriefing.com/arena-open-weight-models-cite-anthropic-openai-policies/ ;
   https://alphasignal.ai/news/lm-arena-ranks-39-ai-agents-on-safety-anthropic-wins ;
   https://www.tokenpost.com/news/technology/76763
+
+### NVIDIA Model Risk Bench + Microsoft joint risk taxonomy — industry safety-infrastructure buildout for open-weight models (announced 2026-12-01, GTC Washington D.C.) — CONFIRMED (primary: blogs.nvidia.com)
+
+- **CONFIRMED (primary: blogs.nvidia.com/blog/open-model-risk-management-framework/,
+  2026-12-01, Kari Briski; the two GitHub repos below; secondary: Infosecurity
+  Magazine 12/01).** Announced at NVIDIA GTC Washington, D.C. 2026:
+  - **Model Risk Bench** (github.com/NVIDIA/model-risk-bench): a suite bringing
+    together "shared risk definitions, evaluations and targeted post-training" —
+    a practical path from identifying weaknesses to measuring mitigation effects.
+  - **Enterprise Model Risk Management Taxonomy** — developed by **NVIDIA and
+    Microsoft**; risk definitions + evaluation guidance spanning cybersecurity,
+    data protection, content, human-AI interaction, and bias
+    (github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance).
+  - Taxonomy elements **integrated into the Artificial Analysis Safety Index**
+    (artificialanalysis.ai) — an independent leaderboard comparing open-weight
+    and proprietary models through consistent tests; initial focus cybersecurity
+    + content harms; public results for enterprises, private report cards for
+    builders; tests both harmful and legitimate requests so stronger safeguards
+    can be checked against preserving useful behavior.
+- **Open Secure AI Alliance ecosystem contributions** (coalition introduced by
+  NVIDIA July 2026; moved to Linux Foundation stewardship September 2026),
+  across three areas:
+  - *Evaluation/benchmarking:* ALICE (seven open adversarial datasets); Applied
+    Compute (bespoke post-training mitigations); Fleet AI (malicious tool calls,
+    overreach/OverstepBench, sandbox escapes); Gray Swan (~12 benchmarks +
+    Frontier Hazard Tracker + CygNet hardening demonstration on Nemotron 3.5
+    Super VL); Hirundo (geopolitical-alignment benchmark); **Hugging Face
+    (INTIMA companionship benchmark)**; Mercor (Safety Index); Reflection (Iris
+    Safety Evaluations + open-sourced Iris Cyber Probe and Iris Content Guard);
+    Scale AI (DistressBench + FORTRESS + four hardening case studies).
+  - *Post-training/validation:* AfterQuery (sycophancy reduction on Nemotron
+    3.5 Super VL); AI21 (overreliance hardening); Inflection AI (open safety
+    dataset; Nemotron 3 Super); Hirundo (geopolitical-realignment data); Nous
+    Research (information integrity, ideological bias); Prime Intellect (RL
+    validation); Straiker (50 agent environments + paired before/after evals).
+  - *Detection/mitigation:* Cisco (code-security model, tool-call detection,
+    personal-information protection, model provenance, content safety); Goodfire
+    (safety monitors inspecting internal activations, with NVIDIA).
+- **Nemotron Coalition adds ReversingLabs + Veracode** as cybersecurity partners
+  (joining CrowdStrike) — to "contribute data and domain expertise to continue
+  strengthen[ing] US open model performance on cybersecurity tasks" (Nvidia).
+  Veracode founder Chris Wysopal: security "has to be built into that process,
+  not bolted on after."
+- Infosecurity Magazine repeats the pending **NVIDIA–Hugging Face acquisition
+  ($12.93bn)** — consistent with the ~$13B figure already recorded in
+  stakeholders/index.md (Reuters 11/23). HF appears both as acquisition target
+  and OSAI contributor (INTIMA).
+- **Why it matters:** the Scenario-A ("conditional openness — testing for market
+  access") substrate being built voluntarily by industry: a shared taxonomy +
+  evaluations + post-training tooling + integration with an independent index.
+  Connects to the Arena Safety Leaderboard (filed 15:00 run this week) — two
+  complementary safety-measurement efforts, one independent (Arena), one
+  industry-built (Nvidia/Microsoft/OSAI). Deepens the Nvidia dual posture: its
+  lobbying office fights new open-weight rules (federal-legislation) while its
+  VPs signed the OIF anti-TRACE letter and Nvidia builds the safety
+  infrastructure. **Not a tripwire; no indicator moved** — no release, no
+  attribution, no regulation.
+- Sources: https://blogs.nvidia.com/blog/open-model-risk-management-framework/ ;
+  https://github.com/NVIDIA/model-risk-bench ;
+  https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance ;
+  https://artificialanalysis.ai/articles/artificial-analysis-safety-index ;
+  https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries ;
+  secondary: https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/

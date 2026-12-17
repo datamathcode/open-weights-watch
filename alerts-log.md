@@ -2,6 +2,75 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-16 — twenty-seventh monitor run (19:00 ET; 11 RSS items; 3 material)
+
+11 items across queries (open-weights ×5, kill-switch ×2, state-bills ×1,
+platforms ×2, kyc-ai ×1). No feed failures. **No tripwire:** no item names a
+specific open-weight model as the tool used in an intrusion or exploit campaign
+(Astra = capability assessment on a closed model, below row 13's evidence
+ladder; Hydra/OrcaRouter = derivative coverage of the 15:00 filing). **No
+indicator moved** — three filings, all annotation-grade or context. Three
+material filings, two of them backfills of items the monitor had been
+re-surfacing without a verified primary source on file.
+
+- **NVIDIA Model Risk Bench + Microsoft Enterprise Model Risk Management
+  Taxonomy — industry safety-infrastructure buildout for open-weight models —
+  CONFIRMED (primary: blogs.nvidia.com 12/01, Kari Briski + the two GitHub
+  repos; secondary: Infosecurity Magazine 12/01).** Announced at GTC
+  Washington D.C. 2026-12-01: Model Risk Bench suite (shared risk definitions,
+  evaluations, targeted post-training); NVIDIA+Microsoft taxonomy spanning
+  cybersecurity, data protection, content, human-AI interaction, bias;
+  integrated into the Artificial Analysis Safety Index (independent
+  open-vs-closed leaderboard); Open Secure AI Alliance contributions across
+  evaluation (ALICE, Fleet AI, Gray Swan, Hirundo, HF INTIMA, Mercor,
+  Reflection Iris, Scale AI), post-training (AfterQuery, AI21, Inflection,
+  Nous, Prime Intellect, Straiker), detection (Cisco, Goodfire); Nemotron
+  Coalition adds ReversingLabs + Veracode (joining CrowdStrike). Scenario-A
+  substrate built voluntarily; deepens the Nvidia dual posture (lobbying
+  against rules while VPs signed the OIF letter). Filed:
+  safety-evaluations/index.md. Not a tripwire; no indicator moved.
+  https://blogs.nvidia.com/blog/open-model-risk-management-framework/
+
+- **Gov. Pritzker "Day One Agenda" calls for federal AI regulations —
+  CONFIRMED (primary: gov-pritzker-newsroom 11/04; secondary: Capitol News
+  Illinois 11/09) — BACKFILL.** 200-proposal agenda for the incoming
+  Democratic Congress: durable federal privacy law; **federal requirements for
+  AI risk assessment, testing, and monitoring**; data-center efficiency
+  requirements; anti-preemption framing (build on states, do not override).
+  Didech (D-IL) prefers federal catastrophic-risk regulation to a 50-state
+  patchwork; CCIA expects more 2027 proposals. No bill number; no
+  open-weight-specific provisions. Filed: federal-legislation/index.md
+  (Executive/regulatory context, alongside Slotkin 12/7 + Pew 12/9).
+  https://gov-pritzker-newsroom.prezly.com/gov-pritzker-releases-fighting-for-illinois-day-one-agenda
+
+- **OpenAI Astra "cannot rule out critical cyber capabilities" — CONFIRMED
+  (primary: openai.com 2026-08-07) — BACKFILL.** First US-lab statement that
+  it cannot rule out the Preparedness Framework v2 **Critical** cyber
+  threshold (functional zero-days in hardened systems without human
+  intervention, or end-to-end novel attack strategies from a high-level
+  goal); GPT-5.6-Sol had been assessed High. OpenAI paused internal Astra
+  activities not meeting strengthened controls; universal CoT monitoring
+  across agentic applications; weight protections + encryption; government +
+  safety-org testing. Explicitly **not** involved in the July HF exploit
+  (recorded separately). Capability assessment — not an attribution, not a
+  tripwire; supports H.R. 9917 rationale. Filed:
+  capability-withholding/index.md (entry + tracker row).
+  https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/
+
+- Rest duplicate/stale/derivative/out-of-scope: Hydra 1 Flash (OrcaRouter
+  12/16) — derivative of the Perplexity Hydra filing from the 15:00 run
+  (primary already pinned); Amazon Ergo ×2 (ForkLog 12/02, Global Brands
+  Magazine 12/04) — Ergo already recorded at baseline + stakeholder rows;
+  WSJ "Why Companies Are Racing to Build Smaller, Custom AI" (Belle Lin,
+  12/01) — paywalled CIO-journal trend piece, no verifiable new fact beyond
+  the open-model adoption trend already recorded (indicator 10 rows); Foley
+  & Lardner "Blue Wave, New AI Rules?" (11/04) — law-firm analysis of the
+  Democratic Congress, superseded context-wise by the Slotkin/Pew/Pritzker
+  filings above; GIGAZINE Wan 2.1 (Feb 2025) + Unique3D (Jun 2024) — stale
+  (~22 and ~18 months), previously logged stale; Jagran Josh "CM Kamal Yojana
+  e-KYC" (12/14) — Indian state-scheme Aadhaar e-KYC how-to, KYC-query
+  misfire, no AI-model-distribution hook.
+
 ## 2026-12-16 — twenty-sixth monitor run (15:00 ET; 16 RSS items; 4 material)
 
 16 items across queries (open-weights ×4, trace-act ×5, export-controls ×1,
