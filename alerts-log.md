@@ -2,6 +2,159 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-17 — thirtieth monitor run (15:00 ET; 16 RSS items; 5 material)
+
+16 items across queries (open-weights ×11, export-controls ×1, state-bills ×1,
+kyc-ai ×1, cyber-attribution ×1, plus the diff's dropped previous-run items).
+No feed failures this tick (failures.log last entry is 12/16's kill-switch
+429). **No tripwire:** no item names a specific open-weight model as the tool
+used in an intrusion or exploit campaign — the FBI/ARTEX item is about a
+model-agnostic pentest *framework* (already filed; now enriched with the FBI/IC3
+primary source), and Mistral's cyber-index scores are capability measurements,
+not attributions. **No indicator moved** (rows 5 and 14 annotated with
+no-move data points; scenario reading unchanged: A ~45-50%, B above 50%,
+C under 10%). Five material filings: one major open-weight release, one
+hyperscaler-CEO position, one state bill with a weights-protection definition,
+one open-weight security model, one ARTEX primary-source enrichment.
+
+- **Mistral 5 NemoChonk Preview — Nano + Flash open-weight release
+  (12/17/2026) — CONFIRMED (primary: mistral.ai/news/mistral-5/ + HF model
+  cards + reference vLLM repo; secondary: the ~10-item derivative cluster —
+  WIRED, BigGo ×2, The Defiant, Crypto Briefing, Superpower Daily,
+  trendingtopics.eu, OrcaRouter ×2, TestingCatalog, Unite.AI).** Nano: 95.2B
+  total / 6.7B active, MoE (512 routed experts, top-10 + shared), ~58 GiB,
+  runs on ONE H100/H200, 1M context, text+image input, MXFP4. Flash: 422.1B
+  total / 24.1B active, ~241 GiB (8×H100 / 4×H200 / 2×B200 / 2×B300). Both
+  pretrained from scratch (21T / 30T tokens) on the NVIDIA DSX AI Factory
+  Platform — **the first Nemotron Coalition jointly-pretrained models**
+  (Flash data mix 91.31% Mistral / 8.69% NVIDIA), post-trained by Mistral.
+  License: **"Mistral 5 Ecosystem Open-Weight License" (modified MIT)** —
+  MaaS operators and licensees with >$1B aggregate 12-month revenue need a
+  separate agreement: the **third revenue-gated open-weight license on file**
+  (after Fish Audio $500K and Amazon Ergo §3 $20M) and the first from a major
+  European lab. **Voluntary KYC-vetted program**: "KYC partners have access to
+  models in our vetted program where safeguards against dual-use cyber tasks
+  can be safely removed for legitimate purposes" — a private KYC gate inside
+  an open-weight release, one week into the TRACE Act fight. Sovereign
+  cyber-defense framing ("frontier-class cyber defense entirely on their own
+  infrastructure… that can't be taken away"); AA Cyber Index (defensive only)
+  Nano 64.4 / Flash 65.0 vendor-reported; cyber refusal rates 97.7–100%
+  (vendor-reported; external red teaming ongoing). Benchmarks: Flash AA
+  Intelligence Index 40.4 vs DeepSeek V4.1 Flash 1214's 40.6 at 55% of the
+  parameters; Coding Agent Index 43.1 vs DeepSeek's 49.0 — harness-dependent
+  (caveat filed). Pricing $0.21/$0.60 (Flash), $0.105/$0.30 (Nano) per M.
+  **Magnet-link/torrent distribution claim (Crypto Briefing, OrcaRouter
+  headlines): UNVERIFIED RUMOR** — primary HF cards and the release post
+  direct to Hugging Face only; labeled, not restated as fact. Indicator 5
+  considered, NOT triggered (preview, sub-frontier; row names US labs) —
+  row annotated. Filed: platform-distribution/index.md (entry + 2 tracker
+  rows), stakeholders/open-weights-side.md (Mistral row), stakeholders/index.md.
+  https://mistral.ai/news/mistral-5/ ;
+  https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview ;
+  https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+
+- **Andy Jassy (Amazon CEO), All-In Podcast (12/16/2026) — CONFIRMED
+  (primary: episode youtube.com/watch?v=cvQpGNXe4kw; corroborated: Stocktwits
+  12/17 + Yahoo Finance syndication + BigGo Finance + Longbridge).** "I think
+  it would be a very significant mistake to get rid of or to legislate out
+  open weights models" — "one of the greatest mistakes in the history of the
+  country"; concentrating AI power "in just a couple companies is very
+  dangerous"; "the world desperately wants western open models, and we will be
+  making a huge mistake as a country if we fall prey to legislating out open
+  models"; all leading open-weight providers have been Chinese companies —
+  Amazon's Ergo is his stated answer; AWS could exceed $1T annual revenue in
+  10–20 years; on Anthropic (Amazon owns 20–25%): believes Amodei "actually
+  supports open-weight models," the real debate is guardrails/slowing
+  development; on cyber: "That risk is not a theoretical risk." **First
+  sitting CEO of a major hyperscaler on the record against legislating
+  open-weight models away**; tension noted (not resolved): coexists with
+  Amazon's own revenue-gated Ergo §3 license. Filed:
+  stakeholders/open-weights-side.md (Jassy row), stakeholders/index.md.
+  https://www.youtube.com/watch?v=cvQpGNXe4kw ;
+  https://finance.yahoo.com/technology/ai/articles/amazon-sets-1-trillion-revenue-054710246.html
+
+- **NY S10731 "RAISE Act 2.0" (Gounardes + Wright, introduced 10/29/2026;
+  in Senate Rules) — CONFIRMED (primary: nysenate.gov press release + bill
+  page + bill text/sponsor memo; rechecked 12/17).** Amends the RAISE Act
+  (Ch. 699 of 2025). Open-weights-relevant provisions: **new "security risk"
+  definition — unauthorized access to, modification of, or transfer of
+  unreleased frontier-model weights** (the first weights-as-protected-asset
+  hook on file; protects closed weights, does NOT restrict open
+  distribution); compute threshold lowered **10^26 → 10^25 FLOPs** (EU-
+  aligned; would be the lowest threshold on file); "large frontier developer"
+  redefined to >$1B training spend/36 months; DIGIT compute-limitation
+  authority ("pace the frontier," all-developers-at-once, auditor-verified);
+  AG may seek court orders "restricting the deployment, use, or availability
+  of a model within the state"; state-licensed "frontier examiner" third-party
+  audits (from 2029); expanded critical-safety-incident definition (control
+  circumvention, system impairment, near-misses); catastrophic-risk definition
+  expanded (≥50 deaths or >$1B from multiple incidents; government-overthrow
+  attempts); quarterly automated-R&D reporting + 72-hour capability-increase
+  reports; whistleblower extension with $1M/$3M-per-day penalties; officer
+  certification under penalty of perjury; effectiveness tied to Ch. 699
+  (2027-01-01). Stated rationale explicitly cites the **July 2026 OpenAI/HF
+  agent breach** + Google/Meta/Anthropic unauthorized-access reports.
+  Indicator 14: third lead with bill text — cites cyber incidents but
+  regulates frontier developers, not open-weight distribution; row trigger
+  not met; annotated, no move. Codification discrepancy flagged (sponsor memo
+  cites "chapter 96 of the laws of 2026" vs the sweep's Ch. 699/2025 record).
+  Filed: **state-legislation/new-york.md (new state detail file)**,
+  state-legislation/index.md (S10731 row updated).
+  https://www.nysenate.gov/legislation/bills/2025/S10731 ;
+  https://www.nysenate.gov/newsroom/press-releases/2026/andrew-gounardes/sen-gounardes-proposes-major-new-ai-safety-and
+
+- **Aikido Altar — open-weight security model compressed from GLM-5.3
+  (CONFIRMED; Techzine 9/22-24 detailed report + Aikido's own LinkedIn
+  announcement; surfaced via the 12/14 Aikido blog item).** Belgian
+  security company Aikido (Ghent) released Altar: GLM-5.3 compressed
+  1.51 TB → 488 GB (quantization) → **328 GB** (Cerebras REAP expert
+  pruning; 168/256 experts retained per layer), 92% of vulnerability
+  coverage claimed; autonomous pentest on the **Aikido Machine** appliance
+  inside customer infrastructure, **air-gapped-capable**; 4×H200 + vLLM;
+  internal CVE benchmark 60.4% recall vs 61.5% quantized base / 65.6% full
+  model; post-deployment it reportedly found a valid critical-severity vuln
+  in a client pentest. **TRACE derivative-clause observation:** a commercial
+  third-party derivative of a PRC-origin open base (quantization + pruning =
+  weights modification) — the derivative supply chain is now
+  vendor-product-shaped, not just lab-research-shaped. Sovereign/air-gapped
+  cyber-defense demand signal (pairs with Mistral 5's framing and the
+  Reflection/Accenture federal workflow). Not a tripwire (released defensive
+  model). Filed: platform-distribution/index.md (entry + tracker row).
+  https://www.techzine.eu/news/security/144446/belgian-aikido-introduces-altar-a-local-open-weight-security-model/
+
+- **ARTEX — FBI/IC3 primary source located and filed as an enrichment
+  (CONFIRMED).** The TechCrunch item in this diff (11/16, "FBI says Artex AI
+  open source hacking tool used to breach networks in 'under three hours'")
+  traces to the **FBI/IC3 threat overview "ARTEX Autonomous Penetration
+  Testing Framework" (ic3.gov/csa/2026/261113.pdf)** — the primary source
+  behind both it and the already-filed Microsoft advisory (11/25). New
+  agency-level facts added to the model-security entry: privileged access in
+  under three hours; ConnectWise-customer + South Korea financial-industry
+  campaigns; the open-source version "continues to circulate" and remains
+  "widely accessible"; ARTEX powers off hosted frontier LLMs **and
+  open-source/non-US models**; hundreds of publicly exposed password-less
+  Artex systems (11/6); Barracuda rotated credentials. **Still NOT a
+  tripwire** — model-agnostic framework, not a named open-weight model;
+  indicator 13 unchanged. Filed: model-security/index.md (enrichment +
+  sources). https://www.ic3.gov/csa/2026/261113.pdf
+
+Not filed (stale / derivative / commentary / query misfit):
+
+- CSIS "New Export Controls on Remote Access" (11/18) — think-tank commentary
+  on the BIS remote-access IFR (91 FR, effective 2026-11-19) already filed in
+  export-controls/index.md; no new primary fact.
+- Mistral "Workflows for work that runs the business" (4/27, kyc-ai query) —
+  query misfit; product-marketing page, no KYC/weights hook.
+- Remaining ~10 open-weights items are derivative coverage of the Mistral 5
+  release filed above (WIRED, trendingtopics.eu, BigGo ×2, Superpower Daily,
+  OrcaRouter ×3 incl. the "NemoChonk vs Claude Opus 5.5" comparison piece,
+  Crypto Briefing, TestingCatalog, The Defiant) — substance captured in the
+  primary filing; the magnet-link framing labeled UNVERIFIED RUMOR there.
+- Stocktwits/Yahoo Amazon item = the Jassy filing above (same story).
+
+No indicator movement; scenario reading unchanged. Watch/state untouched
+beyond the monitor's own writes.
+
 ## 2026-12-17 — twenty-ninth monitor run (11:00 ET; 28 RSS items; 0 material — quiet tick)
 
 28 items across queries (open-weights ×4, state-bills ×4, platforms ×3,

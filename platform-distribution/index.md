@@ -629,6 +629,143 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf ;
   secondary: https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/
 
+### Mistral 5 NemoChonk (Nano + Flash) Preview — open-weight release, jointly pretrained with NVIDIA (filed 2026-12-17)
+
+- **CONFIRMED (primary: mistral.ai/news/mistral-5/ + HF model cards
+  mistralai/NemoChonk-Nano-95B-A7B-Preview and
+  mistralai/NemoChonk-Flash-422B-A24B-Preview + reference vLLM repo
+  github.com/mistral/Mistral5-NemoChonk-Preview; secondary: WIRED,
+  BigGo Finance, The Defiant, Crypto Briefing, Superpower Daily,
+  trendingtopics.eu, OrcaRouter, TestingCatalog, Unite.AI — the 12/17
+  open-weights cluster was ~10 derivative items on this release).**
+  Mistral released two open-weight **Preview** models on 2026-12-17:
+  **Mistral 5 Nano** (95.2B total / 6.7B active, MoE 512 routed experts
+  top-10 + shared expert, ~58 GiB, runs on ONE H100/H200, 1M-token
+  context, text+image in, MXFP4) and **Mistral 5 Flash** (422.1B total /
+  24.1B active, ~241 GiB, 8×H100 / 4×H200 / 2×B200 / 2×B300, 1M-token
+  context). Both pretrained from scratch (Nano 21T tokens, Flash 30T,
+  two-phase 70/30 curriculum), Muon optimizer, MXFP8, on the **NVIDIA
+  DSX AI Factory Platform** — the first models jointly pretrained with
+  NVIDIA through the **Nemotron Coalition** (Flash data mix: 91.31%
+  Mistral / 8.69% NVIDIA), post-trained by Mistral.
+- **License — "Mistral 5 Ecosystem Open-Weight License" (modified MIT):**
+  free for commercial and non-commercial use, EXCEPT (a) operators giving
+  third parties inference/post-training access with meaningful control
+  over inputs, parameters, or training data ("model-as-a-service") and
+  (b) licensees whose aggregate revenue with affiliates exceeds **$1B**
+  over any consecutive 12 months must sign a separate commercial
+  agreement with Mistral. Internal testing/evaluation/benchmarking and
+  use through Mistral's official products are exempt. This makes Mistral
+  the **third revenue-gated open-weight license on file** (Fish Audio
+  $500K threshold, Amazon Ergo §3 $20M MaaS gate, now Mistral $1B + MaaS
+  gate) — the gate is looser than Ergo's but the first from a major
+  European lab, and the first paired with an explicit **KYC-vetted
+  program**: per the release post, "Know Your Customer (KYC) partners
+  have access to models in our vetted program where safeguards against
+  dual-use cyber tasks can be safely removed for legitimate purposes."
+  A voluntary KYC gate inside an open-weight release — directly relevant
+  to the TRACE Act's compulsory-KYC debate (industry pre-empting the
+  mandate with a private one).
+- **Cyber-defense positioning (primary: release post):** Mistral frames
+  the release as sovereign cyber defense — "the most capable AI models
+  for cyber defense are available only through hosted APIs… with
+  Mistral 5, defenders can run frontier-class cyber defense entirely on
+  their own infrastructure, with capabilities that… can't be taken
+  away." Reported: AA Cyber Index (defensive tasks only — find/patch
+  vulnerabilities, triage, memory-safety fixes; does not test exploit
+  construction): Nano 64.4 preliminary vs GLM-5.3-Flash 49.9; Flash 65.0
+  vs DeepSeek V4.1 Flash 1017 56.8. Refusal rates on cyber benchmarks
+  reported at 97.7–100% ("safest models to date," vendor-reported;
+  external red teaming ongoing, more safety results promised early
+  January). **Evidence-ladder note: these are capability/benchmark
+  measurements, not attributions — no tripwire; indicator 13 unchanged.**
+- **Benchmarks (vendor-reported, Artificial Analysis v5.0.2, max
+  reasoning):** Flash Intelligence Index 40.4 — statistically tied with
+  DeepSeek V4.1 Flash 1214 (40.6) at 422B vs 763B total parameters;
+  Mistral: "clearly outperforming every US-built open-weight model while
+  being significantly smaller"; Nano 35.7 (vs Inkling 2 Small 30.7 at
+  594B). Coding Agent Index: Flash 43.1 in Mistral Vibe vs DeepSeek
+  V4.1 Flash 49.0 in DeepSeek's own harness — harness-dependent, not a
+  harness-independent ranking (Unite.AI flags this; the cards carry the
+  caveat). Pricing: Flash $0.21/M in, $0.60/M out; Nano $0.105/M in,
+  $0.30/M out. Distribution: HF weights + OpenRouter + Mistral API.
+- **Distribution-channel note (label discrepancy):** Crypto Briefing and
+  OrcaRouter headlines describe weights "via magnet links" / "on API and
+  Torrent"; the primary HF cards and Mistral release post direct
+  downloads to **Hugging Face** and make no magnet-link claim. Treated
+  as secondary framing of HF-hosted weights (Mistral has a torrent
+  history — Mixtral 8x7B 2023); **UNVERIFIED RUMOR** as to an official
+  magnet distribution channel. Not a platform action; no indicator 16
+  relevance.
+- **Why it matters for this repo:** (a) the first shipped output of the
+  Nemotron Coalition's joint-pretraining promise (Nvidia row,
+  stakeholders) — a European lab at frontier-adjacent open scale on
+  Nvidia infrastructure; (b) a voluntary KYC-vetted program inside an
+  open-weight license, one week into the TRACE Act fight — evidence for
+  the "private KYC pre-empts public KYC" scenario; (c) the "world
+  desperately wants western open models" supply side, days after Jassy's
+  All-In remarks (stakeholders) — the western-open-weights counterweight
+  to Chinese open models is now Mistral + Nvidia + Amazon Ergo +
+  Thinking Machines + Cloudflare; (d) **indicator 5 considered, NOT
+  triggered**: preview releases, sub-frontier on the AA index (Flash
+  40.4 vs Kimi K3.1 Pro 46.5, GLM-5.4 max), and indicator 5's trigger
+  names US labs — but the row is annotated because the coalition's
+  frontier-aim thesis (Nemotron 4 Super, early 2027) now has a first
+  joint data point.
+- Sources: https://mistral.ai/news/mistral-5/ ;
+  https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview ;
+  https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview ;
+  https://github.com/mistral/Mistral5-NemoChonk-Preview ;
+  secondary: https://www.unite.ai/mistral-ai-releases-two-nemochonk-preview-models-with-1m-token-context/ ;
+  https://www.wired.com (WIRED 12/17, "Cheap Enough to Leapfrog China's"
+  — Google News RSS item, not independently re-fetched)
+
+### Aikido Altar — open-weight security model compressed from GLM-5.3, air-gapped deployment (filed 2026-12-17)
+
+- **CONFIRMED (primary-adjacent: Techzine 2026-09-22/24 detailed report +
+  Aikido's own announcement "Introducing Aikido Altar: the model that
+  makes sovereign security…" on LinkedIn; surfaced via the 12/14
+  Aikido Security blog item "Aikido Altar: open-weight AI for sovereign
+  security"; secondary: beevaults.com, daily.dev, Instagram).** Belgian
+  security company Aikido (Ghent) released **Altar**, an open-weight
+  security model for autonomous penetration testing, deployed on its
+  **Aikido Machine** appliance inside customer infrastructure, including
+  fully air-gapped environments (source code, architecture docs, and
+  unpatched findings never leave the customer network).
+- **Lineage — compressed from Z.ai's GLM-5.3 (PRC-origin open base):**
+  1.51 TB → 488 GB quantization → **328 GB** after Cerebras REAP expert
+  pruning (retains 168 of 256 routed experts per layer); Aikido reports
+  92% of the original's vulnerability coverage. Base reference scores:
+  GLM-5.3 CyberGym 84.5%, ExploitBench 54.4%. Altar on an internal CVE
+  benchmark (32 vulns / 30 repos): 60.4% average recall vs 61.5% for
+  quantized GLM-5.3 and 65.6% for the full model. Pruning used Aikido's
+  own pentest-harness traces + multilingual text; no customer data.
+  Deployment: 4×H200 node + vLLM; weights managed by Aikido. Post-
+  deployment Altar reportedly found a valid critical-severity
+  vulnerability in a production client pentest.
+- **TRACE derivative-clause observation:** a third-party (Belgian)
+  commercial deployment of a derivative of a PRC-origin open base —
+  quantization + expert pruning is a weights modification, squarely the
+  kind of derivation the TRACE Act's derivative clause ("created by
+  fine-tuning… the weights") was written around. Adds Aikido to the
+  GLM-5.3 derivative lineage already on file (Perplexity Hydra
+  post-train; Nemotron 3.5 Decision's Ministral base is Mistral/French,
+  a different lineage). Distinct from Hydra: Altar is defensive
+  (pentest/vuln-finding) tooling, not a general-research release.
+- **Why it matters for this repo:** (a) the sovereign/air-gapped
+  security use case — the demand side of open weights for organizations
+  that cannot send code to third-party APIs (banks, hospitals, OT),
+  pairing with Mistral 5's "cyber defense that can't be taken away"
+  framing and the Reflection/Accenture air-gapped federal workflow;
+  (b) another PRC-base derivative in a commercial security product —
+  the derivative-clause supply chain is now vendor-product-shaped, not
+  just lab-research-shaped; (c) **not a tripwire**: Altar is a released
+  defensive model, not a named model attributed in an intrusion.
+  Indicator 13 unchanged.
+- Sources: https://www.techzine.eu/news/security/144446/belgian-aikido-introduces-altar-a-local-open-weight-security-model/ ;
+  https://www.linkedin.com/pulse/introducing-aikido-altar-model-makes-sovereign-security-dyzkf ;
+  https://huggingface.co/zai-org/GLM-5.3 (base)
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
@@ -658,3 +795,5 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | Mozilla × Mistral: Firefox Smart Window (beta) ships Mistral Small 4 (Apache 2.0) as recommended model in FR/US/CA, UK/DE later; zero data retention; multi-model picker (Gemini, Qwen, Mistral, others) as anti-lock-in differentiator; ~200K MAU reach (Cybernews via InfoQ) | Firefox / Mozilla (consumer browser) | 2026-09-16 (announcement); InfoQ re-cycle 11/27 surfaced 12/16 | **CONFIRMED (primary: mistral.ai/news/mistral-x-mozilla/)**; voluntary open-weight consumer-distribution channel; Qwen in picker (origin observation) | mistral.ai/news/mistral-x-mozilla (above) |
 | Amazon FAR Ora: 9B open-weight VLA robot model (reasons in words, dual-arm 30 Hz control); Qwen3.5-9B finetune base; unrestricted Apache 2.0 (vs Ergo §3 gate); BF16/FP8/NVFP4 + 1B DFlash2 checkpoints; HF Space demo; paper/training code "coming soon" | Amazon FAR (own weights on HF) | 2026-12-15/16 (cards live; API-verified) | **CONFIRMED (primary: HF cards + API)**; open weights reaching embodied AI; sub-frontier (indicator 5 not triggered); TRACE derivative-clause observation (Qwen base) | huggingface.co/Amazon-FAR/Ora-BF16 (above) |
 | Perplexity Hydra 1 Flash: MIT-licensed open-weight 321B MoE multi-agent research model, pure-RL post-train of zai-org/GLM-5.3-Flash (rank-32 LoRA); open Rust harness/CLI; team scaling 1→4 peers WANDR 65.5%→80.6%; Vals AI independent legal/finance evals; benchmark-lookup audit disclosed (72.7% flagged rollouts) | Perplexity (own weights on HF) | 2026-12-16 | **CONFIRMED (primary: Perplexity blog + HF card)**; voluntary open-weight distribution by a US lab on a PRC-origin open base (TRACE derivative-clause observation); sub-frontier post-train (indicator 5 not triggered) | perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research; huggingface.co/perplexity-ai/hydra-1-flash (above) |
+| Mistral 5 NemoChonk Preview (Nano 95.2B/6.7B active, single-H100; Flash 422.1B/24.1B): first Nemotron Coalition jointly-pretrained models (NVIDIA DSX AI Factory); "Mistral 5 Ecosystem Open-Weight License" (modified MIT; MaaS-operator + $1B-revenue gates); **KYC-vetted program for dual-use cyber tasks**; AA Cyber Index defensive scores 64.4/65.0 (vendor-reported); Flash AA Intelligence Index 40.4 vs DeepSeek V4.1 Flash 40.6 | Mistral (own weights on HF + OpenRouter + API) | 2026-12-17 | **CONFIRMED (primary: mistral.ai/news/mistral-5/ + HF cards)**; third revenue-gated open-weight license on file; voluntary KYC gate inside an open-weight release; magnet-link distribution claim = UNVERIFIED RUMOR (HF is the primary channel); indicator 5 considered, not triggered (preview, sub-frontier) | mistral.ai/news/mistral-5; huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview; huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview (above) |
+| Aikido Altar: open-weight security model compressed from Z.ai GLM-5.3 (1.51TB→488GB→328GB via quantization + Cerebras REAP pruning; 92% vulnerability coverage claimed); autonomous pentest on the Aikido Machine appliance, air-gapped-capable; 4×H200 + vLLM | Aikido Security (Ghent, BE; weights managed by Aikido) | 2026-09-22/24 (report); blog re-surfaced 12/14 | **CONFIRMED (Techzine detailed report + Aikido announcement)**; TRACE derivative-clause observation (commercial derivative of a PRC-origin open base); sovereign/air-gapped cyber-defense demand signal; not a tripwire (released defensive model) | techzine.eu/news/security/144446; linkedin.com/pulse/introducing-aikido-altar (above) |

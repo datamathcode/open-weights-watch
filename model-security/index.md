@@ -104,8 +104,28 @@ legislation, export-control, or distribution-policy folders.
   framework, not a specific open-weight model as the campaign's tool — the model
   behind ARTEX is configurable and unnamed. Evidence ladder: tooling/adversary
   tradecraft, below Tier-1 capability claims. Indicator #13 unchanged.
+- **12/17 enrichment — FBI/IC3 primary source located (CONFIRMED):** the FBI's
+  IC3 published "Threat Overview of ARTEX Autonomous Penetration Testing
+  Framework" (ic3.gov/csa/2026/261113.pdf), corroborating Microsoft's account and
+  adding agency-level facts: ARTEX-linked intrusions progressed from initial
+  targeting to **privileged access in under three hours**; campaigns include a
+  widespread hack of **ConnectWise customers** and intrusions across **South
+  Korea's financial industry** (blamed in large part on weak defenses — no MFA);
+  the FBI says the previous open-source version **continues to circulate and
+  remains "widely accessible"**; hackers connect ARTEX to hosted frontier LLMs
+  (Anthropic, OpenAI) **as well as open-source and non-US models**. TechCrunch
+  (11/16) adds: Barracuda "assumed the worst" and rotated customer credentials
+  after possible ARTEX-driven access to credential stores, and researchers found
+  **hundreds of publicly exposed, password-less Artex systems** (11/6 report) —
+  including the system used against South Korea. The TechCrunch item surfaced in
+  the 12/17 cyber-attribution feed; the FBI CSA is the primary source behind
+  both it and the Microsoft advisory. **Still NOT a tripwire** — ARTEX is a
+  model-agnostic framework, not a named open-weight model. Indicator #13
+  unchanged.
 - Sources:
   https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/ ;
+  https://www.ic3.gov/csa/2026/261113.pdf (FBI/IC3 threat overview, primary);
+  https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/ ;
   related Microsoft posts: Storm-0940 ConnectWise (10/21), Storm-3358 financial
   sector (11/6), North Korea tradecraft (10/29);
   https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors

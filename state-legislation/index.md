@@ -41,7 +41,7 @@ include making weights available — the indirect open-weights hook.
 |---|---|---|---|
 | CA | SB 53 | 10^26 FLOP threshold; "deploy" includes making weights available | Enacted (2025 cluster law) |
 | NY | RAISE Act (S6953-B) | Frontier safety; 72-hr incident reporting; signed 2025-12-19 | Enacted, eff. 1/1/2027 |
-| NY | S10731 | State compute throttling | Pending |
+| NY | S10731 | "RAISE Act 2.0": DIGIT compute throttling ("pace the frontier"); 10^25 FLOP threshold (down from 10^26, EU-aligned); new "security risk" definition = unauthorized access to/transfer of **unreleased** frontier-model weights; state-licensed "frontier examiner" audits; cites July 2026 agent breach — see [new-york.md](new-york.md) | Pending (Senate Rules) |
 | IL | SB 315 | First-in-nation annual independent third-party audits (signed 2026-07-06) | Enacted |
 | CT | PA 26-15 (CART Act) | Signed June 2026 (date discrepancy June 2 vs May 11 — flagged) | Enacted |
 | NJ | A5275 | Frontier model provisions | Pending |
