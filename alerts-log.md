@@ -2,6 +2,69 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-18 — thirty-third monitor run (11:00 ET; 8 items; 1 material)
+
+Monitor reported 8 new items. No feed failures. **No tripwire:** no item
+names a specific open-weight model as the tool used in an intrusion — the
+Cybernews Mistral 5 piece is a release/capability story (AA Cyber Index
+defensive scores; models "outperformed only by GPT-6 Sol" on the defensive
+index), and the ARTEX references in the TRACE coverage are the already-filed
+model-agnostic framework (Microsoft 11/25 + FBI/IC3, both below the evidence
+ladder per the 12/17 enrichment). **No indicator moved**; scenario reading
+unchanged (A ~45-50%, B above 50% (~55%), C under 10%).
+
+One material filing — a provenance/status update, not new substance:
+
+- **TRACE Act (H.R. 11301) introduced text now posted on congress.gov —
+  CONFIRMED (primary).** The repo's 12/11 note said the text page still
+  showed "text has not been received" (GPO posting delay); the text was
+  then held only via the sponsor-office copy. As of 12/18 the introduced
+  text is live on congress.gov (XML/HTML/TXT/PDF, "Shown Here: Introduced
+  in House (12/09/2026)") and via GPO govinfo
+  (https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm).
+  Fetched and compared: text matches the 12/11 sponsor-office copy
+  (Sec. 2(f)(5) covered-model definition, $50K/$10K penalties, safe harbor,
+  data-protection subsections all present). congress.gov all-actions still
+  shows 2 actions (introduced + referred to E&C, both 12/09) — no hearing,
+  markup, floor action, or Senate companion. Updated
+  `federal-legislation/index.md` (tracker row + text-analysis section);
+  indicator 1 annotated, no move. Linuxiac's 12/18 anti-TRACE piece
+  supplied the govinfo link that prompted the recheck; the OIF letter it
+  describes was filed 12/16 (161-signatory roster recheck 12/17).
+
+Not filed (reviewed, with reasons):
+
+- **TechTarget "Open-weight AI takes aim at observability agent costs"
+  (12/18)** — Grafana Labs O11y-1 Flash (released 12/10) + Gavel-1 decision
+  models; commentary/analyst quotes (Omdia, New Belgium) + Gartner 2028
+  projection. Grafana open-weight models already on file (12/14 filing);
+  no new primary fact.
+- **Cybernews "Mistral delivers surprisingly good AI models excelling at
+  cyber defense" (12/18)** — derivative of the Mistral 5 NemoChonk Preview
+  filed 12/17 (cf80cf9). Adds AA Cyber Index detail (both models
+  outperformed only by GPT-6 Sol on the defensive index; Flash 40 vs
+  DeepSeek V4.1 Flash 40.6 Intelligence Index) — secondary aggregation of
+  the already-pinned AA report; capability framing, not an attribution.
+- **Technology Org "Mistral 5 Nano and Flash Arrive as Open-Weight Previews
+  Built With Nvidia" (12/18)** — derivative of the same 12/17 filing.
+- **LinkedIn "Amazon shifts AI strategy with open-weights Ergo model"
+  (12/01)** — stale re-crawl; Ergo release + §3 license already on file
+  (baseline + 12/15 license entry).
+- **Android Headlines "Downloading Open-Source AI Models Would Require
+  Real-Name ID Checks" (12/10)** — TRACE Act coverage; bill + text analysis
+  already on file. The Check Point "$700 two-week ARTEX campaign" figure it
+  cites could not be pinned to a primary Check Point source this run
+  (search returned nothing relevant) — not restated as fact; noted here
+  only as an unpinned secondary claim.
+- **Newswav "China hits back at US bill to register Chinese AI users"
+  (12/10)** — PRC MFA response (Mao Ning) already CONFIRMED on file
+  (federal-legislation/index.md, "PRC MFA, Dec 10, 2026" entry); AFP
+  syndication, no new content.
+- **Superpower Daily "AI fanfiction site shuts down after author backlash
+  over scraped stories" (11/03)** — stale (Nov 3) and out of scope:
+  copyright/platform content-moderation story, not an open-weight
+  distribution action; query misfit (platforms).
+
 ## 2026-12-18 — thirty-second monitor run (07:00 ET; 24 unique items; 2 material)
 
 Monitor reported 26 new items (25 displayed); 24 unique guids after

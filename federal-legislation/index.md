@@ -88,7 +88,7 @@ https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-a
 
 | Bill | Short title | Sponsor | Scope | Status | Open-weights effect |
 |---|---|---|---|---|---|
-| H.R. 11301 | TRACE Act | Gottheimer (D-NJ) + Moolenaar (R-MI) | FOREIGN-targeted: foreign-entity-of-concern gate + derivative clause + covered-use declaration | Introduced 12/09/2026; referred E&C; official title posted 12/10; **full introduced text obtained 12/11** from sponsor's office (GPO print 12/07; congress.gov posting pending) — see text-analysis section. **12/17 recheck:** congress.gov still shows 2 actions (introduced + referred, 12/09) — no floor action; the "House Passes 2 Bills…KYC Rules to Online Platforms that Use Certain AI Models" headline (Credit Union Daily 12/17) is misleading: the bill the House passed 12/16 by voice vote was the Safe Access to Cash Act (S. 3798, ATM crimes); the AI half is PYMNTS/Tom's Hardware synthesis of pending bills | KYC registration for uploads/downloads on platforms (HF, GitHub named in press); $50K/$10K fines CONFIRMED in text; US-origin models covered only via derivation or covered-use declaration |
+| H.R. 11301 | TRACE Act | Gottheimer (D-NJ) + Moolenaar (R-MI) | FOREIGN-targeted: foreign-entity-of-concern gate + derivative clause + covered-use declaration | Introduced 12/09/2026; referred E&C; official title posted 12/10; **full introduced text obtained 12/11** from sponsor's office (GPO print 12/07; **congress.gov text posted 12/18**) — see text-analysis section. **12/17 recheck:** congress.gov still shows 2 actions (introduced + referred, 12/09) — no floor action; the "House Passes 2 Bills…KYC Rules to Online Platforms that Use Certain AI Models" headline (Credit Union Daily 12/17) is misleading: the bill the House passed 12/16 by voice vote was the Safe Access to Cash Act (S. 3798, ATM crimes); the AI half is PYMNTS/Tom's Hardware synthesis of pending bills | KYC registration for uploads/downloads on platforms (HF, GitHub named in press); $50K/$10K fines CONFIRMED in text; US-origin models covered only via derivation or covered-use declaration |
 | H.R. 10152 | Open-Source AI Leadership Act | Evans (R-CO) | FOREIGN-targeted + pro-US-open | **Ordered reported by E&C 26-21 (9/16/2026)**; CBO score 12/1/2026; **Senate companion introduced by Sen. Cotton (R-AR) 12/10/2026** (cotton.senate.gov press release + bill-text PDF; S. number not yet located on congress.gov as of 12/17) | Commerce risk assessments of China/Iran/NK/Russia open models; **Sec. 4 bars banning/restricting any open model**; Cotton companion: Commerce to support adoption of U.S. open AI models + publish foreign-adversary-model adoption risks |
 | H.R. 9917 | AI Kill Switch Act | Lieu (D-CA) + Moran (R-TX); 15 cosponsors | GENERAL via DHS rulemaking | Introduced 7/23/2026; Homeland subcommittee | Shutdown capability; weights-availability a rulemaking factor; personal/academic/non-commercial exemption; "open-weight" never appears in text |
 | S. 5471 | AI Systems Transparency Act | Coons + Britt/Schatz/Lankford | GENERAL (transparency) | Introduced 9/23/2026; Senate Commerce | First Senate definition of "open weight model"; FTC disclosure duties at ≥1M US monthly users (≥100K if minors) |
@@ -113,7 +113,13 @@ text here"): https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/
 [hr11301-trace-act-introduced-text.pdf](hr11301-trace-act-introduced-text.pdf)
 (sha256 a00719b9d3c3caf16ff66770c9227c9bf43823e35cd181d0a777e4ac31fd3823).
 congress.gov text page still shows "text has not been received" as of
-12/11 (GPO posting delay). **CONFIRMED — primary.**
+12/11 (GPO posting delay). **12/18 update (CONFIRMED — primary):** the
+introduced text is now posted on congress.gov (XML/HTML/TXT/PDF, "Shown Here:
+Introduced in House (12/09/2026)") and via GPO govinfo
+(https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm).
+Text matches the 12/11 sponsor-office copy. congress.gov still shows 2 actions
+(introduced + referred, both 12/09) — no hearing, markup, or floor action;
+indicator 1 does not move. **CONFIRMED — primary.**
 
 ### Coverage gate is origin-targeted, not origin-neutral
 
