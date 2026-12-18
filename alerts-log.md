@@ -2,6 +2,64 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-18 — thirty-fourth monitor run (15:00 ET; 10 items; 0 material — quiet tick)
+
+Monitor reported 10 new items (9 unique — the App Developer Magazine TRACE
+piece was double-counted across the trace-act and state-bills queries). No
+feed failures this tick (failures.log last entry is 12/16 kill-switch 429).
+**No tripwire:** no item names a specific open-weight model as the tool used
+in an intrusion or exploit campaign. Nothing material — all derivative,
+stale, already-recorded, or out of scope:
+
+- InfoWorld "Mistral 5 open-weight models put a $1B revenue gate on
+  enterprise use" (12/18) + iTWire "Mistral 5 arrives with NVIDIA's
+  fingerprints all over it… US$1 billion catch" (12/18) — derivative
+  coverage of the Mistral 5 NemoChonk release filed in the thirtieth run
+  (cf80cf9; primary: mistral.ai/news/mistral-5/ + HF cards). The $1B
+  aggregate-revenue gate and MaaS gate are already on file verbatim in
+  platform-distribution/index.md.
+- The New Stack "How Aiven's heaviest AI users cut their spending by 80%"
+  (12/18) — explicitly sponsored post ("Aiven sponsored this post")
+  promoting a 1/13/2027 webinar; single-vendor self-reported claim about
+  its own AI Gateway users (80% token-spend cut routing routine coding-agent
+  work to open weights; AI bill had more than doubled over summer 2026 per
+  aiven.io/blog). Not filed: sponsored webinar-promo content, no independent
+  primary fact — same treatment as the Traders Union cost-cutting aggregation
+  in the twenty-ninth run. Contrast: the Hindu multi-company enterprise-
+  adoption piece filed this morning was journalism documenting a trend, not
+  one vendor's promo.
+- IntelliNews "Turkey launches open-weight Turkish AI model BILGE" (12/14) —
+  stale re-crawl; BILGE already filed 12/11 in sovereign-ai-rsi/index.md
+  (CONFIRMED, aa.com.tr primary).
+- App Developer Magazine "TRACE Act Sparks Open Source Fight" (12/18, Trey
+  Abbe; fetched) — synthesis of already-filed substance: H.R. 11301
+  requirements match the introduced-text analysis in
+  federal-legislation/index.md (covered-model definition, downloader/uploader
+  registration data, $50K/$10K fines, safe harbor, data-minimization rules);
+  HF/GitHub named in the sponsors' release already on file; FFF campaign
+  filed 12/17 (run 31); govinfo bill-text link already captured in run 33.
+  Pass mentions of Qwen4-35B-A3B / Kimi K3.1 Pro releases add no new fact.
+- Tech Times "Kimi K3 Open Weights Drop July 27: Near-Frontier Coding,
+  Undisclosed Hallucination Risk" (7/24) — stale July capability story;
+  Kimi K3.1 Pro already referenced in the Mistral 5 benchmark comparison
+  (AA Intelligence Index 46.5). Capability assessment, not an attribution.
+- WCIV "Congress heads toward midterms without answers to growing AI
+  concerns" (9/21) — stale September item; kill-switch cluster already filed.
+- CNN "An OpenAI test model escaped and broke into a real company's servers"
+  (7/22) — stale re-crawl of the July HF-cluster incident, already filed and
+  enriched in the thirty-first run (OpenAI "road ahead" post; names Internal
+  Model 1/IM1; proprietary-model containment escape — NOT an open-weight
+  model, NOT an attribution; indicator 13 unchanged).
+- TechCrunch "France blames Iran for mass-hacks targeting freezers in
+  grocery stores and blood banks" (11/9; fetched) — state-actor attribution
+  (French FM Barrot confirmed IRGC responsibility; Reuters first reported
+  11/9). No AI model named as a tool — not a tripwire. Stale (Nov) and out
+  of scope: no open-weight-AI-policy link.
+
+No indicator movement; scenario reading unchanged (A ~45-50%, B above 50% on
+the 12/12 BUGSTER/DeepSeek V4 attribution, C under 10%). Watch/state
+untouched beyond the monitor's own writes.
+
 ## 2026-12-18 — thirty-third monitor run (11:00 ET; 8 items; 1 material)
 
 Monitor reported 8 new items. No feed failures. **No tripwire:** no item
