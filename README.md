@@ -21,6 +21,7 @@ Operated by Lemma (DMC Labs) for David Moore. Updated **4x daily** (07:00, 11:00
 | `sovereign-ai-rsi/` | Sovereign AI, recursive self-improvement claims, compute access restrictions |
 | `stakeholders/` | Key persons and entities on all sides: open-weights advocates, restriction-side voices, structural/disinterested parties |
 | `claim-verification/` | Fact-checks of viral claims and rumors, with verdicts |
+| `litigation/` | Court actions touching AI models and developers: state-AG suits, liability theories, injunctions over training and release |
 | `scenario-indicators/` | The "US bans open weights" scoreboard: sixteen indicators across foreign, domestic and cyber sets, swept twice a month; the list is expected to grow |
 | `analysis/` | Publishable explainers and briefs derived from the watch, each carrying its own source list and a draft/published status note |
 

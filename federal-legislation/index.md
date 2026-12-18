@@ -70,6 +70,19 @@ https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-a
   Carmack (→ primary-pinned, resolves part of gap 6); Masad still absent.**
   https://openintelligence.foundation/protect-open-models/ ;
   https://mlq.ai/news/open-intelligence-foundation-urges-congress-to-reject-trace-act/
+- **12/16-17/2026: parallel state-level pressure — multistate AG lawsuit
+  filed 12/16** (RI, KY, NM, NH; D.R.I.) against entities associated with
+  Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX, plus Chinese
+  companies **Alibaba, DeepSeek, Moonshot AI, and Z.ai**; seeks to halt
+  training/release of new high-risk AI pending independent safety
+  verification, with an expedited preliminary-injunction motion directed at
+  the five U.S. companies. First state suit naming PRC open-weight labs as
+  defendants; the complaint's factual basis includes the July 2026 HF
+  incident and the defendants' own safety disclosures. Not legislation —
+  no indicator moves. **New folder `litigation/` created for court actions
+  (README row added).** Filed in litigation/index.md.
+  https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent ;
+  secondary: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models
 
 ## Bill tracker (verified 2026-12-10)
 

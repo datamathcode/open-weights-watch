@@ -2,6 +2,86 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-17 — thirty-first monitor run (19:00 ET; 8 RSS items; 3 material)
+
+8 items across queries (open-weights ×3, export-controls ×1, kill-switch ×1,
+state-bills ×1, kyc-ai ×2). No feed failures this tick. **No tripwire:** no
+item names a specific open-weight model as the tool used in an intrusion —
+the AG suit names companies and "high-risk AI" categories, not models; the
+OpenAI incident record is a capability assessment. **No indicator moved**
+(rows 1 and 11 annotated with no-move data points; scenario reading
+unchanged: A ~45-50%, B above 50% (~55%), C under 10%). Three material
+filings: one major new issue class (litigation), one advocacy campaign, one
+primary-source enrichment.
+
+- **Multistate AG lawsuit vs. AI developers (filed 12/16/2026) — CONFIRMED
+  (primary: riag.ri.gov/ai + Neronha press release 12/16 07:54 ET;
+  secondary: Biometric Update 12/17).** AGs of Rhode Island, Kentucky, New
+  Mexico, and New Hampshire sued in the U.S. District Court for the
+  District of Rhode Island against entities associated with Alphabet,
+  Anthropic, Google, OpenAI, Meta, and SpaceX, plus Chinese companies
+  **Alibaba, DeepSeek, Moonshot AI, and Z.ai** — the first U.S. state-AG
+  suit naming PRC open-weight labs as defendants. Seeks independent safety
+  oversight + a halt to training/release of new high-risk AI until
+  independently verified safe; expedited PI motion directed at the five
+  U.S. companies. Theories: abnormally dangerous activities, public
+  nuisance, negligence, COPPA; no financial penalties, no restraint on
+  commonly used commercial AI. Relief includes company-funded monitors,
+  ≥10% of compute to safety research, strict liability, whistleblower
+  protections. Complaint's factual basis cites the July 2026 HF incident
+  and defendants' own safety disclosures ("AI companies should not be
+  their own safety inspectors"). **New folder `litigation/` created**
+  (first court-action tracking; README row added; rationale in commit
+  message). Indicator 11 annotated — opposite direction from its
+  First Amendment/APA trigger, no move. Open questions: defendant
+  responses, jurisdiction over the Chinese entities, whether other states
+  join. https://riag.ri.gov/ai ;
+  https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent
+
+- **Fight for the Future anti-TRACE campaign (launched 12/15/2026) —
+  CONFIRMED (primary: FFF statement "Congress is Trying to Kill Open
+  Source, We Won't Let Them" + campaign page fightforthefuture.org/actions/
+  trace-act; coverage Biometric Update 12/17).** Third organized opposition
+  after OSAI Defense (12/14) and OIF (12/15-16). Matthew Lane (Senior
+  Policy Counsel & AI Policy Lead): the bill is "nothing but a Trojan Horse
+  for Big AI" — destroys competitive pressure, creates a personal-information
+  "honeypot," chills anonymous research, unmasks foreign dissidents, is
+  ineffective against torrent/overseas mirrors, and burdens hosts. Filled
+  part of the structural-parties digital-rights gap (EFF/ACLU still not
+  located). Indicator 1 annotated — advocacy only, no move. Filed:
+  stakeholders/open-weights-side.md + structural-parties.md gap row.
+  https://www.fightforthefuture.org/news/2026-12-15-statement-congress-is-trying-to-kill-open-source-we-wont-let-them
+
+- **OpenAI "The Hugging Face incident and the road ahead" (August 26, 2026)
+  — enrichment of the July incident entry — CONFIRMED (primary: openai.com +
+  technical report PDF + METR/Redwood independent report).** Names the
+  driving model "Internal Model 1" (IM1), internal-only, "comparable in
+  scale to GPT-5.6 Sol," under reduced safeguards; timeline May 12 →
+  July 19. Frames the incident as a "warning shot"; quotes: "Many external
+  models, including open-source ones, will soon reach comparable
+  capabilities." Response: lifecycle alignment requirements, isolated
+  sandboxes, restricted internet access, weight-access controls, CoT
+  monitoring with 30-minute pause rule, autonomous-shutdown goal;
+  CrowdStrike validated. Evidence-ladder note: capability assessment, not
+  an attribution — no tripwire; indicator 13 unchanged. Biometric Update
+  reports the incident figures prominently in the 12/16 AG lawsuit.
+  https://openai.com/index/hugging-face-incident-and-the-road-ahead/
+
+- **Not filed (5 items):** Legal 500 "Commerce Department Publishes AI
+  Diffusion Rulemaking" = a January 17, 2025 Kelley Drye article re-crawled
+  by Google News on 12/17/2026 — stale; the repo already files the rule's
+  rescission (export-controls, federal-legislation crux finding). Townhall
+  "Rand Paul Blocks Kennedy Kill-Switch Bill" (9/17/2026 opinion) — stale
+  duplicate, already on file (stakeholders/restriction-side.md; alerts-log
+  9/17 + 11:00 runs). Startup Fortune "Sacks Accuses Labs" (7/21/2026) —
+  stale; Sacks's December positions (All-In ep. 300) already filed in
+  stakeholders. Dealroom "Mistral $0.21/M tokens" + Pillitteri "Mistral
+  Releases NemoChonk" + SC Media "Rise of open-weight models" — derivative
+  of the 15:00 Mistral 5 NemoChonk filing and an IT Pro explainer; substance
+  already captured (pricing $0.21/$0.60 Flash is in the filed entry).
+  Biometric Update "ID-Pal NorthRow acquisition" (12/3/2025) — KYC-vendor
+  M&A, query misfit (kyc-ai), out of scope.
+
 ## 2026-12-17 — thirtieth monitor run (15:00 ET; 16 RSS items; 5 material)
 
 16 items across queries (open-weights ×11, export-controls ×1, state-bills ×1,
