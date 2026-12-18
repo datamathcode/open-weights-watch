@@ -125,6 +125,69 @@ consensus, compute-access restrictions, export of training infrastructure.
   (TRACE Act H.R. 11301, SAFE AI draft) mounts.
 - Source: https://www.businessworld.in/article/india-must-build-open-weight-ai-models-cybersecurity-could-be-a-use-case-637926
 
+### BharatGen releases Param 2 Embedding 1B — open weights, Apache 2.0 (2026-12-16) — CONFIRMED (primary: bharatgen.com blog)
+
+- **BharatGen** (IIT Bombay-led, IndiaAI Mission; see the 12/12 India entry
+  above) released **Param 2 Embedding 1B** on 16 December 2026: a 1.42B
+  parameter bidirectional embedding model covering English and all 22
+  scheduled Indian languages, with public weights on Hugging Face
+  (`bharatgenai/Param2-Embedding-1.4B`) under **Apache 2.0**.
+- Vendor-reported benchmarks (own evaluation against the 12/12/2026 public
+  MTEB leaderboard snapshot): MTEB(Indic, v1) task mean **79.97** — would
+  rank 1st of 235 models, ahead of open embedding models up to 19x its size
+  (FlowVec-v2 7.57B at 78.96; Qwen3-Embedding-8B at 76.10); **688
+  documents/sec indexed on one H100** (6.3x the next-highest scorer);
+  embedding truncatable 2048→256 with minimal loss (79.97→79.12, still
+  rank 2 of 235). Disclosed limitations: weaker on retrieval (89.9 vs
+  Qwen3-Embedding-8B's 94.7) and similarity (62.4 vs best 84.8); mid-table
+  on English MTEB(eng v2) (68.62, ~46th of 366).
+- License note: BharatGen's earlier **Param2-17B-Thinking** carried a
+  non-commercial license (12/12 entry above); this release is fully
+  permissive — a supply-side liberalization within India's sovereign stack.
+  Part of the **Param 2** family launched at the India AI Impact Summit, New
+  Delhi (https://bharatgen.com/blogs/param2-what-we-built/).
+- **Relevance:** another non-US sovereign open-weight release (alongside
+  Türkiye BILGE 12/11 and the Mistral 5 Nemotron Coalition partnership
+  12/17) — sovereign-AI supply keeps expanding while TRACE Act H.R. 11301
+  and the SAFE AI draft press on the US side. Indicator #5's trigger names
+  US labs — no move. Candidate indicator 4 (sovereign adoption standardized
+  on a Chinese base model) not met — BharatGen trains its own models.
+- Sources: primary https://bharatgen.com/blogs/introducing-param-2-embedding-model/ ;
+  weights https://huggingface.co/bharatgenai/Param2-Embedding-1.4B ;
+  secondary (DQ, 12/18) "BharatGen launches open-weight AI model for
+  multilingual search."
+
+### Indian enterprises route routine workloads to open weights — The Hindu (2026-12-18) — REPORTED (secondary; corporate claims)
+
+- The Hindu (Balasubramanyam C.P., published 12/18/2026) documents Indian
+  enterprises adopting **hybrid AI strategies**: routine work (document
+  extraction, search, boilerplate code) routed to open-weight models,
+  frontier models reserved for complex reasoning — drivers: cost, data
+  sovereignty/control, reduced vendor dependence.
+- Named-source data points (corporate claims via journalism, not
+  independently verified): **Coforge** (Ashish Kumar, Global Head of Cloud
+  and AI Infrastructure) cited an anonymised fintech client whose monthly
+  frontier-model bill reached **$3M** by August; after shifting **>90% of
+  requests** to customized open-weight models, total cost of ownership fell
+  **~70%**. **Wipro** (Bindu Sunil, Chief Platform Officer): "Most large
+  enterprises now run several models side by side and keep the proprietary
+  ones for work where quality matters most." **SAIGroup India** (Kalyan
+  Kolachala, MD): only 10–20% of enterprise workloads may require the most
+  capable models; fine-tuning + distillation on own data; model routers
+  direct requests by complexity.
+- Survey context cited in the piece: 2024 Economist Impact survey
+  (Databricks-commissioned, 87 Indian technical executives): 39% deploying
+  open-source models in production; Esya Centre (Jan 2025, 50 businesses):
+  70% used open-source models, 54% hybrid; CCI citing a NASSCOM study: 43%
+  of gen-AI startups use hybrid architectures.
+- **Relevance:** demand-side adoption evidence from the largest
+  open-weight-adjacent IT-services ecosystem; complements the 12/12 India
+  supply-side entry (Poonen/BharatGen/Sarvam/Fractal) and the Vercel /
+  OpenRouter routing proxies (indicator 10). Adoption trend, not a
+  government or platform action — no indicator trigger met (indicator 10 is
+  a US-routing proxy).
+- Source: https://www.thehindu.com/business/Industry/open-weight-ai-emerge-as-new-cost-effective-workhorses-of-indian-firms/article71827541.ece
+
 ### DeepSeek discloses RSI-oriented work with the V4.1-Flash-1214 open release (2026-12-14) — CONFIRMED disclosure via SCMP
 
 - Alongside the 12/14 release of **DeepSeek-V4.1-Flash-1214** (763B, MIT —
@@ -200,3 +263,5 @@ consensus, compute-access restrictions, export of training infrastructure.
 | India open-weight push (industry) | 2026-12-12 | Cohesity CEO Poonen: India must build open-weight models; ecosystem snapshot (Sarvam, BharatGen, Fractal, Gnani.ai, Tech Mahindra) | businessworld.in (above) |
 | DeepSeek RSI disclosure + V4.1-Flash-1214 MIT release | 2026-12-14 | First PRC-lab RSI work disclosure tied to an open release (autonomous kernel-writing tests for Ascend 950DT); joint Nvidia + Ascend training disclosed; released without safety-eval info; runs against the Tencent/MiniMax delay current | scmp.com; huggingface.co (above) |
 | AFS × Reflection sovereign open-weight SI partnership | 2026-12-02 | Reflection "First Preferred Public Sector Partner"; Beam + co-developed customized models for U.S. federal agencies incl. an air-gapped national-security mission workflow; 5,000+ AFS engineers get Beam access; early access to future Reflection models | newsroom.accenture.com (above) |
+| BharatGen Param 2 Embedding 1B open-weight release | 2026-12-16 | IIT Bombay-led BharatGen; 1.42B embedding model, English + 22 scheduled Indian languages; Apache 2.0 weights on HF (first fully permissive BharatGen release vs non-commercial Param2-17B-Thinking); vendor-reported #1 of 235 on MTEB(Indic v1), 688 docs/sec on one H100 | bharatgen.com (above) |
+| Indian enterprise open-weight adoption (The Hindu) | 2026-12-18 | Hybrid routing trend: routine workloads to open-weight models; Coforge cites fintech client shifting >90% of requests off a $3M/mo frontier bill, ~70% TCO cut (corporate claim); Wipro/SAIGroup quotes; surveys: 39-70% open-source adoption | thehindu.com (above) |

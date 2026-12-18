@@ -2,6 +2,61 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-18 — thirty-second monitor run (07:00 ET; 24 unique items; 2 material)
+
+Monitor reported 26 new items (25 displayed); 24 unique guids after
+de-duplication — the Times of India open-letter item arrived via three
+feeds (trace-act, platforms, kyc-ai) and counted three times. No feed
+failures this tick (all 8 queries returned; failures.log silent since
+12/16). **No tripwire:** no item names a specific open-weight model as the
+tool used in an intrusion — the cyber-attribution query returned nothing
+new; the Mistral 5 cluster is a release story, not an incident. **No
+indicator moved**; scenario reading unchanged (A ~45-50%, B above 50%
+(~55%), C under 10%).
+
+Two material filings, both into `sovereign-ai-rsi/index.md` (+ tracker
+rows):
+
+- **BharatGen Param 2 Embedding 1B — CONFIRMED (primary:
+  bharatgen.com/blogs/introducing-param-2-embedding-model/, 12/16/2026).**
+  IIT Bombay-led BharatGen released a 1.42B-parameter embedding model for
+  English + all 22 scheduled Indian languages, weights public on Hugging
+  Face under **Apache 2.0** — BharatGen's first fully permissive release
+  (Param2-17B-Thinking was non-commercial). Vendor-reported #1 of 235 on
+  MTEB(Indic v1) (79.97) and 688 docs/sec on one H100; disclosed
+  retrieval/similarity/English limitations recorded. Sovereign-AI supply
+  expansion alongside Türkiye BILGE (12/11) and Mistral 5 (12/17).
+  Indicator #5 not triggered (trigger names US labs); candidate indicator
+  4 (sovereign adoption on a Chinese base) not met — own-trained models.
+- **Indian enterprise open-weight adoption — REPORTED (The Hindu,
+  12/18/2026; corporate claims via journalism, labelled).** Hybrid-routing
+  trend piece: Coforge cites an anonymised fintech client that shifted >90%
+  of requests off a $3M/mo frontier bill to customized open-weight models
+  (~70% TCO cut); Wipro and SAIGroup quotes; survey context (39-70%
+  open-source adoption). Demand-side complement to the 12/12 India
+  supply-side entry; no indicator trigger met (indicator 10 is a US-routing
+  proxy).
+
+Not filed (reviewed, with reasons): 10 Mistral 5 derivative items in this
+batch (NewsCord, MarkTechPost, Cryptopolitan, TechCrunch, Techzine,
+Meteora, LinkedIn, FoneArena, Livemint, DQ x2 — substance captured in the
+12/17 15:00 Mistral 5 filing, cf80cf9; the WIRED, OrcaRouter, BigGo, The
+Defiant, Superpower Daily, trendingtopics and Crypto Briefing magnet-link
+items were already seen in prior ticks). ToI open-letter item (derivative
+coverage of the OIF letter already on file, 161-signatory roster rechecked
+12/17; arrived via three feeds and triple-counted in the monitor's 26).
+420.in KYC item (derivative of TRACE Act KYC coverage on file). CSA +
+Washington Times kill-switch explainers (H.R. 9917 already in the federal
+bill tracker). Time "'Too Dangerous to Release'" (Apr 2026 stale re-crawl;
+capability-withholding theme on file). The Register OS age-checks (Mar 2026
+stale re-crawl; age-verification, not open-weight-specific). Indian
+Express "switch, not a wall" (Oct 2026 opinion column on the MOFCOM draft
+already on file in sovereign-ai-rsi). Ultramarine 1.5 Flash (explainx),
+MaxwellCTI digest (Buttondown), Resemble AI deepfake report, Boost Capital
+(yespress), Jeff 0.8B Jev-compatible decision models (product/newsletter
+noise, query misfits, or hobbyist-scale release with no policy or
+distribution-risk relevance).
+
 ## 2026-12-17 — thirty-first monitor run (19:00 ET; 8 RSS items; 3 material)
 
 8 items across queries (open-weights ×3, export-controls ×1, kill-switch ×1,
