@@ -2,6 +2,77 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-19 — thirty-sixth monitor run (07:00 ET; 20 items; 2 material)
+
+20 new items across the eight queries (open-weights ×8, export-controls ×3,
+kill-switch ×1, state-bills ×3, platforms ×2, kyc-ai ×1, cyber-attribution ×2).
+No feed failures this tick (failures.log last entry 12/16 kill-switch 429).
+**No tripwire:** no item names a specific open-weight model as the tool used in
+an intrusion or exploit campaign — the TechGig phishing-takedown item (Oct) is
+about phishing infrastructure with no model named; the TechCrunch HF-breach item
+(Jul 20) is a re-crawl of the July HF security incident already on file
+(platform-distribution/), a breach not an attribution; the Reuters Nvidia-alliance
+item (Jul 27) is the Open Secure AI Alliance already on file (safety-evaluations/).
+
+- **Prime Intellect INTELLECT-4 open-weight release (Dec 18, 2026) — CONFIRMED
+  (primary: primeintellect.ai/blog/intellect-4 + HF model card
+  PrimeIntellect/INTELLECT-4 + technical report PDF; The Defiant and Crypto
+  Briefing same-day).** 284B-total/13B-active MoE, 1M-token context, MIT
+  license, post-trained from DeepSeek-V4-Flash-Base; native RLM (recursive
+  language model) co-trained with the Prime Agent harness; the full post-training
+  stack ships open-source (prime-rl, verifiers, prime-agent, nano-rlm,
+  renderers) — vendor-reported RL on 456 B200 GPUs over 9.5 days, >5M rollouts;
+  vendor-reported 54.3% overall benchmark mean (vs GLM-5.3 Flash 49.3%, Inkling 2
+  Small 54.0%). Filed in platform-distribution/ (fourth documented
+  PRC-base derivative; first to ship training artifacts). Indicator 5 considered,
+  NOT triggered (sub-frontier; Prime Intellect not among the trigger-named US
+  labs) — row 5 annotated, no move. Not a tripwire: a release, not an attribution.
+- **Bill Gates "monitored leash" position — REPORTED (secondary: Digg
+  aggregation 12/18 of the Decoder-with-Nilay-Patel interview published
+  2026-10-22 + an Economist excerpt published 12/03; substance ~2 months old,
+  surfaced by re-crawl).** Gates: powerful open-weight models should run only on
+  certified platforms keeping safeguards/monitoring intact through customization;
+  suggested sophisticated cyberattack capability as one restriction threshold;
+  Anthropic/OpenAI "block attackers, while open weight models let them work
+  unseen." Filed as a restriction-side stakeholders row. Capability/restriction
+  commentary — not incident attribution, no tripwire.
+
+Not filed (derivative / stale / already on file):
+
+- Mistral 5 derivatives ×4 (CASRAI, futurumgroup ×2 across queries, Tech in
+  Asia) — substance on file since cf80cf9 / run 32 (platform-distribution/).
+- Pasquale Pillitteri Muse Glimmer 1.5 piece — derivative of the run-35 filing.
+- shattered.io "Open-Weight Models Solve 50 Outage Tests, Netdata Says" —
+  Netdata CEO's self-reported test of his own product; same treatment as runs
+  34/35 (cf. The Register 12/18, not filed).
+- Nixon Peabody "BIS targets remote access to advanced chips" (11/16) — law-firm
+  commentary on the BIS Interim Final Rule already on file (export-controls/).
+- techtimes.co.uk "China's Top AI Models… Restricted NVIDIA Blackwell Chips"
+  (11/25) — Blackwell-fingerprint thread already on file (export-controls/,
+  indicator 6; IEEE Spectrum verification 12/11). Domain also not the real
+  TechTimes.
+- KEYE "'Kill switch:' Congress warms to AI regulation" (9/15) — stale; the
+  kill-switch bills are tracked (H.R. 9917 etc.).
+- NPR "Trump administration vows crackdown on Chinese firms 'exploiting' U.S. AI
+  models" (4/24) — stale re-crawl.
+- Reuters "Big Tech wants AI to be regulated… California AI bill" (8/27/2024) —
+  stale re-crawl, pre-repo.
+- Moneyweb "China state media says support for Open AI models has limits"
+  (7/27) — stale re-crawl.
+- TechGig "Global takedown disrupts network behind billion phishing messages"
+  (10/16) — stale; phishing-infrastructure takedown, no model named.
+- GIGAZINE "YuE2 music generation AI" (9/11) — stale; query misfit (music model,
+  not distribution policy).
+- Biometric Update "OCR Studio expands KYC fraud detection" (5/17) — stale;
+  vendor product news, query misfit.
+- TechCrunch "Hugging Face confirms breach…" (7/20) — re-crawl of the July HF
+  incident already on file (platform-distribution/).
+- Reuters "Nvidia forms industry alliance for open AI security after HF hack"
+  (7/27) — Open Secure AI Alliance already on file (safety-evaluations/).
+
+Scenario reading unchanged: A ~45-50%, B above 50%, C under 10%. No indicator
+moved; indicator 5 annotated (no move). No tripwire.
+
 ## 2026-12-18 — thirty-fifth monitor run (19:00 ET; 10 items; 3 material)
 
 Monitor reported 10 new items. No feed failures this tick (failures.log last

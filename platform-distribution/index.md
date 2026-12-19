@@ -882,7 +882,52 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   12 (grey-market pricing) not triggered: these are license-respecting public
   listings, not a banned-model market.
 - Sources: https://www.threatdown.com/press/releases/threatdown-research-guardrail-free-ai-has-gone-mainstream-fueling-a-new-era-of-cybercrime/ ;
-  https://www.forbes.com/sites/murtuza-merchant/2026/12/18/uncensored-ai-heads-to-crypto-as-trace-act-brings-id-checks/
+  https://www.forbes.com/sites/murtuza-merchant/2026-12-18/uncensored-ai-heads-to-crypto-as-trace-act-brings-id-checks/
+
+### Prime Intellect INTELLECT-4 — 284B/13B MoE open-weight RLM under MIT on a DeepSeek-V4-Flash base (filed 2026-12-19)
+
+- **CONFIRMED (primary: primeintellect.ai/blog/intellect-4, 2026-12-18 + HF model
+  card PrimeIntellect/INTELLECT-4 + technical report PDF; secondary: Crypto Briefing,
+  The Defiant same-day).** Prime Intellect released **INTELLECT-4**, a **284B-total /
+  13B-active Mixture-of-Experts** model with a **1M-token context window**, text-only,
+  MXFP8 weights (BF16 variant card), under **MIT** — post-trained from
+  **DeepSeek-V4-Flash-Base** with the full post-training done in-house (data
+  generation, SFT, asynchronous RL, evaluation) on its Model Factory stack.
+- **Native RLM (recursive language model):** acts by writing Python in a persistent
+  kernel, calls tools from code, delegates subtasks to sub-agents, and compacts its
+  own context to work past the context window; co-designed and co-trained with the
+  Prime Agent harness; reasoning effort low/high/max. No Jinja chat template —
+  prompts rendered via the open `renderers` library.
+- **Openness extends to the training stack, not just weights:** prime-rl, verifiers,
+  prime-agent, nano-rlm and renderers all released alongside; vendor framing: "a
+  reproducible foundation for open agentic post-training." Training scale
+  (vendor-reported): RL 1,130 steps over 9.5 days on **456 B200 GPUs**, >5M rollouts
+  (>20,000 in flight), >60,000 Prime Sandboxes microVMs at peak; Data Factory
+  produced 5.2M SFT sequences and ~21,400 RL tasks.
+- **Benchmarks (vendor-reported, native harness vs production harnesses):** overall
+  mean 54.3% vs GLM-5.3 Flash 49.3%, Inkling 2 Small 54.0%, DS-V4-Flash-0731 48.0%;
+  best-in-table on SWE-sweep (2.35), ProgramBench (16.5), AutomationBench v1.0.6
+  (74.5), APEX-Agents 1.1 (64.3) and HLE-Diamond text-only (68.3); DeepSWE 1.1 58.0
+  (below Inkling 2 Small's 72.1 and GLM-5.3 Flash's 63.7); Terminal-Bench 2.1 81.0.
+  Distribution: HF weights + OpenRouter ($0.10/$0.40 per M tokens, free tier) +
+  Prime Inference; day-0 vLLM support (nightly; expected in vLLM 0.37.0).
+- **Why it matters for this repo:** (a) the **PRC-base derivative lineage now
+  includes a US-lab open release whose full RL recipe is open-sourced** — after
+  Hydra 1 Flash (GLM-5.3-Flash base), Aikido Altar (compressed from GLM-5.3) and
+  the Qwen-base family, the DeepSeek-V4-Flash base has a fourth documented
+  derivative and the first to ship training artifacts; (b) another **most-permissive
+  license (MIT)** open-weight agentic release landing in the same week as Mistral 5
+  (modified-MIT with gates) and Muse Glimmer 1.5 (Apache 2.0) while TRACE Act KYC
+  pressure targets repository channels — supply-side expansion continues;
+  (c) **indicator 5 considered, NOT triggered:** vendor-reported 54.3% overall mean
+  is sub-frontier against the repo baseline (strongest released weights = 32 on AA
+  index vs Opus 5.5's 58), and Prime Intellect is not among the row's trigger-named
+  US labs (Meta, Nvidia, Reflection, OpenAI, Google); (d) **not a tripwire:** a
+  model release, not an incident attribution; indicator 13 unchanged.
+- Sources: https://www.primeintellect.ai/blog/intellect-4 ;
+  https://huggingface.co/PrimeIntellect/INTELLECT-4 ;
+  https://www.primeintellect.ai/papers/intellect-4.pdf ;
+  secondary: https://cryptobriefing.com/prime-intellect-releases-intellect-4-model/
 
 ### Gap
 
