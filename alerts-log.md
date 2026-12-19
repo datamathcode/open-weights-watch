@@ -2,6 +2,44 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-19 — thirty-eighth monitor run (15:00 ET; 4 items; 0 material — quiet tick)
+
+Monitor reported 4 new items (export-controls ×1, state-bills ×1,
+platforms ×1, kyc-ai ×1). No feed failures this tick (failures.log last
+entry is 12/16 kill-switch 429). **No tripwire:** no item names a specific
+open-weight model as the tool used in an intrusion or exploit campaign —
+the Lyra-326M piece is a hobbyist release story, not an attribution.
+Nothing material — all stale re-crawls of already-filed threads or
+out-of-scope noise:
+
+- Meteora Web "Chinese AI Models Trained on Nvidia Blackwell Chips"
+  (11/14) — stale re-crawl; the Blackwell checkpoint-forensics thread is
+  already on file in export-controls/index.md (Unemployment Labs 11/12
+  report, CONFIRMED; IEEE Spectrum independent verification 12/11). No
+  new primary fact.
+- CNBC "Nvidia, Microsoft, Meta warn against 'premature restrictions' of
+  open-weight models" (7/24) — stale re-crawl; the 7/24 industry open
+  letter ("Open Weights and American AI Leadership," 25 companies incl.
+  Nvidia, Microsoft, Meta, Palantir, Dell, IBM, Linux Foundation,
+  Hugging Face; OpenAI/Anthropic did not sign; Altman X post) is already
+  recorded in federal-legislation/index.md. Primary:
+  microsoft.com/en-us/corporate-responsibility/wp-content/uploads/2026/07/open-weight-models-letter-1.pdf.
+  No new primary fact.
+- GIGAZINE "Lyra-326M … developer is 14 years old" (12/6; fetched) —
+  out of scope: 326M-parameter decoder-only hobby model (CC BY-NC 4.0;
+  FineWeb-Edu/Cosmopedia/Python-Edu data; single 8GB RTX 3060 Ti;
+  github.com/luka0x12/Lyra). Not a government or industry action and not
+  a platform policy; query misfit on the platforms feed. GIGAZINE
+  hobby/local-model items repeatedly not filed (cf. YuE2, TRELLIS,
+  Unique3D, Project Maya).
+- Pi Network "Pi DataLab Beta Launch" (10/10) — out of scope: crypto
+  project's human-in-the-loop AI data-annotation platform paying users in
+  PI tokens. Query misfit on kyc-ai (no AI-KYC-regulation nexus); no
+  open-weights policy content.
+
+No indicator moved; scenario reading unchanged (A ~45-50%, B above 50%,
+C under 10%). Not filed: all four above.
+
 ## 2026-12-19 — thirty-seventh monitor run (11:00 ET; 8 items; 2 material)
 
 Monitor reported 8 new items (open-weights ×2, trace-act ×1, kill-switch ×1,
