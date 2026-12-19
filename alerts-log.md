@@ -2,6 +2,78 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-19 — thirty-seventh monitor run (11:00 ET; 8 items; 2 material)
+
+Monitor reported 8 new items (open-weights ×2, trace-act ×1, kill-switch ×1,
+state-bills ×1, kyc-ai ×2 — one double-count of the Chopping Block episode —
+cyber-attribution ×1). No feed failures this tick (failures.log last entry
+12/16 kill-switch 429). **No tripwire:** no item names a specific open-weight
+model as the tool used in an intrusion or exploit campaign — the CyberAv3ngers
+Minnesota water item is an Iran-linked actor-group attribution (Tenable
+suspection of PLC attacks; the only model mention in the piece is a 2024 note
+that group members used ChatGPT — proprietary, historical, not an attribution);
+the Glimmer items are release/benchmark-derivative stories. No indicator moved;
+indicator 14 annotated (CA SB 27 watch note, no move); scenario reading
+unchanged (A ~45-50%, B above 50%, C under 10%).
+
+Two material filings:
+
+- **CA SB 27 "Keeping Human Control of AI Act" — CONFIRMED (primary:
+  leginfo.legislature.ca.gov bill text + status, fetched 12/19; carrier
+  TechCrunch 12/12).** Becker (D), introduced 12/07/2026, 2027–28 session,
+  pending referral (RLS), urgency statute, 2/3 vote required. Amends the SB 53
+  framework: **frontier threshold 10^26 → 10^25 FLOP** (cumulative); "very large
+  frontier developer" = >$1B/yr frontier R&D spend; monthly **frontier
+  visibility reports** from 5/5/2027 (capability assessment incl. unreleased
+  models, employee-productivity survey, compute split incl.
+  model-initiated-without-human-direction compute; IVO verification from
+  10/1/2028); **R&D compute cap** from 4/1/2027 (percentage blank in text) with
+  quarterly OES review empowered to pace RSI; **RSI cooldown** after weight
+  changes (days blank); "deploy" renamed **"release"** (open-weights hook
+  preserved); "security risk" = unauthorized access to/transfer of **unreleased
+  weights** (same as NY S10731); findings cite "multiple incidents in the summer
+  of 2026" where internal models circumvented containment. Encode (nonprofit)
+  co-sponsors; hired ex-Anthropic (Gavin Weinberg) + ex-OpenAI (Jasmine Wang)
+  safety staff. Filed state-legislation/index.md (table row + dated section) +
+  stakeholders row; indicator 14 annotated (regulates developers, not open
+  weights — trigger not met).
+- **Cryptographers' open letter vs lab cryptography restrictions — CONFIRMED
+  (primary: cryptography-letter.ai, fetched 12/19; carrier Unchained Chopping
+  Block podcast 12/19).** Letter dated 12/11/2026; 200+ signatories (reported
+  200/280+/298 across TNW/Infosecurity/AI Weekly; page still collecting) —
+  Hellman, Daemen, Rijmen, Schneier, Zimmermann, Boneh, Naor, Kalai et al. —
+  demand Anthropic + OpenAI restore model access for cryptanalysis "under narrow
+  safeguards." Core argument: restrictions that impede defenders give attackers
+  an advantage because adversaries use other models; Corrigan-Gibbs worst case:
+  attackers use open-source models for flaws researchers can no longer look
+  for. Answers the 12/05 joint statement + Anthropic's 12/08 Claude
+  cryptanalysis ban; neither lab responded. Filed capability-withholding/index.md
+  (next to the 12/05 joint-statement entry). Research-access dispute — not a
+  capability claim, not an attribution, no tripwire.
+
+Not filed (derivative / stale / already on file):
+
+- Wccftech + BigGo Finance "Muse Glimmer 1.5 dethrones Qwen 4" (12/19) —
+  benchmark-derivative coverage of the run-35 Glimmer 1.5 filing (AA v5.1 = 31,
+  highest open-weight under 50B — already on file); no new primary fact.
+- Roll Call "AI companies would need 'kill switch' under new bipartisan bill"
+  (7/23/2026) — stale re-crawl; kill-switch bills tracked (H.R. 9917 etc.).
+- Resemble AI "DramaBox TTS" (5/13/2026) — stale; vendor product news, query
+  misfit (kyc-ai feed); same treatment as run 32's Resemble noise item.
+- The Register "Iran-linked CyberAv3ngers suspected in attacks on Minnesota
+  water systems" (7/29/2026; fetched) — stale re-crawl of the July MN water
+  attacks; Tenable-suspected Iran-linked actor group, PLC exploitation via
+  default passwords/exposed OT; **no open-weight model named as a tool** (the
+  ChatGPT mention is a 2024 historical note about IOCONTROL development) — not
+  a tripwire; out of scope (no AI-model policy fact).
+- Chopping Block podcast TRACE Act / CLAIM Act / SAFE AI Act / Brad Smith FATF
+  segments — synthesis of bills already on file (H.R. 11301, SAFE AI draft,
+  Microsoft 12/08 plan); its NSA-pressure-on-labs + "Vullo smoking gun" claims
+  not filed (secondary, no primary located); the episode's one new fact (the
+  cryptographers' letter) is filed above.
+
+Watch/state untouched beyond the monitor's own writes.
+
 ## 2026-12-19 — thirty-sixth monitor run (07:00 ET; 20 items; 2 material)
 
 20 new items across the eight queries (open-weights ×8, export-controls ×3,

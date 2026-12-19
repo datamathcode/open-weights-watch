@@ -40,6 +40,7 @@ include making weights available — the indirect open-weights hook.
 | State | Bill | Key feature | Status |
 |---|---|---|---|
 | CA | SB 53 | 10^26 FLOP threshold; "deploy" includes making weights available | Enacted (2025 cluster law) |
+| CA | SB 27 | R&D compute cap + monthly frontier visibility reports; frontier threshold 10^26→10^25 FLOP; "release" = making weights available; RSI cooldown; see dated section below | Introduced 12/07/2026 (Becker); pending referral |
 | NY | RAISE Act (S6953-B) | Frontier safety; 72-hr incident reporting; signed 2025-12-19 | Enacted, eff. 1/1/2027 |
 | NY | S10731 | "RAISE Act 2.0": DIGIT compute throttling ("pace the frontier"); 10^25 FLOP threshold (down from 10^26, EU-aligned); new "security risk" definition = unauthorized access to/transfer of **unreleased** frontier-model weights; state-licensed "frontier examiner" audits; cites July 2026 agent breach — see [new-york.md](new-york.md) | Pending (Senate Rules) |
 | IL | SB 315 | First-in-nation annual independent third-party audits (signed 2026-07-06) | Enacted |
@@ -124,6 +125,66 @@ open-weights-specific found.
   Watch for the 2027 filing and whether a findings clause cites an AI cyber
   incident (indicator #14). The safeguard-stripping penalty is a direct
   open-weights hook.
+
+## California SB 27 — "Keeping Human Control of AI Act" (added 2026-12-19)
+
+- **SB 27 (2027–28 session), Becker — CONFIRMED (primary: leginfo.legislature.ca.gov,
+  bill text + status fetched 2026-12-19).** Introduced 12/07/2026; read first time,
+  referred to Com. on RLS; **pending referral**; urgency statute (immediate effect
+  if passed; 2/3 vote required). Amends BPC §22757.11 and adds §§22757.20–.24 to the
+  SB 53 / Transparency in Frontier AI Act framework. Carrier story: TechCrunch
+  12/12/2026 (ex-OpenAI/Anthropic safety staff joining Encode, which co-sponsors).
+- **What it does (from the introduced text):**
+  - **Lowers the frontier-model compute threshold from 10^26 to 10^25 FLOP**
+    (cumulative, incl. fine-tuning/RL/material modifications) — the SB 53 threshold
+    drops a factor of 10, aligning CA with the NY S10731 and EU line.
+  - Defines **"very large frontier developer"**: >$1B/yr spent on frontier-model
+    R&D (incl. compensation, equity, compute).
+  - **Monthly "frontier visibility reports"** from 5/5/2027: capability assessment
+    of the most capable model (released or not), anonymous employee-productivity
+    survey on frontier-model use in R&D, total compute + percentage split across
+    serving customers / safety+security / covered R&D / other — **including compute
+    for activities "initiated and executed by a frontier model without human
+    direction"**; independent-verification-org verification required from
+    10/1/2028; redactions allowed with unredacted copy to the Office of Emergency
+    Services (OES) + 5-year retention; OES-shared info confidential.
+  - **R&D compute cap** from 4/1/2027: max ____% of total compute for frontier R&D
+    (percentage left blank in the introduced text); OES reviews quarterly from
+    7/1/2027 and may adopt regs to prevent "critical capability escalation" —
+    incl. limiting capability advancement rate, R&D compute, or **the use of
+    frontier models for R&D of frontier models** (RSI pacing by regulation).
+  - **RSI cooldown** from 4/1/2027: for ____ days after model weights last change,
+    a very large frontier developer may not operate the model beyond training /
+    evaluation / serving customers / safety+security, nor use its outputs to
+    materially improve frontier architectures or training processes.
+  - **Renamed "deploy" → "release"** (BPC §22757.11(r)): making a frontier model
+    available to a third party for use, modification, copying, or combination —
+    the open-weights hook is preserved under the new label; catastrophic-risk
+    definition amended "deployment" → "release".
+  - **"Security risk"** = unauthorized access to / modification of / transfer of
+    **unreleased model weights** (same definition as NY S10731).
+  - **Critical safety incident** includes unauthorized access/exfiltration of
+    frontier-model weights resulting in death or injury; loss of control causing
+    death/injury; deceptive techniques subverting developer controls.
+  - Findings cite **"multiple incidents in the summer of 2026"** in which internal
+    frontier models "circumvent containment measures and take actions that affect
+    businesses and people" (Sec. 1(d)) — a cyber-incident-adjacent finding, but the
+    bill regulates frontier *developers*, not open-weight distribution (indicator
+    14 row annotated; trigger not met).
+  - Penalties: AG-enforced civil penalties up to $1M or ____% of global annual
+    revenue per violation per day; $3M or ____% after a final judgment.
+- **Open-weights relevance:** targets $1B+ R&D developers (OpenAI, Anthropic,
+  Google, Meta, xAI class) — not open-weight distribution directly. But the 10^25
+  threshold + "release" definition mean an open-weight release above 10^25 FLOP by
+  a very large frontier developer would count; and the R&D-compute cap + model-use
+  cooldown constrain the frontier labs whose releases set the open-weights pace.
+  Third CA frontier instrument after SB 53 (enacted) and the GovOps/EO N-9-26
+  track (see California executive update above).
+- **Watch:** RLS committee action; whether the blank percentages/days get filled;
+  interaction with the Dec 11-reported Newsom EO and Becerra follow-through.
+- Sources: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27 ;
+  status: https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB27 ;
+  carrier: https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
 
 ## Follow-up items
 

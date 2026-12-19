@@ -194,6 +194,43 @@ biotech, and robotics uses; self-imposed release controls.
   CISA joint statement referenced:
   https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
 
+### Cryptographers' open letter vs lab cryptography restrictions (Dec 11, 2026)
+
+- **CONFIRMED (primary: cryptography-letter.ai, fetched 2026-12-19).** A public
+  letter dated **December 11, 2026** from **200+ cryptography researchers**
+  (reported counts vary: 200 per Infosecurity/BigGo, 280+ per TNW 12/14, 298 per
+  AI Weekly; the page was still collecting signatures) calls on Anthropic and
+  OpenAI to "change course by providing the cryptography community with access to
+  state-of-the-art models under narrow safeguards against misuse."
+- Signatories include **Martin Hellman** (Turing Award), **Joan Daemen and
+  Vincent Rijmen** (AES designers), **Bruce Schneier**, **Phil Zimmermann**
+  (PGP), Dan Boneh, Moni Naor, Yael Kalai, Chris Peikert, Kenneth Paterson —
+  hundreds of academic faculty, research scientists, students and postdocs.
+- Core argument: "Because adversaries can use other models to look for the same
+  vulnerabilities, restrictions that impede defenders can give attackers an
+  advantage."
+- Answers the **Dec 5 joint-statement restrictions** (entry above) and
+  Anthropic's **Dec 8 Claude cryptanalysis ban** (claude.com changelog linked in
+  the letter). Henry Corrigan-Gibbs (UC Berkeley): "Right at that moment when we
+  need new cryptography most urgently, they've stripped cryptographers of the
+  tools to design those new systems"; his worst case: **attackers use
+  open-source models to find flaws that researchers can no longer look for** —
+  i.e., restriction displaces cryptanalysis capability toward open weights.
+  Neither lab formally responded (TNW/BigGo, 12/12–14).
+- **Why it matters for this repo:** organized academic pushback on the
+  capability-gating thread above, and the open-weights displacement argument
+  supplied from inside the cryptography community. Evidence ladder:
+  research-access policy dispute — not a capability claim, not an attribution,
+  no tripwire.
+- Carrier: Unchained "The Chopping Block" podcast episode 12/19/2026
+  (secondary; also covered TRACE Act + SAFE AI Act, both on file; its
+  NSA-pressure-on-labs reports NOT filed — secondary, no primary located).
+- Sources: primary https://cryptography-letter.ai/ ; secondary
+  https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits ;
+  https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/ ;
+  podcast
+  https://unchainedcrypto.com/the-chopping-block-trace-act-labs-cryptography-embargo-and-why-ai-is-speedrunning-the-crypto-policy-wars/
+
 ### OpenAI restricting independent-evaluator access — Apollo Research dispute (TechCrunch, 2026-12-04)
 
 - **Reported dispute, both sides on the record (secondary: TechCrunch 2026-12-04;
