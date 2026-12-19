@@ -130,6 +130,52 @@ legislation, export-control, or distribution-policy folders.
   sector (11/6), North Korea tradecraft (10/29);
   https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors
 
+### RAND SL-3 weight-security framework + FT-reported lab posture (filed 2026-12-18)
+
+- **CONFIRMED (primary: RAND RR-A4704-1, rand.org, published 2026-08-25).**
+  RAND's "Achieving AI Model Weight Security Level 3 (SL3)" proposes **262
+  security controls adapted from NIST SP 800-53**, mapped to **31
+  high-feasibility attack vectors**, designed for incremental implementation
+  in **6–12 months** — targeting **organized cybercrime and insider threats**,
+  not the full nation-state toolkit. Public GitHub mitigation planner
+  (github.com/RANDCorporation/achieving-ai-model-weight-sl3). Builds on RAND's
+  2024 "Securing AI Model Weights" (RRA2849-1) and its 2024 playbook
+  (RBA2849-1).
+- **REPORTED (secondary: FT 12/4/2026 via Hindustan Times / Newspim / Reuters
+  relays; explainx.ai synthesis 12/2026; paywalled original, Reuters could
+  not independently verify and reported no immediate lab/White House
+  comment):** independent security reviews place **Anthropic and OpenAI at or
+  below RAND SL-3** for defending frontier model weights against highly capable
+  nation-state actors. Brianna Rosen: SL-3 is "well below" what China-class
+  actors require; Anne Neuberger (former NSA deputy / DHS): labs could and
+  should be required to do more. Anthropic told FT it is investing in
+  safeguards and does not believe **any** frontier developer meets the highest
+  weight-security standard — including itself; this aligns with Anthropic's
+  August risk-report admission that protections were insufficient against
+  sophisticated insider/nation-state chains for Opus-4-class models. **No
+  confirmed weight exfiltration is claimed in the cited reporting** — treat
+  the lab ratings as reviewer assessments via journalism, not primary
+  disclosure.
+- **Why it matters for this repo:** (a) weight security is the
+  restriction-side's technical argument frame — stolen frontier weights are an
+  irreversible capability leak, unlike patchable prompt bugs; the SL ladder
+  (SL1 amateurs → SL2 professional criminals → SL3 organized crime/insiders →
+  nation-state above) gives the debate a concrete vocabulary; (b) it pairs
+  with the Lazarus weight-integrity research and Microsoft Foundry provenance
+  controls above — the same "weights are crown jewels" frame that motivates
+  both platform defenses and TRACE-style access gating; (c) counterweight
+  recorded: RAND's own SL-3 scope stops short of nation-state actors, and the
+  open-weights side notes that released weights are already public — the
+  theft framing applies to unreleased frontier checkpoints, not to the open
+  ecosystem this repo tracks. No indicator moved (this is a security-posture
+  assessment, not a capability threshold — indicator 15 not triggered; not an
+  attribution — indicator 13 unchanged).
+- Sources: https://www.rand.org/pubs/research_reports/RRA4704-1.html ;
+  https://www.rand.org/pubs/research_reports/RRA2849-1.html ;
+  https://github.com/RANDCorporation/achieving-ai-model-weight-sl3 ;
+  secondary: https://www.hindustantimes.com/world-news/us-news/openai-and-anthropic-systems-vulnerable-to-chinese-and-other-government-hackers-report-101796422828655.html ;
+  https://explainx.ai/blog/anthropic-openai-rand-sl-3-model-weights-nation-state-ft-december-2026
+
 ## Tracker
 
 | Item | Actor | Date | Verdict | Source |
@@ -138,3 +184,4 @@ legislation, export-control, or distribution-policy folders.
 | Foundry provenance controls live; weight scanning, red-team harness, model signing in development/planned | Microsoft | 2026-11 | CONFIRMED (primary, same post) | microsoft.com/en-us/research (above) |
 | Sleeper-agent payload coverage; HF malicious models are pickle-format so far; "no scan proves a model is clean" | Dark Reading / Briland Hitaj | 2026-11-16 | Secondary, consistent with primary | darkreading.com (above) |
 | ARTEX agentic pentest framework (open source, July 2026) abused by six+ tracked groups incl. Storm-0940, Storm-3358, Onyx/Pearl Sleet, Crystal Typhoon, Salt Typhoon; model-agnostic — open-weight and abliterated models can power its agents; ThreatBook commercializes "ARTEX Pro"; privileged access within ~3 hours in observed Storm-0940 intrusions | Microsoft Threat Intelligence (primary); Autumn-27 / ThreatBook provenance | 2026-11-25 | CONFIRMED (primary); NOT a tripwire — tooling framework, no specific model attributed | microsoft.com/en-us/security/blog (above) |
+| RAND SL-3: 262-control weight-security framework (NIST SP 800-53-derived, 31 attack vectors, 6–12 month implementation) targeting organized crime + insiders, not nation-states; FT-reported (12/4) reviews place Anthropic/OpenAI at or below SL-3 vs nation-state weight theft; no confirmed exfiltration claimed | RAND (primary framework); FT via relays (lab-posture reporting) | 2026-08-25 (RAND); 2026-12-04 (FT) | CONFIRMED (RAND primary); REPORTED (FT lab ratings, paywalled, unverified by Reuters) | rand.org/pubs/research_reports/RRA4704-1.html (above) |

@@ -2,6 +2,88 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-18 — thirty-fifth monitor run (19:00 ET; 10 items; 3 material)
+
+Monitor reported 10 new items. No feed failures this tick (failures.log last
+entry 12/16 kill-switch 429). **No tripwire:** no item names a specific
+open-weight model as the tool used in an intrusion or exploit campaign — the
+Glimmer/ThreatDown/RAND items are release, census, and security-posture
+stories. No indicator moved; indicator 5 annotated (Glimmer 1.5 watch note,
+no move); scenario reading unchanged (A ~45-50%, B above 50% on the 12/12
+BUGSTER/DeepSeek V4 attribution, C under 10%).
+
+Three material filings:
+
+- **Meta Muse Glimmer 1.5 — CONFIRMED (primary: HF model card
+  meta-models/Muse-Glimmer-1.5-30B + HF API, fetched 12/18).** ~29.6B dense +
+  ~1.8B ViT-G/14 perception encoder, **Apache 2.0**, 1M+ token context,
+  text/image/video input, INT4/NVFP4 QAD checkpoints for 24–32 GB consumer
+  GPUs, DFlash-2 drafters, open-sourced **muse-inference** local engine.
+  Benchmarks: DeepSWE v1.1 74.1 (vendor-run, vs Glimmer 1.0's 4.4); Meta
+  table AA Intelligence Index v5.0.2 = 34; **independent AA v5.1 = 31** — AA
+  calls it the highest of any open-weight model under 50B. **Same-day
+  abliterated derivatives verified via HF API**: OpenUncensored/
+  Muse-Glimmer-1.5-30B-Uncensored (created 21:39 UTC) and
+  AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF (22:33 UTC) — the
+  guardrail-free pipeline reacting to a permissive release within hours.
+  Filed platform-distribution/index.md + tracker row; indicator 5 watch note
+  (sub-frontier, not triggered).
+- **ThreatDown census — CONFIRMED (primary: ThreatDown press release
+  7/21/2026, fetched; surfaced via Forbes 12/18 contributor analysis).**
+  **6,644 distinct guardrail-free models on Hugging Face** (complete-census
+  method over abliterated/uncensored/decensored/heretic/unfiltered labels;
+  15,865 uploads deduplicated), **22M+ downloads in 30 days** (captured
+  7/4/2026); criminal AI "rents rather than builds" (WormGPT/Kriminal/
+  DadGPT/Xanthorox on Cloudflare/GCloud/Anthropic/xAI/Vercel/DeepSeek/Alibaba
+  infra); ~6-month vendor assessment to criminal-marketplace proliferation of
+  frontier-class vuln-discovery capability. Forbes 12/18 crypto-rails
+  migration (Venice AI $65M/$1B + VVV token; x402 211M+ txns/~$44M; HeyOpen
+  12/17) filed as REPORTED. Filed platform-distribution/index.md + tracker
+  row; indicator 12 not triggered (license-respecting public listings). This
+  quantifies the exact channel the TRACE Act targets.
+- **RAND SL-3 weight-security framework — CONFIRMED (primary: RAND
+  RR-A4704-1, rand.org, published 8/25/2026, fetched).** 262 controls adapted
+  from NIST SP 800-53, 31 high-feasibility attack vectors, 6–12 month
+  implementation; targets organized cybercrime + insiders, **not**
+  nation-states. FT 12/4 reporting (via Hindustan Times/Newspim/Reuters
+  relays; paywalled; Reuters could not independently verify) places
+  Anthropic/OpenAI **at or below SL-3** vs nation-state weight theft;
+  Rosen ("well below" China-class needs) and Neuberger quoted; Anthropic
+  says no frontier lab meets the top tier, including itself. **No confirmed
+  weight exfiltration claimed.** Filed model-security/index.md + tracker row
+  (CONFIRMED framework / REPORTED lab ratings). Indicators 13/15 unchanged.
+
+Not filed (reviewed, with reasons):
+
+- **Dataconomy "Mistral AI Releases NemoChonk Nano And Flash" (12/18)** —
+  derivative of the Mistral 5 NemoChonk Preview filed 12/17 (cf80cf9);
+  substance (license gates, KYC-vetted program, AA scores) already on file.
+- **Fello AI "Amazon Ergo: Price, Benchmarks, vs Opus 5.5" (12/18)** —
+  Ergo release + §3 license already on file (baseline + 12/15 filing);
+  product-review framing, no new primary fact.
+- **App Developer Magazine "AI Model Archive OpenFace Uses BitTorrent"
+  (12/14)** — OpenFace/NostrFace/PirateFace filed 12/15 (It's FOSS +
+  OpenFace GitHub README primary); same projects, no new fact.
+- **Crypto Briefing "Bipartisan TRACE Act would require ID checks" (12/18)** —
+  TRACE bill + text analysis + PRC reaction + OIF letter all on file; run 33
+  verified the congress.gov text posting; no new legislative fact.
+- **The Register "Open-weight models as good as frontier LLMs for diagnosing
+  outages" (12/18; fetched)** — Netdata CEO's own test of his own product
+  (50 scenarios, 10 models, 100% root-cause accuracy on 9 of 10; Qwen3.7-Plus
+  the one failure; GLM-5.3-Flash + Qwen3.8-Flash-Next on 2× RTX Pro 6000);
+  single-vendor self-reported capability claim with hallucination caveats —
+  same treatment as the Aiven sponsored piece in run 34. Not filed; noted as
+  a BYO-model/data-locality demand data point inside the Glimmer entry's
+  "why it matters."
+- **Kingy AI "DeepSeek's Federal Ban: What It Means for Local AI" (10/19)** —
+  stale October explainer; DeepSeek federal-ban substance (NDAA §1532, DHS
+  exclusion) already on file in claim-verification + federal-legislation.
+- **GIGAZINE "'Project Maya' allows GLM-5.3-Flash on a single GPU" (11/17)** —
+  stale November capability/efficiency story; no policy fact; GLM-5.3-Flash
+  already covered (Hydra base, Bridgewater correlation, Netdata test above).
+
+Watch/state untouched beyond the monitor's own writes.
+
 ## 2026-12-18 — thirty-fourth monitor run (15:00 ET; 10 items; 0 material — quiet tick)
 
 Monitor reported 10 new items (9 unique — the App Developer Magazine TRACE

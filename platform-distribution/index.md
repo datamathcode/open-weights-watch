@@ -791,6 +791,99 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   https://www.linkedin.com/pulse/introducing-aikido-altar-model-makes-sovereign-security-dyzkf ;
   https://huggingface.co/zai-org/GLM-5.3 (base)
 
+### Meta Muse Glimmer 1.5 — 30B Apache 2.0 open-weight release; same-day abliterated derivatives (filed 2026-12-18)
+
+- **CONFIRMED (primary: HF model card meta-models/Muse-Glimmer-1.5-30B + HF API;
+  launch coverage 12/18: TestingCatalog via explainx.ai).** Meta Superintelligence
+  Labs released **Muse Glimmer 1.5**, a **~29.6B dense causal transformer with a
+  ~1.8B ViT-G/14 perception encoder**, under **Apache 2.0** — the successor to
+  Muse Glimmer 1.0 (Muse-Glimmer-30B, August 2026), same architecture, retrained
+  post-training. Card: "Model Release Date: December 2026"; the HF API shows the
+  card created 12/10 with the launch coverage, third-party quants (unsloth,
+  ggml-org), and the 8-item HF collection all dated 12/18.
+- **Specs (card):** text+image+video input, **1M+ token context**, controllable
+  reasoning effort (low→xhigh), 2026-02-28 knowledge cutoff. Quantization-aware
+  distillation ships **INT4 (~22 GiB) and NVFP4 (~21.8 GiB)** checkpoints sized
+  for 24–32 GB consumer GPUs (Meta-reported average accuracy loss 2.0% / 1.3%
+  over 16 benchmarks), plus **DFlash-2 speculative-decoding drafters** and an
+  open-sourced **muse-inference** local engine (github.com/meta-models/
+  muse-inference; PyTorch/ExecuTorch/Helion; local HTTP server with tool
+  calling). Also runs in llama.cpp, vLLM, SGLang, ExecuTorch; hosted paths
+  include Together, Fireworks, OpenRouter (card + meta-oss-cookbook).
+- **Benchmarks (Meta-reported at xhigh unless noted):** DeepSWE v1.1 **74.1**
+  (vs Glimmer 1.0's 4.4; Qwen4-35B-A3B 63.0; Inkling 2 Mini 48.2 — same
+  vendor-run table); **AA Intelligence Index v5.0.2 = 34** (Meta table). The
+  independent figure: **31 on AA Intelligence Index v5.1**, which Artificial
+  Analysis called the highest of any open-weights model under 50B parameters
+  (AA post, relayed by explainx) — different index versions, not comparable to
+  each other. Safety-relevant: **Siren AgentDojo attack pass@5 = 1.3**, down
+  from 32.2 in Glimmer 1.0. explainx caveats: the DeepSWE jump is post-training
+  + harness/version sensitivity; no outside lab has reproduced it.
+- **Same-day abliterated derivatives (primary: HF API, 12/18):** within hours
+  of launch coverage, **OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored**
+  (created 21:39 UTC; tags "uncensored, abliterated") and
+  **AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF** (22:33 UTC; tag
+  "abliteration") appeared on HF — the guardrail-free pipeline (ThreatDown
+  census below) reacting to a new permissively licensed release in hours. The
+  HF API also lists 22 quantizations and 3 finetunes of the base model.
+- **Why it matters for this repo:** (a) another **US-lab voluntary open-weight
+  release under the most permissive license** (Apache 2.0 — "the most
+  permissive license we've used for an open model," Meta, on Glimmer 1.0) while
+  TRACE Act KYC pressure targets repository channels; (b) **local-first agent
+  model** — no API key, no per-token cost, data stays on the machine, with the
+  BYO-model/data-locality pattern also visible in Netdata's product (The
+  Register 12/18, not filed); (c) **indicator 5 considered, NOT triggered**:
+  AA index 31–34 is sub-frontier vs Claude Opus 5.5's 58 (repo baseline:
+  strongest open-weight = 32); (d) the same-day abliterated derivatives are a
+  live data point for the guardrail-free channel.
+- Sources: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B ;
+  https://huggingface.co/collections/meta-models/muse-glimmer-15 ;
+  https://github.com/meta-models/muse-inference ;
+  https://dev.meta.ai/resources/blog/build-with-muse-glimmer (1.0 context) ;
+  secondary: https://explainx.ai/blog/meta-muse-glimmer-1-5-30b-open-weights-muse-inference-local-agents-apache-2-december-2026
+
+### ThreatDown census: 6,644 guardrail-free models on Hugging Face (filed 2026-12-18)
+
+- **CONFIRMED (primary: ThreatDown press release, 7/21/2026, "2026 Cybercrime
+  in the age of AI" report; surfaced via Forbes 12/18).** **6,644 distinct
+  guardrail-free models** openly listed on Hugging Face under self-declared
+  labels ("abliterated," "uncensored," "decensored," "heretic," "unfiltered"),
+  **downloaded 22M+ times in a single 30-day period** (HF "downloads last
+  month" metric, captured 7/4/2026). Method (primary, reproducible): complete
+  census of HF public model listings via API over the five label terms, name
+  matches only; 15,865 repository uploads deduplicated to 6,644 distinct
+  models. Labels are publisher-self-declared, not independently tested
+  behavior.
+- **Report's second finding:** criminal AI services **rent rather than build** —
+  WormGPT, Kriminal, DadGPT and Xanthorox storefronts found running on
+  legitimate infrastructure (Cloudflare, Google Cloud, Anthropic, xAI, Vercel,
+  DeepSeek, Alibaba). ThreatDown assesses that frontier-class
+  vulnerability-discovery capability reaches criminal marketplaces within
+  ~6 months (vendor assessment; cites the May 2026 GTIG first-known-AI-built
+  zero-day and Anthropic's Mythos Preview as the capability class).
+- **Crypto-rails migration (REPORTED — Forbes contributor analysis, 12/18/2026,
+  Murtuza Merchant; facts as reported, not independently verified):** the piece
+  argues TRACE-style ID checks push uncensored-AI builders toward crypto
+  funding/payment rails no single company controls: **Venice AI** (Erik
+  Voorhees) raised $65M at a $1B valuation in July and runs token VVV; **x402**
+  (Coinbase-originated stablecoin per-request payment protocol) had processed
+  211M+ transactions worth ~$44M by early December; **HeyOpen** (OpenLedger-
+  backed) launched 12/17 with uncensored options. Builders' framing: "AI is the
+  frontend, blockchain is the backend"; Kwon (Cosmos/Gno.land) draws the
+  Napster analogy — crackdowns spur decentralized distribution ("people are
+  already distributing open-weight models over BitTorrent," consistent with
+  the OpenFace/PirateFace entry above). Forbes also notes the House bills would
+  bite hardest at Hugging Face — which **Nvidia agreed to acquire in Aug 2026
+  for ~$13B** (on file; blogs.nvidia.com). CMU's Giulia Fanti on
+  post-failure accountability for AI agents (arxiv 2610.18230).
+- **Why it matters for this repo:** the census quantifies the exact channel the
+  TRACE Act targets — guardrail-free open weights are not a dark-web fringe but
+  a measurable, high-volume HF segment with reproducible counting. Indicator
+  12 (grey-market pricing) not triggered: these are license-respecting public
+  listings, not a banned-model market.
+- Sources: https://www.threatdown.com/press/releases/threatdown-research-guardrail-free-ai-has-gone-mainstream-fueling-a-new-era-of-cybercrime/ ;
+  https://www.forbes.com/sites/murtuza-merchant/2026/12/18/uncensored-ai-heads-to-crypto-as-trace-act-brings-id-checks/
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
@@ -822,3 +915,5 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | Perplexity Hydra 1 Flash: MIT-licensed open-weight 321B MoE multi-agent research model, pure-RL post-train of zai-org/GLM-5.3-Flash (rank-32 LoRA); open Rust harness/CLI; team scaling 1→4 peers WANDR 65.5%→80.6%; Vals AI independent legal/finance evals; benchmark-lookup audit disclosed (72.7% flagged rollouts) | Perplexity (own weights on HF) | 2026-12-16 | **CONFIRMED (primary: Perplexity blog + HF card)**; voluntary open-weight distribution by a US lab on a PRC-origin open base (TRACE derivative-clause observation); sub-frontier post-train (indicator 5 not triggered) | perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research; huggingface.co/perplexity-ai/hydra-1-flash (above) |
 | Mistral 5 NemoChonk Preview (Nano 95.2B/6.7B active, single-H100; Flash 422.1B/24.1B): first Nemotron Coalition jointly-pretrained models (NVIDIA DSX AI Factory); "Mistral 5 Ecosystem Open-Weight License" (modified MIT; MaaS-operator + $1B-revenue gates); **KYC-vetted program for dual-use cyber tasks**; AA Cyber Index defensive scores 64.4/65.0 (vendor-reported); Flash AA Intelligence Index 40.4 vs DeepSeek V4.1 Flash 40.6 | Mistral (own weights on HF + OpenRouter + API) | 2026-12-17 | **CONFIRMED (primary: mistral.ai/news/mistral-5/ + HF cards)**; third revenue-gated open-weight license on file; voluntary KYC gate inside an open-weight release; magnet-link distribution claim = UNVERIFIED RUMOR (HF is the primary channel); indicator 5 considered, not triggered (preview, sub-frontier) | mistral.ai/news/mistral-5; huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview; huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview (above) |
 | Aikido Altar: open-weight security model compressed from Z.ai GLM-5.3 (1.51TB→488GB→328GB via quantization + Cerebras REAP pruning; 92% vulnerability coverage claimed); autonomous pentest on the Aikido Machine appliance, air-gapped-capable; 4×H200 + vLLM | Aikido Security (Ghent, BE; weights managed by Aikido) | 2026-09-22/24 (report); blog re-surfaced 12/14 | **CONFIRMED (Techzine detailed report + Aikido announcement)**; TRACE derivative-clause observation (commercial derivative of a PRC-origin open base); sovereign/air-gapped cyber-defense demand signal; not a tripwire (released defensive model) | techzine.eu/news/security/144446; linkedin.com/pulse/introducing-aikido-altar (above) |
+| Meta Muse Glimmer 1.5: ~29.6B dense + 1.8B ViT perception encoder, Apache 2.0, 1M+ context, text/image/video in; INT4/NVFP4 QAD checkpoints for 24–32 GB GPUs; DFlash-2 drafters; open-sourced muse-inference local engine; DeepSWE v1.1 74.1 (vendor-run); AA Intelligence Index v5.1 = 31 (independent, highest open-weight <50B per AA); **same-day abliterated derivatives on HF** (OpenUncensored 21:39 UTC, AtomicChat 22:33 UTC) | Meta Superintelligence Labs (own weights on HF) | 2026-12-18 (launch; card "December 2026") | **CONFIRMED (primary: HF card + API)**; US-lab voluntary open-weight release under the most permissive license; sub-frontier (indicator 5 not triggered); abliterated-derivative wave = live guardrail-free-channel data point | huggingface.co/meta-models/Muse-Glimmer-1.5-30B (above) |
+| ThreatDown "2026 Cybercrime in the age of AI": **6,644 guardrail-free models on HF** (census of 15,865 uploads; labels abliterated/uncensored/decensored/heretic/unfiltered), **22M+ downloads in 30 days**; criminal AI "rents rather than builds" (WormGPT/Kriminal/DadGPT/Xanthorox on Cloudflare/GCloud/Anthropic/xAI/Vercel/DeepSeek/Alibaba infra); ~6-month window to criminal-marketplace proliferation (vendor assessment). Forbes 12/18 adds crypto-rails migration (Venice AI $65M/$1B + VVV; x402 211M txns/~$44M; HeyOpen 12/17) — REPORTED | ThreatDown (research); Hugging Face (channel) | 2026-07-21 (press release); 2026-12-18 (Forbes analysis) | **CONFIRMED (primary: ThreatDown press release, reproducible census method)**; quantifies the exact channel TRACE Act targets; indicator 12 not triggered (license-respecting listings) | threatdown.com press release (above); forbes.com (above) |
