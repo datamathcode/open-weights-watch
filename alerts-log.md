@@ -2,6 +2,73 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-20 — forty-first monitor run (11:00 ET; 5 items; 1 material)
+
+Monitor reported 5 new items (open-weights ×3, kill-switch ×1, state-bills ×1).
+No feed failures this tick (failures.log last entry 12/16 kill-switch 429).
+**No tripwire:** no item names a specific open-weight model as the tool in an
+intrusion campaign. No indicator moved; scenario reading unchanged
+(A ~45-50%, B above 50%, C under 10%).
+
+One material filing:
+
+- **Treasury Secretary Bessent sanctions threat over Chinese open-weight model
+  "IP theft" — CONFIRMED (remarks; underlying watermark/distillation claims
+  are unverified allegations).** Surfaced as a stale 7/21 TechCrunch re-crawl
+  (state-bills query) but a genuine repo gap: "Bessent" appears nowhere in the
+  repo before this run. Bessent on Fox Business (7/21/2026): the US would
+  examine Chinese open-source models for IP theft — "we have the ability to
+  sanction them because of this theft" — claiming "watermarks of our U.S. large
+  language models on many of the Chinese models." Follow-up on X (7/22/2026,
+  timestamp verified from the post id): sanctions **and Entity List
+  designations** on the table for PRC firms whose covert industrial-scale
+  distillation crosses into IP theft. Context: Axios (7/20) reported the
+  administration weighing wholesale restriction of Chinese open-source models;
+  officials disputed the broadest version. Corroborated: TechCrunch (fetched),
+  CNBC (fetched), Bloomberg first-report (paywalled). Evidence caveat filed:
+  no published technical evidence for the watermark claims; secondary analysis
+  (vibraniumlabs.ai 7/22) argues watermark signals are strippable by
+  distillation. **Why material:** first Treasury-level sanctions/Entity List
+  threat aimed at Chinese open-weight models specifically — extends the
+  enforcement ladder (DHS DeepSeek exclusion → AA26-251A distillation advisory
+  → Treasury threat). Filed in export-controls/index.md + tracker row;
+  indicator 2 annotated, NOT triggered (threat only, no designation/rule).
+  Sources: https://techcrunch.com/2026/07/21/us-threatens-sanctions-against-chinese-ai-models-over-ip-theft/ ;
+  https://www.cnbc.com/2026/07/21/bessent-china-ai-sanctions.html ;
+  https://x.com/SecScottBessent/status/2080008411790368895
+
+Not filed (reviewed, with reasons):
+
+- **Kingy AI "Mistral 5 Nano and Flash: Smaller AI Models With Surprisingly Big
+  Ambitions" (12/19-20; fetched)** — derivative coverage of the run-37 Mistral 5
+  NemoChonk filing (platform-distribution, 12/17). Figures match the filed
+  entry (Nano 95.2B/6.7B active, Flash 422.1B/24.1B, Nemotron Coalition joint
+  pretraining, single-H100 Nano fit); Kingy AI is an aggregator already flagged
+  in runs 33/35; its source list matches the filed primaries (mistral.ai, HF
+  cards, Tom's Hardware, AA).
+- **CIO "Open-weight AI models are changing the equation. Here's what CIOs
+  should experiment with next" (10/23, Finlayson; fetched)** — contributor
+  opinion/experimentation piece; no government or industry action. Its one
+  data point (open-weight = 36% of Vercel AI Gateway tokens as of July 2026,
+  up from 11% in April; spend share 8.6%) is an earlier snapshot of the
+  Vercel Production Index series already filed (platform-distribution,
+  12/13: 7% Dec 2025 → 62% Nov 2026) and superseded by the OpenRouter State
+  of AI 2026 figures (78% by week of 11/23) on indicator 10.
+- **explainx.ai "Open-Weight LLMs Diagnose Outages? Netdata Claim Checked"
+  (12/20; fetched)** — verification-style derivative of the Netdata CEO
+  self-reported test already logged in runs 33/39 (single-vendor claim, no
+  public method). Adds one secondhand data point: Coroot's 6/30/2026
+  single-incident test (11 models; DeepSeek-V4-Pro and GLM-5.2 passed) —
+  vendor self-report, single incident, Coroot itself says it is not a
+  benchmark; same treatment as the Netdata/Aiven pieces, not filed.
+- **Forbes "Watch Out For Boomerang Effect If Congress Passes A Federal 'AI
+  Kill Switch' Law" (9/14, Eliot; fetched)** — stale contributor opinion from
+  an ongoing kill-switch series; no new legislative fact. H.R. 9917 (AI Kill
+  Switch Act) already tracked in federal-legislation/index.md; the row's
+  12/15 recheck stands (no markup/floor action).
+
+Watch/state untouched beyond the monitor's own writes.
+
 ## 2026-12-20 — fortieth monitor run (07:00 ET; 6 items; 1 material)
 
 Monitor reported 6 new items (open-weights ×2, trace-act ×1, export-controls

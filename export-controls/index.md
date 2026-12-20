@@ -322,6 +322,40 @@ enforcement, and authority-mapping analyses.
 - Sources: https://timesofindia.indiatimes.com/india/no-significant-impact-on-india-meity-secretary-on-us-chip-export-curbs/articleshow/136165653.cms ;
   aggregator: https://casrai.org/news/india-meity-secretary-krishnan-us-ai-chip-export-controls-impact-2026
 
+### Treasury sanctions threat over Chinese open-weight model "IP theft" (Bessent, 7/21/2026; filed 12/20/2026)
+
+- **CONFIRMED (remarks; the theft/watermark claims behind them are allegations).**
+  Treasury Secretary Scott Bessent said on Fox Business (7/21/2026) that the US
+  would examine Chinese open-source models for signs of intellectual-property
+  theft: "This administration supports open source models, but what we do not
+  support is IP theft. If we see, especially, that overseas models are stealing
+  from our great companies, we have the ability to sanction them because of
+  this theft." He also claimed "we are finding watermarks of our U.S. large
+  language models on many of the Chinese models, and that's unacceptable."
+- Follow-up (7/22/2026, Bessent on X; timestamp verified from the post id):
+  sanctions **and Entity List designations** are on the table for PRC firms
+  whose covert industrial-scale distillation campaigns cross into IP theft.
+- Context: Axios reported one day earlier (7/20) that the administration was
+  weighing a wholesale restriction on Chinese open-source models, including
+  Entity List additions and federal procurement rules; officials disputed the
+  broadest version of that report (per TechCrunch).
+- **Evidence caveat:** the watermark/distillation claims are the Treasury
+  Secretary's assertions; no published technical evidence located, and
+  secondary analysis argues watermark signals can be stripped by distillation
+  while preserving capability (vibraniumlabs.ai 7/22 — secondary, not verified
+  against a primary paper).
+- **Why this matters for this repo:** the first explicit Treasury-level threat
+  of sanctions/Entity List designation aimed at Chinese open-weight models
+  specifically — AA26-251A (9/8) covered closed-model API distillation; this
+  extends the enforcement ladder to DHS DeepSeek exclusion → CISA/NSA/FBI
+  distillation advisory → Treasury sanctions threat. **Indicator 2 (Entity
+  List additions) annotated, NOT triggered** — threat only; no rule,
+  designation, or Federal Register document.
+- Sources: https://techcrunch.com/2026/07/21/us-threatens-sanctions-against-chinese-ai-models-over-ip-theft/ ;
+  https://www.cnbc.com/2026/07/21/bessent-china-ai-sanctions.html (fetched 12/20) ;
+  https://www.bloomberg.com/news/articles/2026-07-21/bessent-says-us-will-scrutinize-chinese-ai-models-for-ip-theft (first report; paywalled) ;
+  https://x.com/SecScottBessent/status/2080008411790368895 (7/22 follow-up)
+
 ## Tracker
 
 | Item | Agency | Date | Status | Source |
@@ -339,3 +373,4 @@ enforcement, and authority-mapping analyses.
 | Megaspeed ~$12B gray-market chip network (WSJ-reported; Alice Huang connection per Asia Times) | WSJ / reporters | 2026-11 | REPORTED — no government determination located | asiatimes.com; chosun.com; reuters.com (above) |
 | CISA/FBI/NSA advisory AA26-251A — industrial-scale distillation by DeepSeek, Moonshot, Alibaba, MiniMax, StepFun, Z.AI | NSA/CISA/FBI (joint) | 2026-09-08 | Published advisory; filed under federal-legislation executive context | cisa.gov (above) |
 | India MeitY Secretary S. Krishnan: US chip export curbs "do not apply to Indian data centres"; India "seen as a trusted partner"; ISM 2.0 (200+ companies); Sarvam AI 105B–1T sovereign models under IndiaAI Mission | MeitY (India) — foreign official statement | 2026-11-25 (statement) | **REPORTED** (secondary: ANI via TOI + CASRAI; no MeitY primary located); allied-nation compute-access data point; indicator 6 considered, not triggered (row tracks China) | timesofindia.indiatimes.com; casrai.org (above) |
+| Treasury Secretary Bessent: US could sanction Chinese open-weight models over alleged IP theft/distillation; 7/22 X post extends threat to Entity List designations — watermark claims unverified allegations | Treasury (US) — official statement | 2026-07-21 (statement); 2026-07-22 (follow-up) | **CONFIRMED remarks / allegations unverified**; no designation or rule; indicator 2 annotated, not triggered | techcrunch.com; cnbc.com; bloomberg.com; x.com/SecScottBessent (above) |
