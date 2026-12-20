@@ -2,6 +2,81 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-20 — fortieth monitor run (07:00 ET; 6 items; 1 material)
+
+Monitor reported 6 new items (open-weights ×2, trace-act ×1, export-controls
+×1, kyc-ai ×1, cyber-attribution ×1). No feed failures this tick (failures.log
+last entry 12/16 kill-switch 429). **No tripwire:** no item names a specific
+open-weight model as the tool used in an intrusion — the Poland power-grid item
+is a state-actor attribution (Russian spies; The Register 7/13, stale re-crawl,
+article URL now 404s), no AI model named. No indicator moved; scenario reading
+unchanged (A ~45-50%, B above 50%, C under 10%).
+
+One material filing:
+
+- **UK "Hope for Britain" ten-year plan — CONFIRMED (primary: gov.uk CP 1734,
+  published 12/17/2026; 206-page PDF fetched and full-text extracted 12/20).**
+  Surfaced via the Observer's 12/20 Mistral-sovereignty column. PM Burnham's
+  government presented the plan to Parliament 12/17: "Trusted AI" framing, UK
+  data-centre capacity for sensitive workloads, manufacturing clusters,
+  "strategic stakes" in British AI firms, AI Taskforce strategy to come. Key
+  repo finding: **the plan text has 0 mentions of open weights / open source /
+  foundation models** — the open-weight-fallback angle is techUK's analysis
+  ("continuity floor … open-weight AI models run on UK or allied compute") and
+  the Observer's framing of Mistral 5, not government policy. Verbatim-verified
+  admissions: "if something were to go wrong and we were to lose access to
+  these models, we do not have a fallback"; "explore each and every option to
+  ensure Britain has control over the AI models underpinning critical national
+  functions"; "Britain will only have control if we have our own home-grown AI
+  sector, rather than just depending on the companies and technology of those in
+  the USA and China." Filed in sovereign-ai-rsi/index.md + tracker row. Watch
+  the AI Taskforce strategy and Spending Review for whether "control over models
+  underpinning critical national functions" matures into procurement/access
+  policy where open weights are the candidate fallback. No indicator moved (UK
+  policy touches no row 1-16 trigger).
+  Primary: https://www.gov.uk/government/publications/hope-for-britain
+- Bookkeeping: added a framing note to the China MOFCOM/MOST draft entry in
+  export-controls/index.md — the "23 AI technologies" headline (Brief IA item,
+  10/16) is the AI subset of the same 40-technology catalogue (RTTNews 10/16,
+  fetched: 40 techs across AI/biotech/solar, 23 of them AI; API/SaaS access
+  excluded; feedback ran through Nov 15), not a separate action.
+
+Not filed (reviewed, with reasons):
+
+- Startup Fortune "Meta releases Muse Glimmer 1.5, a 30B open-weight model that
+  fits on one GPU" (12/20; fetched) — derivative coverage of the run-35 Glimmer
+  1.5 filing (platform-distribution, 12/18). No new primary fact; its figures
+  (AA v5.1 = 31, Apache 2.0, 1M context, DFlash-2 drafters, 24 GiB single-GPU
+  fit) all match the filed entry.
+- The Observer "New Mistral models boost hopes of greater European 'AI
+  sovereignty'" column (12/20; fetched) — commentary on the run-37 Mistral 5
+  NemoChonk filing (platform-distribution, 12/17). Its OpenRouter figure (open
+  weights = 73% of November tokens, up from ~30% at the start of the year)
+  matches the already-filed OpenRouter *State of AI 2026* data (31% → 73%).
+  Two leads inside, neither filed as new facts: the UK ten-year plan (filed
+  above, from the primary) and the Revolut/Dealroom claim (Revolut moved
+  engineers off Anthropic/OpenAI coding tools onto a Chinese open-weight model
+  as default, bill down 90% — single-corporate self-report relayed via
+  Dealroom; Dealroom primary not located; same treatment as the run-39 Netdata
+  self-reported test and the Indian-enterprise The Hindu corporate claims).
+  Nick Clegg BCC-summit quote ("embrace … open-weight and open-source AI
+  models") — single relayed quote, BCC primary not located; lead logged here,
+  not filed.
+- Fight for the Future "Tell Congress: Don't Help Big AI Kill Open Source, Stop
+  The TRACE Act" (12/16) — the campaign action page itself
+  (fightforthefuture.org/actions/trace-act), already cited in the run-31 FFF
+  anti-TRACE filing (stakeholders/open-weights-side.md, 12/17). Duplicate; no
+  new primary fact.
+- Brief IA "China: Export Controls on 23 AI Technologies and Model Thresholds"
+  (10/16) — stale re-crawl of the filed Oct 16 MOFCOM/MOST draft entry; framing
+  note added above so the 23-vs-40 mismatch doesn't get re-litigated.
+- Resemble AI "Deepfake Detection in Enhancing AML Compliance" (8/24) — stale
+  vendor blog content, query misfit on kyc-ai; same treatment as runs 32/37's
+  Resemble noise items.
+- The Register "EU and UK officially blame Russian spies for cyberattack on
+  Poland's power grid" (7/13) — stale re-crawl (~5 months old); state-actor
+  attribution, no AI model named, not a tripwire; article URL now 404s.
+
 ## 2026-12-19 — thirty-ninth monitor run (19:00 ET; 10 items; 2 material)
 
 Monitor reported 10 new items (open-weights ×2, trace-act ×1, export-controls

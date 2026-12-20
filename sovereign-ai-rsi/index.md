@@ -251,6 +251,50 @@ consensus, compute-access restrictions, export of training infrastructure.
   #5 not triggered); no other indicator moved.
 - Source: https://newsroom.accenture.com/news/2026/accenture-federal-services-and-reflection-partner-to-accelerate-sovereign-open-weight-si-across-the-u-s-federal-government
 
+### UK "Hope for Britain" ten-year plan — sovereign AI capability, silent on open weights (published 2026-12-17; filed 2026-12-20) — CONFIRMED (primary: gov.uk CP 1734)
+
+- **CONFIRMED (primary: gov.uk/government/publications/hope-for-britain; 206-page
+  PDF fetched and full-text extracted 12/20).** PM Andy Burnham's government
+  presented "Hope for Britain" (CP 1734, ISBN 978-1-5286-6968-9) to Parliament on
+  12/17/2026 — a ten-year plan framing AI around "Trusted AI": public control,
+  UK-located data-centre capacity for the most sensitive workloads (Data Centre
+  Covenant), flagship manufacturing clusters (North East, Scotland, Wales, NI),
+  "strategic stakes" in British AI companies, an AI Taskforce AI strategy, and
+  G20-presidency frontier guardrails.
+- **Key finding for this repo — the plan never mentions open weights.** Full-text
+  search of the extracted PDF: **0 hits** for "open-weight", "open source",
+  "foundation model", or any model/lab name (incl. Mistral). The open-weights
+  connection is external: techUK's analysis (12/17, secondary) proposes a
+  "continuity floor" combining near-frontier capabilities from trusted partners
+  "with open-weight AI models run on UK or allied compute", and the Observer's
+  12/20 column (Ben Zaranko) frames Mistral 5 as a potential UK fallback. Neither
+  is government policy.
+- **Verbatim-verified admissions (PDF text):** "if something were to go wrong and
+  we were to lose access to these models, we do not have a fallback. We need to
+  address this absence quickly"; the commitment to "explore each and every option
+  to ensure Britain has control over the AI models underpinning critical national
+  functions"; and "Britain will only have control if we have our own home-grown
+  AI sector, rather than just depending on the companies and technology of those
+  in the USA and China." The plan also says Britain "will never shut ourselves off
+  from the best technology, wherever it comes from" — resilience framing, not
+  restriction.
+- **Relevance:** a G7 government's decade-long AI strategy admitting dependence on
+  foreign models with no fallback is the demand-side logic of the sovereignty
+  debate this repo tracks; if "control over models underpinning critical national
+  functions" matures into procurement or access policy, open weights are the
+  candidate fallback techUK argues for. Watch the AI Taskforce strategy and the
+  Spending Review. No indicator moved — the scoreboard tracks US action and
+  China's gate; UK policy touches no row 1-16 trigger.
+- Stakeholder note (not filed separately): the Observer column quotes former Meta
+  SVP and ex-Lib Dem leader Nick Clegg telling a British Chambers of Commerce
+  summit the UK state should "embrace … the importance of open-weight and
+  open-source AI models" — single relayed quote, BCC primary not located; logged
+  as a lead in alerts-log.md.
+- Sources: https://www.gov.uk/government/publications/hope-for-britain ;
+  PDF: https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf ;
+  techUK: https://www.techuk.org/insights/policy-views/hope-for-britain-trusted-ai-and-the-ten-year-plan ;
+  Observer column: https://observer.co.uk/news/business/article/new-mistral-models-boost-hopes-of-greater-european-ai-sovereignty
+
 ## Tracker
 
 | Item | Date | Detail | Source |
@@ -265,3 +309,4 @@ consensus, compute-access restrictions, export of training infrastructure.
 | AFS × Reflection sovereign open-weight SI partnership | 2026-12-02 | Reflection "First Preferred Public Sector Partner"; Beam + co-developed customized models for U.S. federal agencies incl. an air-gapped national-security mission workflow; 5,000+ AFS engineers get Beam access; early access to future Reflection models | newsroom.accenture.com (above) |
 | BharatGen Param 2 Embedding 1B open-weight release | 2026-12-16 | IIT Bombay-led BharatGen; 1.42B embedding model, English + 22 scheduled Indian languages; Apache 2.0 weights on HF (first fully permissive BharatGen release vs non-commercial Param2-17B-Thinking); vendor-reported #1 of 235 on MTEB(Indic v1), 688 docs/sec on one H100 | bharatgen.com (above) |
 | Indian enterprise open-weight adoption (The Hindu) | 2026-12-18 | Hybrid routing trend: routine workloads to open-weight models; Coforge cites fintech client shifting >90% of requests off a $3M/mo frontier bill, ~70% TCO cut (corporate claim); Wipro/SAIGroup quotes; surveys: 39-70% open-source adoption | thehindu.com (above) |
+| UK "Hope for Britain" ten-year plan | 2026-12-17 | CP 1734; "Trusted AI" sovereign-capability plan; admits no fallback if foreign model access lost; explores "each and every option" for control of models underpinning critical national functions; 0 open-weight mentions in plan text (open-weight fallback is techUK/Observer framing, not policy) | gov.uk (above) |

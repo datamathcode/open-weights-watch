@@ -47,6 +47,17 @@ enforcement, and authority-mapping analyses.
 - Draft controls over 40 technologies, including outright prohibitions on
   "AI-driven autonomous malware generation and mutation technologies" and
   restrictions on future models above specific performance thresholds.
+- **Framing note (added 2026-12-20):** coverage headlining "23 AI
+  technologies" refers to the AI subset of this same 40-technology
+  catalogue — not a separate action. RTTNews (10/16/2026, fetched)
+  confirms: the proposed revision covers 40 technologies across AI,
+  biotechnology and solar power, of which 23 are AI; most AI technologies
+  stay freely exportable; API/website/app/SaaS access is excluded; and
+  public feedback ran through Nov 15. Secondary coverage gives the sector
+  split as 23 AI + 5 biopharma + 12 solar (dataphoenix.info; not separately
+  fetched).
+  Sources: https://www.rttnews.com/3699880/china-proposes-export-controls-on-23-ai-technologies-amid-u-s-tech-rivalry.aspx ;
+  https://dataphoenix.info/news/china-ai-export-control-catalog-consultation-2026
 - Per CNAS, the draft rules "do not seem to affect China's existing open-weight
   models," but herald a shift toward a regulated, security-oriented approach
   to model releases.
