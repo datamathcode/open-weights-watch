@@ -929,6 +929,48 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   https://www.primeintellect.ai/papers/intellect-4.pdf ;
   secondary: https://cryptobriefing.com/prime-intellect-releases-intellect-4-model/
 
+### "The Deepfake Hydra" — post-takedown audit of open-weight deepfake models (filed 2026-12-19)
+
+- **CONFIRMED (primary: arXiv:2612.23104, submitted 2026-12-14, cs.CR + cs.AI;
+  Will Hawkins, Chris Russell, Brent Mittelstadt; secondary: Superpower Daily
+  12/19).** Empirical audit of what happened after Civitai removed tens of
+  thousands of downloadable model weights in May 2025 — weights for models
+  designed to generate images of specific, identifiable people, mostly women.
+- **Findings (abstract, primary):** of **34,439 tracked deepfake models**,
+  Civitai removed **99.3%**; **98.9% remain indexed online**; a
+  **hash-identical mirrored file exists for 83.5%** of the tracked models,
+  "mostly found on two platforms: TensorFiles and Hugging Face." **50,767
+  mirrors** identified in total; some models mirrored 100+ times. Hugging Face
+  has taken "sporadic enforcement action against deepfake models," but more
+  continue to be uploaded. The authors' term: a **"hydra effect"** — deleted
+  models persist through a web of mirrors; removal from one platform "does not
+  ensure that they disappear from the ecosystem."
+- **Method:** CivArchive, an index that tracks model files via SHA-256 hashes
+  — file-identity matching across hosts, independent of names/descriptions.
+  The paper keeps two measures distinct: "still indexed" (98.9%) vs
+  "hash-identical mirror confirmed" (83.5%).
+- **Proposal:** deploy and maintain **cross-industry hash-matching databases**
+  of model weights so participating hosts can recognize known files —
+  presented by the authors as an initial friction measure against access or
+  sharing of deepfake models, not a demonstrated elimination mechanism, with
+  open policy questions on cross-platform participation.
+- **Why it matters for this repo:** the first hash-level empirical audit of
+  open-weight takedown persistence. (a) It quantifies the leakage any
+  platform-side removal faces: one takedown leaves 83.5% of tracked files
+  mirrored elsewhere, mostly on TensorFiles and Hugging Face — HF being the
+  channel at the center of the TRACE Act KYC debate. (b) It supports the
+  distributed-fallback pattern already on file (OpenFace/PirateFace/NostrFace
+  entry; ThreatDown census) — mirrors persist because open-weight files are
+  trivially re-hostable. (c) Directly relevant to the enforcement debate
+  around TRACE-Act-style platform duties: identity/KYC at upload-download
+  points does not address re-hosting of already-published files; a hash
+  registry would be a complementary, not competing, control. (d)
+  **Indicator 16 considered, NOT triggered:** HF's sporadic deepfake
+  enforcement is existing content moderation on NCII deepfake models, not a
+  takedown or gating program for offensive cyber capability.
+- Sources: https://arxiv.org/abs/2612.23104 ;
+  secondary: https://superpowerdaily.com/posts/researchers-find-identical-mirrors-for-83-5-of-tracked-civitai-deepfake-models
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
@@ -962,3 +1004,4 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | Aikido Altar: open-weight security model compressed from Z.ai GLM-5.3 (1.51TB→488GB→328GB via quantization + Cerebras REAP pruning; 92% vulnerability coverage claimed); autonomous pentest on the Aikido Machine appliance, air-gapped-capable; 4×H200 + vLLM | Aikido Security (Ghent, BE; weights managed by Aikido) | 2026-09-22/24 (report); blog re-surfaced 12/14 | **CONFIRMED (Techzine detailed report + Aikido announcement)**; TRACE derivative-clause observation (commercial derivative of a PRC-origin open base); sovereign/air-gapped cyber-defense demand signal; not a tripwire (released defensive model) | techzine.eu/news/security/144446; linkedin.com/pulse/introducing-aikido-altar (above) |
 | Meta Muse Glimmer 1.5: ~29.6B dense + 1.8B ViT perception encoder, Apache 2.0, 1M+ context, text/image/video in; INT4/NVFP4 QAD checkpoints for 24–32 GB GPUs; DFlash-2 drafters; open-sourced muse-inference local engine; DeepSWE v1.1 74.1 (vendor-run); AA Intelligence Index v5.1 = 31 (independent, highest open-weight <50B per AA); **same-day abliterated derivatives on HF** (OpenUncensored 21:39 UTC, AtomicChat 22:33 UTC) | Meta Superintelligence Labs (own weights on HF) | 2026-12-18 (launch; card "December 2026") | **CONFIRMED (primary: HF card + API)**; US-lab voluntary open-weight release under the most permissive license; sub-frontier (indicator 5 not triggered); abliterated-derivative wave = live guardrail-free-channel data point | huggingface.co/meta-models/Muse-Glimmer-1.5-30B (above) |
 | ThreatDown "2026 Cybercrime in the age of AI": **6,644 guardrail-free models on HF** (census of 15,865 uploads; labels abliterated/uncensored/decensored/heretic/unfiltered), **22M+ downloads in 30 days**; criminal AI "rents rather than builds" (WormGPT/Kriminal/DadGPT/Xanthorox on Cloudflare/GCloud/Anthropic/xAI/Vercel/DeepSeek/Alibaba infra); ~6-month window to criminal-marketplace proliferation (vendor assessment). Forbes 12/18 adds crypto-rails migration (Venice AI $65M/$1B + VVV; x402 211M txns/~$44M; HeyOpen 12/17) — REPORTED | ThreatDown (research); Hugging Face (channel) | 2026-07-21 (press release); 2026-12-18 (Forbes analysis) | **CONFIRMED (primary: ThreatDown press release, reproducible census method)**; quantifies the exact channel TRACE Act targets; indicator 12 not triggered (license-respecting listings) | threatdown.com press release (above); forbes.com (above) |
+| "The Deepfake Hydra" audit (arXiv:2612.23104, 12/14): 34,439 Civitai deepfake models post-May-2025 takedown — 99.3% removed from Civitai but 98.9% still indexed, **83.5% hash-identical mirrors elsewhere** (50,767 mirrors; mostly TensorFiles + Hugging Face; some models 100+ copies); "hydra effect"; proposes cross-industry SHA-256 hash-matching database as a friction measure | Civitai / TensorFiles / Hugging Face (channels); Hawkins, Russell & Mittelstadt (research) | 2026-12-14 (paper) | **CONFIRMED (primary: arXiv abstract)**; first hash-level takedown-persistence audit; quantifies leakage any platform takedown faces; indicator 16 considered, not triggered | arxiv.org/abs/2612.23104 (above) |

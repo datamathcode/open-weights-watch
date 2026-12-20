@@ -2,6 +2,83 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-19 — thirty-ninth monitor run (19:00 ET; 10 items; 2 material)
+
+Monitor reported 10 new items (open-weights ×2, trace-act ×1, export-controls
+×1, state-bills ×3, platforms ×1, kyc-ai ×1, cyber-attribution ×1). No feed
+failures this tick (failures.log last entry 12/16 kill-switch 429). **No
+tripwire:** no item names a specific open-weight model as the tool used in an
+intrusion or exploit campaign — the Sweden/Russia thermal-plant item is a
+state-actor attribution (Russian government-linked hackers; attempted
+destructive attack blocked; no AI model mentioned at all), and it is a stale
+4/15 re-crawl. No indicator moved; scenario reading unchanged (A ~45-50%, B
+above 50%, C under 10%).
+
+Two material filings:
+
+- **"The Deepfake Hydra" audit — CONFIRMED (primary: arXiv:2612.23104,
+  submitted 12/14/2026; Hawkins, Russell & Mittelstadt; secondary: Superpower
+  Daily 12/19).** Post-takedown audit of 34,439 Civitai deepfake model weights
+  (models designed to generate images of specific, identifiable people, mostly
+  women; Civitai removed them May 2025): 99.3% removed from Civitai, but 98.9%
+  still indexed online and **83.5% have a hash-identical mirror on another
+  platform** — 50,767 mirrors total, mostly on TensorFiles and Hugging Face;
+  some models mirrored 100+ times. HF sporadic enforcement continues alongside
+  continued uploads — a "hydra effect." Proposes a cross-industry SHA-256
+  hash-matching database as an initial friction measure. Filed in
+  platform-distribution/index.md + tracker row. Indicator 16 annotated
+  (considered, no move — content moderation on NCII deepfakes, not an
+  offensive-cyber takedown program).
+  Primary: https://arxiv.org/abs/2612.23104
+- **India MeitY on US chip export controls — REPORTED (secondary: ANI via
+  Times of India 11/26/2026 + CASRAI aggregation; monitor surfaced 12/19;
+  statement dated 11/25/2026).** MeitY Secretary S. Krishnan: US restrictions
+  on advanced AI chip supply "do not apply to Indian data centres"; India is
+  "seen as a trusted partner." Also: India Semiconductor Mission 2.0 (200+
+  companies), Sarvam AI 105B–1T sovereign models under the IndiaAI Mission.
+  No MeitY primary document located; CASRAI's regulatory table not verified
+  against Federal Register text. Filed in export-controls/index.md + tracker
+  row. Indicator 6 considered, not triggered (row tracks China; this is a
+  different destination, status confirmation only).
+
+Not filed (reviewed, with reasons):
+
+- CASRAI "Meta releases Muse Glimmer 1.5 AI model, 30B open weights for one
+  GPU" (12/19) — derivative coverage of the run-35 Glimmer 1.5 filing
+  (platform-distribution, 12/18). No new primary fact.
+- BankInfoSecurity "How to Choose Between Frontier and Open-Weight AI Models"
+  (12/04) — buyer's-guide explainer; no government or industry action; query
+  misfit on the open-weights feed.
+- TIKR "Open Models Are an Endangered Species in Washington, Says David
+  Sacks" (12/15; fetched) — stock-analysis commentary wrapping Sacks's All-In
+  ep. 300 remarks (12/11), already filed in stakeholders/open-weights-side.md
+  (run fifteen, 12/14); the SAFE AI Act discussion draft it references is
+  already tracked in federal-legislation. No new primary fact.
+- NYT "U.S. and China Balance A.I. Risks and Rivalry" (9/22) — stale general
+  analysis; query misfit on state-bills.
+- CSIS "Toward a Federal Framework" (8/03) — stale think-tank commentary on
+  frontier AI regulation (precedent: CSIS 11/18 remote-access commentary not
+  filed); no new fact.
+- Reason Foundation "California is reshaping online access in the name of
+  child safety" (11/03; fetched) — commentary on CA 2026 child-safety laws
+  (AB 1709 feeds, SB 243/SB 1119 Adam's Law chatbots, SB 867 toy ban,
+  AB 1043/1856 age assurance, AB 2246 AADC revision, AB 2 social-media
+  liability). None restrict open-weight model distribution; not
+  open-weights-specific (precedent: age-verification items passed over).
+- Biometric Update "Digital identity becomes critical infrastructure" (12/19;
+  fetched) — weekly digital-identity industry roundup. The AI-relevant items
+  it covers (Microsoft cloud-KYC proposal; US bill on identity checks for AI
+  model downloads) are already filed in platform-distribution. No new
+  open-weights action.
+- TechCrunch "Sweden blames Russian hackers for attempting 'destructive'
+  cyberattack on thermal plant" (4/15; fetched) — state-actor attribution
+  (Russian government-linked hackers; attempted attack blocked by a built-in
+  protection mechanism; minister Bohlin). No AI model named or implicated;
+  stale re-crawl. Not a tripwire; out of scope.
+
+No feed failures. Indicator 16 annotated (no move); no other indicator
+touched.
+
 ## 2026-12-19 — thirty-eighth monitor run (15:00 ET; 4 items; 0 material — quiet tick)
 
 Monitor reported 4 new items (export-controls ×1, state-bills ×1,

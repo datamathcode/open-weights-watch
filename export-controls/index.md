@@ -274,6 +274,43 @@ enforcement, and authority-mapping analyses.
   Lawfare: https://www.lawfaremedia.org/article/export-controls-already-give-the-government-ai-shutdown-powers ;
   TokenPost: https://www.tokenpost.com/news/regulation/72736
 
+### India MeitY: US chip export controls "spare" India (statement 2026-11-25; filed 2026-12-19) — REPORTED (secondary)
+
+- **REPORTED (secondary — ANI wire via Times of India 11/26/2026 + CASRAI
+  aggregation; monitor surfaced 12/19; no MeitY primary document located).**
+  MeitY (Electronics and IT) Secretary **S. Krishnan**, New Delhi, November 25,
+  2026: tightened US export curbs on advanced AI semiconductors will have no
+  significant impact on India — verbatim per TOI/ANI: "I do not think there is
+  any significant impact on India… The restrictions on the supply of chips to
+  data centres do not apply to Indian data centres, and I think India is seen
+  as a trusted partner."
+- **Context (as reported):** the statement reassured Indian universities,
+  labs, and commercial cloud providers over BIS actions (the AI Diffusion
+  framework lineage and the November 19, 2026 remote-access IFR — see entries
+  above). Krishnan also reported **India Semiconductor Mission 2.0** interest
+  from 200+ companies preparing project applications, and sovereign-model
+  efforts: **Sarvam AI** building 105B–1T-parameter foundation models under
+  the IndiaAI Mission, plus a Stanford-alumni TTS model ("Chariot One").
+  IndiaAI Mission compute: 10,000+ subsidized GPUs via public-private
+  partnership (CASRAI/IndiaAI).
+- **Verdict basis:** REPORTED, not CONFIRMED — a single official's remarks
+  relayed by wire (ANI) and aggregators; no MeitY press release or transcript
+  located. CASRAI's regulatory table (e.g., "TPP ≥ 4800" thresholds, VEU
+  framing) is aggregator analysis not verified against Federal Register text;
+  CASRAI also frames the controls around the January 2025 AI Diffusion
+  framework, which the repo's own records show was rescinded by the
+  2026-11-19 remote-access IFR.
+- **Why it matters for this repo:** an allied-nation data point on the
+  chip-control geography — India publicly positioned as a "trusted partner"
+  outside the restriction perimeter while IndiaAI compute scales. Pairs with
+  the repo's India open-weight entries (stakeholders/open-weights-side.md
+  Poonen 12/12; analysis explainer "India is the swing case"). **Indicator 6
+  (compute flow) considered, NOT triggered** — the row tracks China's
+  training capacity; this is a status confirmation for a different
+  destination, with no rule or flow change.
+- Sources: https://timesofindia.indiatimes.com/india/no-significant-impact-on-india-meity-secretary-on-us-chip-export-curbs/articleshow/136165653.cms ;
+  aggregator: https://casrai.org/news/india-meity-secretary-krishnan-us-ai-chip-export-controls-impact-2026
+
 ## Tracker
 
 | Item | Agency | Date | Status | Source |
@@ -290,3 +327,4 @@ enforcement, and authority-mapping analyses.
 | CSET "Legal Limitations on the Use of Export Controls for AI Models" — Commerce deference; prerelease licensing recommendation; weights-vs-outputs clarity; internal-model controls likely incentivize secrecy | CSET (Georgetown; Micah Musser) | 2026-12-10 | Published issue brief | cset.georgetown.edu (above) |
 | Megaspeed ~$12B gray-market chip network (WSJ-reported; Alice Huang connection per Asia Times) | WSJ / reporters | 2026-11 | REPORTED — no government determination located | asiatimes.com; chosun.com; reuters.com (above) |
 | CISA/FBI/NSA advisory AA26-251A — industrial-scale distillation by DeepSeek, Moonshot, Alibaba, MiniMax, StepFun, Z.AI | NSA/CISA/FBI (joint) | 2026-09-08 | Published advisory; filed under federal-legislation executive context | cisa.gov (above) |
+| India MeitY Secretary S. Krishnan: US chip export curbs "do not apply to Indian data centres"; India "seen as a trusted partner"; ISM 2.0 (200+ companies); Sarvam AI 105B–1T sovereign models under IndiaAI Mission | MeitY (India) — foreign official statement | 2026-11-25 (statement) | **REPORTED** (secondary: ANI via TOI + CASRAI; no MeitY primary located); allied-nation compute-access data point; indicator 6 considered, not triggered (row tracks China) | timesofindia.indiatimes.com; casrai.org (above) |
