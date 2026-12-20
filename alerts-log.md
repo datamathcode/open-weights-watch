@@ -2,6 +2,47 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-20 — forty-second monitor run (15:00 ET; 2 items; 1 material)
+
+Monitor reported 2 new items (state-bills ×1, kyc-ai ×1).
+No feed failures this tick (failures.log last entry 12/16 kill-switch 429).
+**No tripwire:** no item names a specific open-weight model as the tool in an
+intrusion campaign. No indicator moved; scenario reading unchanged
+(A ~45-50%, B above 50%, C under 10%).
+
+One material filing:
+
+- **Great American Artificial Intelligence Act (GAAIA) — Obernolte (R-CA) +
+  Trahan (D-MA) discussion draft — CONFIRMED (primary: obernaulter.house.gov
+  press release 6/4/2026 + section-by-section summary + draft PDF).** Surfaced
+  as a stale 7/21 American Action Forum analysis (state-bills query) but a
+  genuine repo gap: a repo-wide pre-run search found no "Great American" /
+  "GAAIA" (Trahan appears only as a FRONTIER Act H.R. 9925 cosponsor, not with
+  GAAIA). Bipartisan frontier-AI governance framework + state preemption,
+  released 6/4/2026 as a discussion draft (not introduced, no bill number);
+  supported by Franklin, Subramanyam, Houchin, Peters — the same member cluster
+  as the FRONTIER Act but a separate vehicle. Key provisions: CAISI $100M/yr
+  2027-29 (Sec. 102); frontier transparency + incident reporting for large
+  frontier developers >$500M revenue (Sec. 111); IVO audits (Sec. 112);
+  **Sec. 121 preempts state/local laws *specifically targeting AI model
+  development*** (not use/deployment laws; 3-yr sunset). **Open-weights effect:
+  indirect — no distribution restriction**; the frontier duties hit large
+  (mostly closed) developers, and the preemption could block state AI
+  restrictions. Filed in federal-legislation/index.md bill tracker. Indicator
+  move: none — GAAIA is an un-introduced draft, not an enacted statute; the
+  candidate "state preemption" indicator (scenario-indicators candidate #1)
+  stays a lead.
+  Sources: https://obernolte.house.gov/media/press-releases/obernolte-trahan-release-discussion-draft-great-american-ai-act ;
+  https://obernolte.house.gov/sites/evo-subsites/obernolte.house.gov/files/evo-media-document/gaaia-discussion-draft-section-by-section-website.pdf
+
+Not filed (reviewed, with reasons):
+
+- **Resemble AI "4 Ways to Detect and Verify AI-generated Deepfake Audio"
+  (12/6/2024; kyc-ai query)** — stale vendor content-marketing blog (~2 years
+  old) from a voice-cloning/deepfake vendor promoting its own detection/
+  watermarking products; no open-weight, government, or policy content; query
+  misfit. Same treatment as the Resemble noise discards in runs 32/40.
+
 ## 2026-12-20 — forty-first monitor run (11:00 ET; 5 items; 1 material)
 
 Monitor reported 5 new items (open-weights ×3, kill-switch ×1, state-bills ×1).
