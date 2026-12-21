@@ -2,6 +2,87 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-21 — forty-fourth monitor run (07:00 ET; 11 items; 3 material)
+
+Monitor reported 11 new items (open-weights ×9, kill-switch ×1,
+state-bills ×1 — the last is a federal chip-export story misfiled by the
+query). No feed failures this tick.
+**No tripwire:** no item names a specific open-weight model as the tool in
+an intrusion campaign (AFR's "cyberattack wave" framing names no model;
+the Delangue-related coverage references the July 2026 HF incident as a
+*defensive* use). No indicator moved; scenario reading unchanged
+(A ~45-50%, B above 50%, C under 10%).
+
+Three material filings + one minor enrichment:
+
+- **Senate passes sweeping chip export-control package (12/20) —
+  CONFIRMED (primary: Bloomberg first report; congress.gov S.4456 +
+  H.R.6875; Reuters + Guardian same-day).** Unanimous consent after
+  overnight negotiations; bill text unreleased at filing; package
+  incorporates versions of the AI Overwatch Act (covered-IC licensing to
+  countries of concern; Senate version limits the chip-sale section to
+  Chinese military companies after a Lenovo-requested change; Tillis
+  released his hold), the Chip Security Act (location tracking/inventory
+  monitoring to prevent diversion), and the MATCH Act (ASML/Tokyo
+  Electron equipment restrictions + US service authorization; per the
+  Guardian, reaches DUV immersion). Bloomberg ties passage to the
+  "controversy surrounding Jensen Huang" — connects to the repo's
+  Megaspeed/Alice Huang/board-letter thread. Banks: "the strongest
+  package of export controls of all time." House two-thirds
+  suspension-of-rules vote expected Monday 12/21 — **outcome pending at
+  filing time; next run should pick it up.** RBC-Ukraine's extra
+  "Blade Act in the package" claim is NOT in Bloomberg's account —
+  recorded as unconfirmed. Filed export-controls/index.md + tracker row;
+  indicator 6 annotated, no move (legislation pending, not licence or
+  enforcement action).
+- **Anthropic "Expanding our safeguards on AI research" (12/18,
+  McCandlish) — CONFIRMED (primary fetched: anthropic.com/news +
+  McCandlish X post).** Next Opus to block LLM-pretraining research
+  (training data, tokenizers, architectures, optimizers, scaling) for
+  all users at all model sizes, visible fallback; training changes since
+  Fable 5.2 slow public-model LLM-R&D gains; goal: keep released models
+  from advancing substantially beyond Opus 5.5 in this area; internal
+  research models exempt (objection acknowledged); rationale = compute
+  multipliers + the RSI loop + China catch-up (explicitly cites Chinese
+  labs training on Claude's answers — links the distillation thread);
+  self-binding: 6-week pretraining delay, 14-day wait test, external
+  evaluators, support for 60–90-day laws with government block
+  authority. First explicit US-frontier-lab block of released-model
+  pretraining assistance — capability withholding, not attribution,
+  not a tripwire. Reaction layer (Huang clip via Nvidia's X account;
+  Musk "Good point"; Delangue/Sweeney "anti-competitive"; Ted Sanders
+  nuanced) filed as REPORTED secondary — shattered.io's own analysis
+  concedes the facts are thinner than the reaction volume. Filed
+  capability-withholding/index.md + tracker row; stakeholders/index.md
+  Anthropic row updated.
+- **Australia: business + opposition pressure on cheap Chinese AI
+  models (AFR 12/21) — REPORTED (secondary; paywalled, lede
+  fetched).** Businesses warned of national/economic-security risk from
+  adopting Chinese AI models; industry leaders + the opposition want
+  government clarity for private companies and critical infrastructure;
+  Coalition cybersecurity spokesman Aaron Violi mooting a Huawei-style
+  ban; no model named. First allied-nation Ban-A-pressure data point;
+  opposition mooting, not policy. Filed
+  stakeholders/restriction-side.md row.
+- **Minor enrichment — Delangue/Dealroom (12/21):** Dealroom news-note
+  summary of the Big Technology Podcast episode already filed 12/17.
+  New figures: HF 20M users (from 18M), 3M models, 500K datasets, 1M
+  apps; open-weight 70–80% of coding/developer usage vs ~80% closed at
+  late 2025 (his characterization); Dealroom dates the Nvidia sale to
+  September 2026 "just under $13bn" vs the repo's August 2026
+  (Reuters/Business Insider) — discrepancy noted, unresolved. Added to
+  stakeholders/open-weights-side.md HF row.
+
+Not filed (derivatives/stale/commentary): Prime Intellect INTELLECT-4
+MarkTechPost piece (12/19 filing on file — platform-distribution +
+indicator 5 note); Mistral 5 Nano/Flash ×2 (Online Tech Tips +
+digitimes; 12/17 filing on file — run-41 precedent); Meta Muse Glimmer
+1.5 Startup Fortune piece (12/18 filing on file — run-35/39/40
+precedent); BeInCrypto "China Could Win the AI Race" (market
+commentary); Emergent "Mistral vs Qwen" (vendor comparison blog); NYP
+kill-switch column 11/20 (stale opinion re-crawl; H.R. 9917 tracked —
+run-41 precedent).
+
 ## 2026-12-20 — forty-third monitor run (19:00 ET; 2 items; 1 material)
 
 Monitor reported 2 new items (open-weights ×1, export-controls ×1).

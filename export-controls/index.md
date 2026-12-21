@@ -356,6 +356,84 @@ enforcement, and authority-mapping analyses.
   https://www.bloomberg.com/news/articles/2026-07-21/bessent-says-us-will-scrutinize-chinese-ai-models-for-ip-theft (first report; paywalled) ;
   https://x.com/SecScottBessent/status/2080008411790368895 (7/22 follow-up)
 
+### Senate passes sweeping chip export-control package aimed at China (2026-12-20)
+
+- **CONFIRMED (primary: Bloomberg first report 12/20, Wasson/Birnbaum/
+  Eastland; congress.gov bill pages; Reuters + Guardian same-day; House
+  vote pending at filing time).** The US Senate passed, by unanimous
+  consent on Sunday 2026-12-20 after overnight negotiations, a package of
+  export-control legislation on advanced AI chips and chipmaking equipment
+  aimed at China. The bill language had not yet been released as of
+  reporting (Bloomberg).
+- **Package contents** (versions of three bills, per a Senate aide via
+  Bloomberg):
+  - **AI Overwatch Act** — S.4456 (Warren/Shaheen, introduced 4/30/2026)
+    and H.R.6875 (Mast R-FL, introduced 12/18/2025): license requirement
+    for export/reexport/in-country transfer of covered integrated circuits
+    (ECCN 3A090/4A090 + functionally equivalent + certain 5A002.z) to
+    countries of concern (PRC incl. HK/Macau); terminates pre-existing
+    licenses for covered ICs to entities in countries of concern. The
+    Senate-passed version's chip-sale section applies **only to Chinese
+    military companies** (Bloomberg/TNS); the change was requested by
+    Lenovo, headquartered in China and North Carolina (Bloomberg/TNS).
+  - **Chip Security Act** — directs Commerce to require location-tracking
+    or inventory-monitoring mechanisms on advanced AI chips sent abroad,
+    to prevent diversion to countries of concern (Bloomberg/TNS; Reuters).
+  - **MATCH Act** — restricts sales of chipmaking equipment to China
+    (ASML, Tokyo Electron) and requires US authorization to service
+    restricted tools; per the Guardian, reaches ASML DUV immersion
+    machines.
+- **Political frame:** Bloomberg ties passage to "the controversy
+  surrounding Nvidia Corp. Chief Executive Officer Jensen Huang" — the
+  repo's existing Huang thread (Megaspeed indictment unsealed 12/08;
+  Alice Huang connection per Asia Times; board letter on Huang's
+  reinstatement; House Intel testimony 12/10). Sen. Jim Banks (R-IN):
+  "the strongest package of export controls of all time, including my
+  Overwatch bill" (X, via Bloomberg/TNS). Sen. Thom Tillis had blocked
+  progress; he released his hold after the Lenovo-requested change
+  (Bloomberg/TNS). Sen. Elizabeth Warren called passage an important step
+  and said more measures are ready (RBC-Ukraine via Bloomberg). Sen. Chuck
+  Schumer: House passage "throws up a giant stop sign telling Jensen Huang
+  and Nvidia: stop putting your profits over American security" (X, via
+  Guardian).
+- **House action pending at filing time (2026-12-21 07:00 ET):** the House
+  was expected to take up the package the same day (Monday 12/21) under
+  "suspension of the rules" — a fast track requiring a **two-thirds vote**
+  that bypasses typical legislative slowdowns; Rep. Mast said he would
+  bring the three bills to the floor. If passed, the package goes to the
+  President's desk (Yahoo/Bloomberg; Reuters; Guardian live blog). The
+  vote outcome was not yet available at filing time — the next watch run
+  should pick it up.
+- **Discrepancy noted:** RBC-Ukraine lists a "Blade Act" (anti-distillation
+  of closed US models) among the package's provisions; Bloomberg's account
+  lists the Overwatch/Chip Security/MATCH versions only. Blade inclusion
+  is **unconfirmed** — do not restate as fact. (The repo separately tracks
+  S. 5252 BLADE Act, Hagerty, introduced 8/5/2026 — see
+  federal-legislation/index.md.)
+- **Background claim (unverified):** RBC-Ukraine mentions an early-December
+  claim by hackers of ~650 GB of stolen internal Nvidia data; not
+  independently checked, not part of the package.
+- **Why this matters for this repo:** this is chip-side, not weights-side —
+  but it tightens the compute upstream that PRC open-weight labs depend on
+  and extends the enforcement ladder already on file (DHS DeepSeek
+  exclusion → CISA AA26-251A → Treasury sanctions/Entity List threat
+  7/21-22 → now statutory chip controls with a Congress-assertion of
+  licensing authority). McCandlish's same-week Anthropic post (filed
+  capability-withholding/) argues chip controls remain important but
+  algorithm spread is harder to contain — the two documents are
+  complementary evidence that the restriction current is moving upstream
+  of weights. **Indicator 6 (HBM and compute flow to China) annotated, no
+  move** — legislation pending, not a licence approval or enforcement
+  action.
+- Sources: https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes ;
+  https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/ ;
+  https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates ;
+  https://www.congress.gov/bill/119th-congress/senate-bill/4456/all-info ;
+  https://www.congress.gov/bill/119th-congress/house-bill/6875/all-info ;
+  syndicated: https://www.unionleader.com/news/nation-world/chips-export-controls-pass-senate-head-to-house-for-votes-d7693425 ;
+  https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html ;
+  RBC-Ukraine (secondary): https://newsukraine.rbc.ua/news/us-senate-backs-sweeping-bill-to-restrict-1797835066.html
+
 ## Tracker
 
 | Item | Agency | Date | Status | Source |
@@ -374,3 +452,4 @@ enforcement, and authority-mapping analyses.
 | CISA/FBI/NSA advisory AA26-251A — industrial-scale distillation by DeepSeek, Moonshot, Alibaba, MiniMax, StepFun, Z.AI | NSA/CISA/FBI (joint) | 2026-09-08 | Published advisory; filed under federal-legislation executive context | cisa.gov (above) |
 | India MeitY Secretary S. Krishnan: US chip export curbs "do not apply to Indian data centres"; India "seen as a trusted partner"; ISM 2.0 (200+ companies); Sarvam AI 105B–1T sovereign models under IndiaAI Mission | MeitY (India) — foreign official statement | 2026-11-25 (statement) | **REPORTED** (secondary: ANI via TOI + CASRAI; no MeitY primary located); allied-nation compute-access data point; indicator 6 considered, not triggered (row tracks China) | timesofindia.indiatimes.com; casrai.org (above) |
 | Treasury Secretary Bessent: US could sanction Chinese open-weight models over alleged IP theft/distillation; 7/22 X post extends threat to Entity List designations — watermark claims unverified allegations | Treasury (US) — official statement | 2026-07-21 (statement); 2026-07-22 (follow-up) | **CONFIRMED remarks / allegations unverified**; no designation or rule; indicator 2 annotated, not triggered | techcrunch.com; cnbc.com; bloomberg.com; x.com/SecScottBessent (above) |
+| **Senate passes sweeping chip export-control package** (AI Overwatch S.4456/H.R.6875 + Chip Security + MATCH versions; unanimous consent; bill text unreleased at filing; Senate version limits the chip-sale section to Chinese military companies after a Lenovo-requested change; Tillis hold released) | US Congress (Senate) | 2026-12-20 (Senate pass); House two-thirds fast-track vote expected 2026-12-21 | **CONFIRMED** (Bloomberg first report; congress.gov); House outcome pending at filing; indicator 6 annotated, no move | bloomberg.com; reuters.com; theguardian.com; congress.gov (above) |

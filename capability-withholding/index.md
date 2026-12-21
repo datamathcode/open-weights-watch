@@ -325,6 +325,81 @@ biotech, and robotics uses; self-imposed release controls.
 - Sources: https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/ ;
   secondary: https://www.cnbc.com/2026/08/10/openai-astra-cybersecurity-risks.html
 
+### Anthropic — "Expanding our safeguards on AI research": pretraining-research blocks + training changes (2026-12-18)
+
+- **CONFIRMED (primary: anthropic.com/news/expanding-safeguards-ai-research,
+  published 2026-12-18, by Sam McCandlish, Co-Founder and Responsible
+  Scaling Officer; fetched 12/21; McCandlish X post
+  x.com/Sam_McCandlish/status/2134118897267728668).**
+- **Blocks with fallback:** starting with Anthropic's **next Opus model**
+  (unnamed, no release date), Claude will block work on **LLM pretraining
+  research** — training data, tokenizers, model architectures, optimizers,
+  scaling — at **all model sizes and for all users by default**. Blocks are
+  visible; blocked work falls back automatically to an earlier Claude model
+  in the apps; API developers can opt in. Most reinforcement-learning (RL)
+  and kernel work is **not** blocked on the next Opus; more blocks may come
+  in future models, "possibly including on RL work." Non-LLM ML work
+  (finance, recommendation systems, fraud prevention) is not targeted.
+- **Training changes:** since **Claude Fable 5.2** (November), targeted
+  changes to how publicly released models are trained slow how quickly each
+  new model improves at LLM R&D — part of the model itself (limiting what
+  it knows), not request-triggered. Both measures are designed to keep
+  released models from advancing substantially beyond **Claude Opus 5.5**
+  in this area. Anthropic admits the June 2026 safeguard that weakened
+  responses invisibly "was the wrong choice" and now falls back visibly.
+- **Stated rationale — compute multipliers (CMs):** algorithms that let
+  models be trained with less compute; "A multiplier that once took humans
+  over a year to find might now be found by a state-of-the-art AI model in
+  hours." Three risks named: dangerous models spreading (bioweapons/cyber
+  controls become moot if a new model doesn't refuse); progress outpacing
+  human control (the RSI loop running in "more places"); and **China
+  catching up** — "I also don't want Claude to help authoritarian
+  governments such as China's close the gap with democracies"; "Chinese
+  labs have tried to catch up by training models on Claude's answers"
+  (links the repo's distillation thread: AA26-251A, Bessent 7/21-22,
+  Anthropic's own distillation-defenses post).
+- **Internal exemption:** Anthropic's own research models do not have these
+  limits. McCandlish acknowledges the objection ("people might reasonably
+  object that we're keeping a capability for ourselves") and argues
+  internal discoveries can be guarded, tested, and slowed — and that the
+  limits carry commercial costs. Critics read the exemption as a moat
+  (secondary coverage: shattered.io, i10x, PulpBrief).
+- **Self-binding measures in the same post:** next major pretraining run
+  **delayed at least six weeks** (model-weight security + alignment);
+  testing a **14-day waiting period** before using new frontier models on
+  capabilities research; external evaluators given employee-like access;
+  Anthropic **supports laws** applying to every frontier developer "with
+  waiting periods of perhaps 60–90 days and government power to block
+  training runs or model releases" (consistent with the Amodei 12/07 row
+  on file).
+- **Reaction layer (REPORTED — secondary aggregation; facts thinner than
+  the reaction volume; shattered.io analysis 12/20-21 citing India Today +
+  Crypto Briefing):** Nvidia's official X account posted a clip of Jensen
+  Huang making the open-weight case ("Trying to restrict research confuses
+  us"; Huang wants AI to "diffuse into every industry and every country");
+  Huang did not name Anthropic in the clip. Elon Musk replied "Good point";
+  Delangue (HF) and Sweeney (Epic) called the restrictions
+  anti-competitive (per the outlets, no full statements reproduced);
+  OpenAI researcher Ted Sanders respected Anthropic's reasoning while
+  questioning whether current models are dangerous enough to justify
+  limits. No confirmed Opus release date, price, or published policy text.
+- **Why this matters:** the first explicit US-frontier-lab block of its own
+  released models from **LLM-pretraining research assistance** — capability
+  withholding aimed at the compute-multiplier/RSI loop rather than a cyber
+  incident; **not** an attribution, **not** a tripwire. It lands the same
+  week as the Senate chip package (filed export-controls/): McCandlish's
+  post argues chip controls are "still important" but algorithms are
+  harder to contain — a frontier lab self-imposing the upstream throttle it
+  says statute should match. Pairs with the repo's Anthropic thread (gated
+  Mythos; 12/05 joint cryptography statement; Amodei pacing-the-frontier
+  posts) as the strongest concrete example of self-imposed release control.
+- Sources: https://www.anthropic.com/news/expanding-safeguards-ai-research ;
+  https://x.com/Sam_McCandlish/status/2134118897267728668 ;
+  secondary: https://shattered.io/huang-open-source-ai-claude-opus-limits-three-replies-zero-dates-dec-20/ ;
+  https://i10x.ai/news/anthropic-claude-blocks-llm-pretraining-research-next-opus-fallback ;
+  https://pulpbrief.com/brief/anthropic-claude-llm-pretraining-block/ ;
+  https://techorcoffee.com/blog/anthropic-will-block-claude-from-llm-pretraining-research
+
 ## Tracker
 
 | Item | Lab | Date | Detail | Source |
@@ -341,3 +416,4 @@ biotech, and robotics uses; self-imposed release controls.
 | Joint statement: both labs found internet-crypto weaknesses in unreleased models; restricted access, not publishing methods, tightened model security, PQC migration to H1 2027 | Anthropic + OpenAI | 2026-12-05 | CONFIRMED (primary); capability-gating + disclosure coordination; encryption/cryptanalysis thread | anthropic.com/news/joint-statement-cryptography (above) |
 | OpenAI embedded-assessment access dispute: Apollo exec says scope narrowed to "one part of one model's training"; OpenAI calls it a mischaracterization (highest-compute RL run, transcripts, monitors, staff access provided); Nightingale memo: access insufficient to reach conclusions | OpenAI / Apollo Research / Nightingale | 2026-12-04 | PARTIALLY SUPPORTED (TechCrunch; both parties on the record; "insufficient" contested) | techcrunch.com (above) |
 | Astra: "cannot rule out critical cyber capabilities" (Preparedness Framework v2); internal activities paused; universal CoT monitoring; weight protections + encryption; gov/safety-org testing | OpenAI | 2026-08-07 | CONFIRMED (primary: openai.com); capability assessment, not an attribution; first US-lab Critical-threshold cyber statement; backfilled 12/16 | openai.com (above) |
+| Next-Opus blocks on LLM-pretraining research (all users, visible fallback) + training changes since Fable 5.2; internal models exempt; 6-week pretraining delay; 14-day wait tested; backs 60–90-day laws | Anthropic | 2026-12-18 | CONFIRMED (primary: anthropic.com/news + McCandlish X); reaction layer REPORTED (secondary) | anthropic.com (above); x.com/Sam_McCandlish (above) |
