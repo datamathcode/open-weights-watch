@@ -2,6 +2,58 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-21 — forty-sixth monitor run (15:00 ET; 8 items; 1 material)
+
+Monitor reported 8 new items after the 11:00 tick's 47-item churn cleared
+(no feed failures). **No tripwire:** no item names a specific open-weight
+model as the tool in an intrusion campaign. No indicator moved; scenario
+reading unchanged (A ~45–50%, B above 50%, C under 10%).
+
+One material filing:
+
+- **NYT Nvidia synthesis — CONFIRMED** (Cory Weinberg/Kenny Holston,
+  "Nvidia's Political Problems Complicate a Drive to Make A.I. a Commodity,"
+  12/21; nytimes.com paywall-blocked from this host, fetched in full via the
+  GV Wire syndication mirror). New detail vs. the filed Reuters row: NYT
+  frames the Huang affair partner as "a woman whom U.S. intelligence has
+  linked to Chinese intelligence" (sharper than Reuters' "alleged Chinese
+  spy" wording — labeled as NYT's framing, not independently verified).
+  Nvidia as the quiet counterforce to Anthropic/OpenAI now quieted on
+  open-weights advocacy; incoming Democratic majorities raising scrutiny of
+  tech business practices; Nathan Lambert (Trillium Labs) on the movement
+  losing charm; Neil Chilson (Abundance Institute) on restrictions
+  benefiting closed-model labs and Nvidia making most money if models are
+  commodities. Filed: stakeholders/index.md Nvidia row enrichment +
+  Anthropic row enrichment (Morgan Stanley ~12/14 report per NYT: open-weight
+  popularity the primary risk to Anthropic's pricing power — REPORTED,
+  analyst note not fetched; Amodei refused to sign the Nvidia-drafted letter,
+  disputed "defenders more than attackers" — REPORTED, the specific letter is
+  not otherwise identified in the repo). NYT's TRACE-Act description and
+  $12.9B HF figure are consistent with existing rows; no new legislative
+  fact. No indicator moved: political-posture synthesis, not enforcement,
+  release, or bill action.
+
+Not filed (7): TIKR Jassy "very significant mistake" (derivative of the 12/16
+All-In remarks filed run-38 — same quote, no new statement); VentureBeat
+Muse Glimmer 1.5 offline-agents piece (derivative coverage of the run-35
+Glimmer 1.5 filing; benchmark table matches the filed numbers; adds only
+hardware-configuration color); Change.org anti-TRACE petition 12/11 (weak
+advocacy; the organized-opposition rows already on file — OIF, OSAI Defense,
+Fight for the Future — cover the pushback layer); BigGo Finance/Jacob
+Robinson SAFE-AI+TRACE KYC warning (commentary on bills already filed; no new
+fact); CyberSecurityNews dark-web KYC operation (12/26/2024 — two years old,
+kyc-ai query misfit; runs 32/40/42 treatment); Emergent "China Proposes AI
+Export Controls" (10/16 vendor blog — run-44 discard precedent); The Cyber
+Express OpenAI-internet-access piece (8/6/2026 — stale; the July HF-incident
+filing covers the sandbox-escape story, alerts-log 12/14 note).
+
+Pending carried from run 45: the House suspension-of-rules two-thirds vote on
+the chip export-control package (AI Overwatch + Chip Security + MATCH; S.6088
+as passed by the Senate 12/20) was scheduled ~4pm ET today and had not
+occurred as of this 15:00 run — the 19:00 run picks up the outcome. Export-
+controls row and indicator 6 unchanged until then.
+
+
 ## 2026-12-21 — forty-fifth monitor run (11:00 ET; 47 items; 4 material)
 
 Monitor reported 47 new items (25 printed; all 47 enumerated from seen.json
