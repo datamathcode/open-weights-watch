@@ -2,6 +2,67 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-20 — forty-third monitor run (19:00 ET; 2 items; 1 material)
+
+Monitor reported 2 new items (open-weights ×1, export-controls ×1).
+No feed failures this tick (failures.log last entry 12/16 kill-switch 429).
+**No tripwire:** no item names a specific open-weight model as the tool in an
+intrusion campaign (the Buberl interview mentions AI "at scale in cyber
+crime" with no model named). No indicator moved; scenario reading unchanged
+(A ~45-50%, B above 50%, C under 10%).
+
+One material filing:
+
+- **AXA CEO Thomas Buberl: Chinese AI use will become "unavoidable" —
+  CONFIRMED (primary: FT interview transcript, ft.com, published 12/18/2026,
+  conducted late November; fetched 12/20).** Surfaced via Coinpaper
+  aggregation 12/20 ("Why European Companies Could Turn to DeepSeek and Other
+  Chinese AI Models"); "Buberl"/"AXA" appear nowhere in the repo pre-run —
+  genuine gap. First major European financial-services CEO on the record
+  calling Chinese-model adoption unavoidable for European companies: AXA does
+  not use Chinese models yet, but "going forward, it will be unavoidable to
+  also open that avenue." Key open-weight distinction on the record: Kimi is
+  open-weight and cheaper per token, but Chinese models are "often... lumped
+  into data storage in China" — "if you decouple model usage from data
+  storage, then we're talking about something more interesting and different."
+  Also: prefers EU data residency (health-data rules); "models will become a
+  utility"; €500M–€700M AI savings target by 2029; "the only place where AI
+  is at scale is in cyber crime" (no model named — not a tripwire). FT
+  framing: Allianz said it uses DeepSeek; some competitors use Kimi and Qwen
+  (reporter characterization). Corroborated: Dealroom summary 12/18.
+  **Context verified same run (logged here; no separate folder fit):**
+  Eurostat 12/15 — 32.5% of EU enterprises (10+ employees) used AI in 2026,
+  up from 20.0% in 2025 and 13.5% in 2024; Denmark/Netherlands lead at 58.8%
+  (ddn-20261215-2, fetched) — EU adoption backdrop for the European-turn-to-
+  Chinese-models thesis. Filed: stakeholders/structural-parties.md entry +
+  index.md tracker row. Indicator move: none — corporate demand-side signal,
+  not an enforcement/release action; candidate #4 (sovereign adoption) needs
+  a national programme standardising on a Chinese base model, not a CEO
+  statement. Aggregation claims not independently verified and not filed:
+  Siemens' DeepSeek/Qwen experimentation (cites a 10/2025 Siemens blog);
+  per-100M-token price comparison ($75–150 DeepSeek V4.1 Flash vs $1,200
+  GPT-6.2 Sol vs $4,800 GPT-6.3 Astra, "according to the companies' official
+  pricing schedules").
+  Sources: https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e ;
+  https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261215-2 ;
+  https://dealroom.co/news/183301-axa-eyes-700m-in-ai-gains-calls-chinese-models-unavoidable/ ;
+  surfaced via Coinpaper 12/20 (secondary)
+
+Not filed (reviewed, with reasons):
+
+- **The Tech Buzz "Amazon Launches Ergo, Claims 'Most Capable' Open-Weight AI"
+  (12/1; export-controls query)** — stale derivative coverage of the Ergo
+  release already on file at baseline + the 12/15 license-verification entry
+  (stakeholders/open-weights-side.md; aboutamazon.com + HF LICENSE). No
+  benchmarks, no new primary fact; general commentary citing Wired. Same
+  treatment as the prior Ergo derivative discards (ForkLog 12/2, Global
+  Brands Magazine 12/4, Neowin 12/1).
+- **Coinpaper's other two claims already on file:** 83% China-lab share of
+  OpenRouter open-weight tokens (platform-distribution/, OpenRouter State of
+  AI 2026, filed 12/15) and the DeepSeek V4.1 Flash 12/14 update (indicator
+  4 row; platform-distribution/). No new primary fact in the aggregation
+  beyond what was verified through FT + Eurostat above.
+
 ## 2026-12-20 — forty-second monitor run (15:00 ET; 2 items; 1 material)
 
 Monitor reported 2 new items (state-bills ×1, kyc-ai ×1).
