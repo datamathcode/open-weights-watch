@@ -199,6 +199,20 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   - Sources: https://www.webwire.com/ViewPressRel.asp?aId=365423 ;
     https://abliterated.com ; https://www.generalcompute.com/abliterated ;
     secondary: https://artificialintelligence-news.com/news/abliterated-inference-platform-serves-vetted-security-teams
+- **Heretic tool archived (filed 12/21/2026) — CONFIRMED (primary:
+  github.com/p-e-w/heretic repo state, fetched 12/21/2026).** The dominant
+  open-source censorship-removal tool (AGPL; "thousands" of community models
+  published with it; the "heretic" label in the ThreatDown census above) now
+  shows **"THIS REPOSITORY HAS BEEN ARCHIVED"** pointing to issue #601.
+  GIGAZINE reported development "ceased" 11/30/2026 and "will continue"
+  12/7/2026 — the contradiction is unresolved from available sources;
+  continuations/mirrors exist (Codeberg mirror, heretic-org HF organization,
+  heretic.sdad.pro stats site). Heretic 2.0 (ARA method + plugins) had
+  shipped 11/1/2026 per Pillitteri. Tooling availability does not remove the
+  technique: abliteration is published (Arditi et al. 2024) and reproducible
+  without the tool — consistent with the hydra-effect entries above.
+  - Sources: https://github.com/p-e-w/heretic (repo state, fetched 12/21/2026);
+    secondary: GIGAZINE 11/30/2026 + 12/7/2026 items (monitor); https://pasqualepillitteri.it/en/news/20174/glm53-huggingface-takedown-cyber-en (Heretic 2.0 mention)
 
 ### Palantir AIP distributes Thinking Machines open-weights models (Dec 2026)
 
@@ -971,6 +985,20 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 - Sources: https://arxiv.org/abs/2612.23104 ;
   secondary: https://superpowerdaily.com/posts/researchers-find-identical-mirrors-for-83-5-of-tracked-civitai-deepfake-models
 
+### HF's first offensive-cyber takedown: penclaw GLM-5.3 abliterated build disabled; uncensored-removal wave begins (Oct 2026; filed 2026-12-21; corrects indicator 16)
+
+- **CONFIRMED (removal directly verified: huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber no longer publicly resolves — 404 checked 12/21/2026; corroboration: Hacker News item 50322099; stunlaw blog 11/12/2026; event details: Pasquale Pillitteri 10/2/2026, fetched).**
+- Hugging Face disabled **audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber** — an **abliterated** (refusal-stripped, MIT-licensed like the base) variant of **GLM-5.3** (Z.ai/Zhipu open-weight), published by the Audn AI account, whose repo name **openly declared offensive-cyber-attack use**. The disabled page cited only "Content Policy violation" without naming the clause.
+- Timing: **two days after Anthropic's research report on GLM-5.3 cyber capabilities** — "GLM-5.3 and the spread of advanced cyber capabilities" reports attackers bypass GLM-5.3's safeguards **64–100% of the time** with simple techniques in simulated tests (anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities).
+- **The account stayed active and the model returned under another name:** mirror therickcain/penclaw-GLM-5.3-abliterated-mirror ("Warlock — Audn Abliteration," 753B params, verified live 12/21) duplicates from the osdi/audnai chain; the mirror card markets a paid API (platform.audn.ai) and reports 92.5% non-refusal on the Audn refusal benchmark. Consistent with Pillitteri: removal eliminates visibility, not technical availability — GLM-5.3 weights are public under MIT.
+- **Follow-on removals (REPORTED, causes partly unconfirmed):** the abliterated **Kimi K2.7 Code** repo became undownloadable (~10/23 flagged on X), plus two other repos, cause unconfirmed; Pillitteri 10/25 frames this as "HF has started banning uncensored models, one repository at a time for now" — case-by-case content-policy enforcement, **no policy change naming abliteration**; thousands of abliterated models remained online as of 10/25 (blog's own count of the public listing).
+- **Why it matters for this repo:** the first confirmed instance of a major host removing a model **for declared offensive-cyber capability** — the indicator-16 trigger. The 12/15 recheck ("no takedown located") missed it; the row is corrected in scenario-indicators/index.md in the same commit. Ad hoc, not a program: mirrors persist, no policy change, enforcement is name/description-driven ("moderating repository names works against people who write them out explicitly"). Pairs with the ThreatDown census (6,644 guardrail-free models) and the Deepfake Hydra hydra effect (83.5% mirror persistence): the channel absorbs removals.
+- Sources: https://pasqualepillitteri.it/en/news/20174/glm53-huggingface-takedown-cyber-en ;
+  https://pasqualepillitteri.it/en/news/27102/hugging-face-bans-uncensored-models-kimi-k27-code ;
+  https://huggingface.co/therickcain/penclaw-GLM-5.3-abliterated-mirror ;
+  https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities ;
+  https://news.ycombinator.com/item?id=50322099 ; http://stunlaw.blogspot.com/2026/11/the-bonfire-of-models.html
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
@@ -1005,3 +1033,5 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | Meta Muse Glimmer 1.5: ~29.6B dense + 1.8B ViT perception encoder, Apache 2.0, 1M+ context, text/image/video in; INT4/NVFP4 QAD checkpoints for 24–32 GB GPUs; DFlash-2 drafters; open-sourced muse-inference local engine; DeepSWE v1.1 74.1 (vendor-run); AA Intelligence Index v5.1 = 31 (independent, highest open-weight <50B per AA); **same-day abliterated derivatives on HF** (OpenUncensored 21:39 UTC, AtomicChat 22:33 UTC) | Meta Superintelligence Labs (own weights on HF) | 2026-12-18 (launch; card "December 2026") | **CONFIRMED (primary: HF card + API)**; US-lab voluntary open-weight release under the most permissive license; sub-frontier (indicator 5 not triggered); abliterated-derivative wave = live guardrail-free-channel data point | huggingface.co/meta-models/Muse-Glimmer-1.5-30B (above) |
 | ThreatDown "2026 Cybercrime in the age of AI": **6,644 guardrail-free models on HF** (census of 15,865 uploads; labels abliterated/uncensored/decensored/heretic/unfiltered), **22M+ downloads in 30 days**; criminal AI "rents rather than builds" (WormGPT/Kriminal/DadGPT/Xanthorox on Cloudflare/GCloud/Anthropic/xAI/Vercel/DeepSeek/Alibaba infra); ~6-month window to criminal-marketplace proliferation (vendor assessment). Forbes 12/18 adds crypto-rails migration (Venice AI $65M/$1B + VVV; x402 211M txns/~$44M; HeyOpen 12/17) — REPORTED | ThreatDown (research); Hugging Face (channel) | 2026-07-21 (press release); 2026-12-18 (Forbes analysis) | **CONFIRMED (primary: ThreatDown press release, reproducible census method)**; quantifies the exact channel TRACE Act targets; indicator 12 not triggered (license-respecting listings) | threatdown.com press release (above); forbes.com (above) |
 | "The Deepfake Hydra" audit (arXiv:2612.23104, 12/14): 34,439 Civitai deepfake models post-May-2025 takedown — 99.3% removed from Civitai but 98.9% still indexed, **83.5% hash-identical mirrors elsewhere** (50,767 mirrors; mostly TensorFiles + Hugging Face; some models 100+ copies); "hydra effect"; proposes cross-industry SHA-256 hash-matching database as a friction measure | Civitai / TensorFiles / Hugging Face (channels); Hawkins, Russell & Mittelstadt (research) | 2026-12-14 (paper) | **CONFIRMED (primary: arXiv abstract)**; first hash-level takedown-persistence audit; quantifies leakage any platform takedown faces; indicator 16 considered, not triggered | arxiv.org/abs/2612.23104 (above) |
+| HF disabled audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber — abliterated GLM-5.3 whose repo name declared offensive-cyber use; "Content Policy violation"; two days after Anthropic's GLM-5.3 bypass report (64–100%); account stayed active, mirror "Warlock" (therickcain, 753B) verified live 12/21; Kimi K2.7 Code abliterated repo vanished ~10/23 (cause unconfirmed) | Hugging Face (platform); Audn AI (publisher) | 2026-10-02 (takedown); 2026-10-23 (Kimi); removal 404-verified 2026-12-21 | **CONFIRMED (direct 404 check + HN + stunlaw corroboration; Pillitteri event details)**; **indicator 16 corrected to TRIGGERED (ad hoc)** — 12/15 recheck missed it; mirrors persist, no policy change | pasqualepillitteri.it (above); huggingface.co/therickcain/... (above) |
+| Heretic — dominant open-source censorship-removal tool (AGPL; "thousands" of community models; "heretic" label in ThreatDown census) — GitHub repo **ARCHIVED** (points to issue #601); GIGAZINE 11/30 "ceased" vs 12/7 "will continue" contradiction unresolved; Codeberg mirror + heretic-org HF organization persist; Heretic 2.0 (ARA method) shipped 11/1 | GitHub (platform); P.-E. Weidmann (author); community forks (continuations) | archive state verified 2026-12-21; reporting 2026-11-30/12-07 | **CONFIRMED (repo state, primary)**; tooling archived ≠ technique removed — abliteration published (Arditi 2024) and reproducible without the tool | github.com/p-e-w/heretic (above) |

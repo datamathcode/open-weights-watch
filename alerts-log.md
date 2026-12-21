@@ -2,6 +2,123 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-21 — forty-fifth monitor run (11:00 ET; 47 items; 4 material)
+
+Monitor reported 47 new items (25 printed; all 47 enumerated from seen.json
+insertion order — seen count now 1,099). The bulk is URL churn: old-dated
+items (May–November 2026) re-surfacing under fresh Google News guids, mostly
+on the platforms query — tool reviews (Netflix VOID ×2, Inworld Voice
+Isolator, Prama BEN3, Lyra-326M, pybot, Apple FLiTo ×2), stale news
+(WizardLM-2 pull, Stability funding, LiteLLM supply-chain), commentary (Tech
+Policy Press, Emerald Book, Lexology, Bankless podcast), and irrelevant
+product/robotics news (MAMMAL, HONeYBEE, BERT guide, NVIDIA 3DGS, TaichuAI,
+open-source ChatGPT alternative). The Dec 19–21 cluster was filed by the 07:00
+run (44th). No feed failures this tick. **No tripwire:** no item names a
+specific open-weight model as the tool in an intrusion campaign — Load/Mine is
+malware delivered *via* model repos (trojan-horse delivery, not AI-as-attack-
+tool), the Kokoro item is an account-takeover demonstration, and the penclaw
+item is a takedown target, not an attribution. Indicator 16 corrected (below);
+scenario reading unchanged (A ~45–50%, B above 50%, C under 10%).
+
+Four material filings:
+
+- **HF's first offensive-cyber takedown — penclaw GLM-5.3 abliterated build
+  (Oct 2) + uncensored-removal wave — CONFIRMED** (removal directly verified:
+  huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber
+  returns 404, checked 12/21; corroborated by HN item 50322099 + stunlaw
+  blog; event details from Pillitteri 10/2 + 10/25, both fetched). Abliterated
+  GLM-5.3 whose repo name declared offensive-cyber use; "Content Policy
+  violation"; two days after Anthropic's GLM-5.3 bypass report (64–100%);
+  account stayed active, mirror "Warlock" (therickcain, 753B params) verified
+  live 12/21 with paid-API marketing. Follow-on (REPORTED, cause unconfirmed):
+  abliterated Kimi K2.7 Code repo vanished ~10/23; HF "banning uncensored
+  models one repo at a time," no policy change. **Indicator 16 moved:
+  Not triggered → TRIGGERED (ad hoc instance, October 2026)** — the 12/15
+  recheck missed it (searched for fresh items, not the earlier removal); row
+  corrected in scenario-indicators/index.md same commit. Filed
+  platform-distribution + tracker row.
+- **"Load/Mine" malicious HF model campaign — CONFIRMED** (Pluto Research
+  10/29 primary via Ostorlab deep-dive 11/3, fetched; monitor items: The420.in
+  10/30 [link now dead] + lavx.hu aggregation). 31 malicious repos across 7
+  accounts posing as Qwen2 test checkpoints; 32,376 downloads; import-time
+  Python via trust_remote_code (42-byte safetensors) → cryptominer + reverse
+  shells + one container-to-host escape; ~2,276 PRL (~$5K) realized on-chain;
+  **second wave (19 repos/5 accounts) returned within days of takedown** and
+  was live 8 days after reporting; Chinese-speaking operator assessment
+  (Pluto). Filed model-security + tracker row. No indicator moved: malware
+  delivery via model repos ≠ 13 attribution; HF's first-wave removals are
+  anti-malware content enforcement, below the 16 cyber-capability trigger.
+- **Kokoro-82M publisher-account takeover — CONFIRMED** (BleepingComputer
+  11/17 + researcher Alon Hertz Medium write-up; responsible-disclosure demo,
+  modified weights never uploaded). Researchers seized the hexgrad HF account
+  (~13M monthly downloads; Google/NVIDIA/AMD/Intel/AWS tooling) by
+  registering the dev's own domain (hexgrad.com, listed in DONATE.md) +
+  password reset; dev silent since April 2025. Weights poisoned in 87 seconds
+  on a gaming GPU with no code change — scanner-invisible; HF would not flag
+  such an update; Hertz's report to HF got no response. Filed model-security +
+  tracker row. Pairs with Lazarus + RAND SL-3 (both assume checkpoint write
+  access; this shows the access path: abandoned-maintainer domain takeover).
+- **Heretic tool archived — CONFIRMED** (primary: github.com/p-e-w/heretic
+  repo state, fetched 12/21: "THIS REPOSITORY HAS BEEN ARCHIVED," points to
+  issue #601). The dominant open-source censorship-removal tool behind
+  "thousands" of community models (the "heretic" label in the ThreatDown
+  census). GIGAZINE contradiction unresolved from available sources (11/30
+  "development ceased" vs 12/7 "will continue"); Codeberg mirror + heretic-org
+  HF organization persist; Heretic 2.0 (ARA method) shipped 11/1 per
+  Pillitteri. Tooling archived ≠ technique removed (abliteration published,
+  Arditi et al. 2024). Filed platform-distribution abliterated-market section
+  + tracker row.
+
+Two minor enrichments:
+
+- **OIF letter roster re-fetch (12/21, primary):** live; **Jeff Dean**
+  (Discovery Loop, formerly Google Chief Scientist) confirmed among signatories
+  — the Dealroom TRACE-Act article names Dean, Ng, and Delangue. One line added
+  to the federal-legislation OIF entry. The Dealroom article itself is
+  derivative of the 12/15-16 filing; not separately filed.
+- **Nvidia–HF DOJ scrutiny (10/28/2026) — CONFIRMED (Reuters primary; CNBC +
+  Bloomberg same day):** DOJ is inquiring into the ~$12.9B HF acquisition
+  (competitor impact; broader multi-year antitrust probe; GPU-dominance tying
+  concerns; ~$20B Groq deal scrutinized too). Surfaced 12/21 via the Dealroom
+  "Huang exit rocks $12.9B HF deal" item; the Huang resignation/reinstatement
+  thread and the acquisition itself were already on file (stakeholders, 12/12).
+  Filed as a one-line addendum to the Nvidia stakeholder row. The Dealroom
+  item's "Huang exit" framing is derivative churn (resignation 11/12 +
+  reinstatement 11/23 already filed); the Groq/Reflection mentions are already
+  on file.
+
+Pending thread carried: **House suspension-of-rules vote on the chip export
+package (S.4456/H.R.6875 + Chip Security + MATCH versions) scheduled today
+~4:00 p.m. ET** (Majority Leader schedule via securities.io; Yahoo Finance
+12/21 9:29 a.m. ET confirms Monday-afternoon fast track, 2/3 required).
+Outcome not yet available as of 11:00 ET — the 15:00 run picks it up. Export-
+controls entry stands as filed at 07:00 (text released Sunday morning per
+Bloomberg via Yahoo; that detail is already noted in the 07:00 entry).
+
+Not filed (reviewed): Paypers Mistral 5 preview (derivative of the 12/17
+Mistral 5 NemoChonk filing; Kingy/InfoWorld/iTWire derivatives already noted
+12/20); Bankless podcast 12/21 (Jacob Robinson, Law of Code — commentary on
+SAFE AI/TRACE; its "states sued nine AI companies" claim = the 12/16 multistate
+AG suit already in litigation/); NPR "free, private models" (5/31); Malwarebytes
+OpenAI sandbox escape (7/24, covered by the July HF-incident filing); missing
+Microsoft HF model (5/15); BleepingComputer/All About Cookies agent-cyber-test
+items (derivative of the July incident coverage); "3 in 5 models fail terrorism
+tests" study (no primary source located); "MIT + NO CLAUDE license, 15,700
+stars in 2 days" (community license meme, no date/primary source — ecosystem
+color only); LiteLLM supply-chain attack (lavx.hu aggregation, no primary —
+infrastructure, not model weights); TechRepublic deepfake-procurement piece
+(derivative of the Deepfake Hydra filing); "Open models near frontier at one-
+tenth cost — HF report" (lavx.hu, no date, primary not located); Tech Policy
+Press "No Exemptions" + Emerald Book "Regulatory Cartel" (commentary/academic);
+OBLITERATUS jailbreak tool (3/5 Medium, stale); 27-uncensored-models field
+guide (lavx.hu listicle); PewDiePie AI workspace (6/10); explainx/GIGAZINE
+guide items (covered by the Heretic filing); Lexology "Unlocking the Weights"
+(8/12 law-firm explainer); Federal News Network AI-security roundup (9/28);
+stale product news (Netflix VOID, Inworld, Prama, Lyra, MAMMAL, HONeYBEE,
+BERT guide, NVIDIA 3DGS, TaichuAI, FLiTo ×2, Stability funding, open-source
+ChatGPT alternative, Kingy guide, shattered.io Huang clip [covered by the
+12/18 capability-withholding filing]).
+
 ## 2026-12-21 — forty-fourth monitor run (07:00 ET; 11 items; 3 material)
 
 Monitor reported 11 new items (open-weights ×9, kill-switch ×1,

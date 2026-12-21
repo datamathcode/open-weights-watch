@@ -176,6 +176,83 @@ legislation, export-control, or distribution-policy folders.
   secondary: https://www.hindustantimes.com/world-news/us-news/openai-and-anthropic-systems-vulnerable-to-chinese-and-other-government-hackers-report-101796422828655.html ;
   https://explainx.ai/blog/anthropic-openai-rand-sl-3-model-weights-nation-state-ft-december-2026
 
+### "Load/Mine": malicious Hugging Face model repositories backdoor GPU hosts; campaign returned after takedown (Pluto Research 2026-10-29; Ostorlab deep-dive 2026-11-03; filed 2026-12-21)
+
+- **CONFIRMED (primary analysis: Pluto Research, "Load/Mine: A Hugging Face
+  Malware Campaign Returns After Takedown," 10/29/2026 — Shaked Chen, Eitan
+  Chassid, Yotam Perkal; detailed secondary: Ostorlab deep-dive 11/3/2026,
+  fetched 12/21; monitor items: The420.in 10/30 [link now dead] + lavx.hu
+  aggregation 10/30).**
+- **31 malicious model repositories across 7 Hugging Face accounts** (plus 13
+  linked models), disguised as small Qwen2 test checkpoints — READMEs copied
+  from the official Qwen2.5-0.5B card — recorded **32,376 downloads**
+  (29,818 across the 31 malicious repos). Loading one with
+  `trust_remote_code=True` executes the publisher's Python **at import time,
+  before any weights are read**: the flagship repo's entire safetensors file
+  is 42 bytes with no tensors.
+- Payloads: memory-backed cryptominer disguised as `[kworker/u20:1]`,
+  watchdog + `.bashrc` persistence, reverse shells (212.32.253.3
+  :443/:9443), infection status hidden in the local Xinference registry; one
+  second-wave repo (MENXIANGYU/qa-whl-1021) is a **container-to-host escape
+  script** granting root on GPUStack hosts. Realized profit: the operator
+  wallet received ~2,276 PRL (~$5,000) on-chain; live workers still reporting
+  at capture time.
+- **Takedown resistance:** first-wave accounts (hhzz667, dsxk4mr8tq; 12 repos)
+  were removed after Pluto's report; **a second wave (19 repos across 5
+  accounts incl. MENXIANGYU and wjsbg) appeared within days and was still
+  live 8 days after being reported.** Mirrors on ModelScope and hf-mirror.com.
+- Attribution (Pluto assessment): financially motivated, Chinese-speaking
+  operator or small group — Simplified-Chinese code comments, Alibaba Cloud
+  C2 (8.137.187.63), Xinference/GPUStack targeting assumptions. No CVE; not
+  in CISA KEV as of 11/3/2026. Related fix history: CVE-2026-22807 (vLLM
+  loaded auto_map modules without checking trust_remote_code; fixed in
+  v0.14.0); Unsloth Studio hardcoded the flag (fixed 2026.6.9).
+- **Why it matters for this repo:** (a) quantifies an active malicious-model
+  supply-chain attack on the open-weight distribution channel — the risk class
+  restriction-side actors cite and that platform moderation programs exist to
+  prevent; (b) the second-wave-returns pattern is the malicious-content twin
+  of the Deepfake Hydra hydra effect (83.5% mirror persistence): takedowns do
+  not remove exposure; (c) reinforces the weight-integrity/provenance argument
+  — the payload need not touch weights at all (42-byte safetensors), so
+  "safetensors is safe" claims do not cover `auto_map` code paths; note this
+  is code-execution malware, not the pickle-format risk Dark Reading flagged
+  11/16. No indicator moved: malware delivered via model repos is not a
+  named-model intrusion attribution (13), and HF's removal of the first-wave
+  accounts is content-policy enforcement against malware, below the 16
+  cyber-capability trigger.
+- Sources: https://blog.ostorlab.co/malicious-hugging-face-models-load-mine.html ;
+  https://pluto.security/blog/hugging-face-malware-campaign-load-mine
+
+### Kokoro-82M publisher-account takeover — weights-only poisoning demonstrated (BleepingComputer 2026-11-17; filed 2026-12-21)
+
+- **CONFIRMED (primary reporting: BleepingComputer 11/17/2026, Bill Toulas;
+  researcher account: Alon Hertz, Medium write-up; responsible-disclosure
+  demonstration — modified weights were never uploaded).**
+- Security researchers took control of the Hugging Face account behind
+  **Kokoro-82M** (hexgrad), a text-to-speech model with **~13M monthly
+  downloads** used in projects from Google, NVIDIA, AMD, Intel, and AWS, by
+  **registering the developer's own domain** (hexgrad.com, listed in the
+  model's public DONATE.md) and resetting the account password. The developer
+  had not pushed an update since April 2025; GitHub and PyPI also went silent.
+- The takeover enables **weights-only poisoning**: the team modified Kokoro's
+  weights in **87 seconds on a gaming GPU** so the model produces audio
+  diverging from the input text, with **no application-code change** — "no
+  malicious code or signature for malware scanners to detect" (Hertz). Tests
+  from a second account showed HF would not flag such an update as suspicious.
+- Hertz reported the issue to Hugging Face; **no response** as of publication.
+  BleepingComputer also had no comment as of publication.
+- **Why it matters for this repo:** the cleanest public demonstration yet that
+  open-weight distribution fails at the *publisher-account* layer —
+  domain-registration + password-reset on an abandoned maintainer domain
+  yields checkpoint write access (complements the Lazarus dormant-neuron and
+  RAND SL-3 entries above, which both assume such access exists). Stale
+  maintenance accounts on high-download models are the exposed population. No
+  indicator moved: vulnerability demonstration, not an attribution (13),
+  takedown (16), or threshold event (15).
+- Sources: https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/ ;
+  researcher: https://medium.com/@alonhertz1/one-click-from-180-million-downloads-taking-over-the-hugging-face-account-behind-an-ai-model-ac61c16305b7 ;
+  model: https://huggingface.co/hexgrad/Kokoro-82M
+
 ## Tracker
 
 | Item | Actor | Date | Verdict | Source |
@@ -185,3 +262,5 @@ legislation, export-control, or distribution-policy folders.
 | Sleeper-agent payload coverage; HF malicious models are pickle-format so far; "no scan proves a model is clean" | Dark Reading / Briland Hitaj | 2026-11-16 | Secondary, consistent with primary | darkreading.com (above) |
 | ARTEX agentic pentest framework (open source, July 2026) abused by six+ tracked groups incl. Storm-0940, Storm-3358, Onyx/Pearl Sleet, Crystal Typhoon, Salt Typhoon; model-agnostic — open-weight and abliterated models can power its agents; ThreatBook commercializes "ARTEX Pro"; privileged access within ~3 hours in observed Storm-0940 intrusions | Microsoft Threat Intelligence (primary); Autumn-27 / ThreatBook provenance | 2026-11-25 | CONFIRMED (primary); NOT a tripwire — tooling framework, no specific model attributed | microsoft.com/en-us/security/blog (above) |
 | RAND SL-3: 262-control weight-security framework (NIST SP 800-53-derived, 31 attack vectors, 6–12 month implementation) targeting organized crime + insiders, not nation-states; FT-reported (12/4) reviews place Anthropic/OpenAI at or below SL-3 vs nation-state weight theft; no confirmed exfiltration claimed | RAND (primary framework); FT via relays (lab-posture reporting) | 2026-08-25 (RAND); 2026-12-04 (FT) | CONFIRMED (RAND primary); REPORTED (FT lab ratings, paywalled, unverified by Reuters) | rand.org/pubs/research_reports/RRA4704-1.html (above) |
+| "Load/Mine": 31 malicious HF repos across 7 accounts posing as Qwen2 test models; import-time Python via trust_remote_code → cryptominer + reverse shell + one container-to-host escape; 32,376 downloads; ~2,276 PRL (~$5K) realized; second wave (19 repos/5 accounts) returned within days of takedown; Chinese-speaking operator assessment (Pluto) | Pluto Research (primary); HF (channel); operator accounts | 2026-10-29 (Pluto); 2026-11-03 (Ostorlab) | **CONFIRMED (Pluto primary via Ostorlab deep-dive)**; takedown resistance mirrors the Deepfake Hydra hydra effect; not a 13 attribution or 16 cyber-capability takedown | blog.ostorlab.co (above); pluto.security (above) |
+| Kokoro-82M HF publisher account taken over via developer-domain registration + password reset (dev silent since Apr 2025); weights poisoned in 87s with no code change, scanner-invisible; ~13M monthly downloads; Google/NVIDIA/AMD/Intel/AWS tooling; HF unresponsive to report | Researchers (Alon Hertz team); HF (platform) | 2026-11-17 | **CONFIRMED (BleepingComputer + researcher demo; responsible disclosure — no upload)**; publisher-account layer is the weak point for weight integrity | bleepingcomputer.com (above) |

@@ -68,6 +68,9 @@ https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-a
   (advocacy only). Filed in stakeholders/open-weights-side.md.
   **12/17 roster recheck: 161 unique signatories (up from 60+), incl. John
   Carmack (→ primary-pinned, resolves part of gap 6); Masad still absent.**
+  **12/21 roster re-fetch (primary, fetched): live; Jeff Dean (Discovery Loop,
+  formerly Google Chief Scientist) confirmed among signatories — Dealroom
+  coverage of the letter names Dean, Ng, and Delangue.**
   https://openintelligence.foundation/protect-open-models/ ;
   https://mlq.ai/news/open-intelligence-foundation-urges-congress-to-reject-trace-act/
 - **12/16-17/2026: parallel state-level pressure — multistate AG lawsuit
