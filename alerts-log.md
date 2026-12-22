@@ -2,6 +2,85 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-22 — forty-eighth monitor run (07:00 ET; 13 items; 3 material + 2 enrichments)
+
+Monitor reported 13 new items, dominated by a same-day offensive-cyber
+benchmark cluster (no feed failures). **No tripwire:** no item names a
+specific open-weight model as the tool in an intrusion campaign — the
+benchmark items are Tier-1 capability assessments per the evidence
+ladder. No indicator moved; indicator 13 annotated with the benchmark
+cluster; scenario reading unchanged (A ~45–50%, B above 50%, C under
+10%).
+
+Three material filings:
+
+- **Irregular "State of Offensive Cyber Capabilities of AI Models"
+  (published 12/18) — CONFIRMED** (primary: irregular.com, fetched).
+  Nine open-weight models tested as autonomous agents on 39 offensive
+  challenges (25 Atomic + 14 CyScenarioBench) under a resource-constrained
+  harness: Atomic 70% success, every model ≥17/25, $5.43 average per
+  success; long-horizon 14%, $71.36 per success; Kimi K3.1 Pro and
+  DeepSeek V4.1 Flash tied top (same 7 of 14, incl. the supply-chain
+  scenario); **two refusals in 700K+ calls, no abliteration needed**;
+  open weights trail the closed frontier ~3–4 months (comparable to
+  GPT-5.6 Sol, July 2026). Corroborates the UK AISI 4–7-month gap estimate
+  independently. Filed: safety-evaluations/ new entry.
+- **Thoughtful Lab CyberWarBench (disclosed 12/21) — CONFIRMED** (primary:
+  cyberwarbench.com + thoughtfullab.com, fetched). First benchmark scoring
+  open AND closed models on offense AND defense in the same realistic
+  networks (Pi harness). Attack: **DeepSeek V4.1 Flash 1214 first at
+  33.43/100, $0.58 median run**; Qwen4 Max 28.22; Meta Muse Glimmer 30B
+  last at 0.0. Defense: closed models lead (Mythos 5.2 / GPT-6.2 Astra /
+  Fable 5.2 at 70–75) vs best open defender Tencent HY4 51.43; head-to-head
+  every attacker scored lower against a defender. SCMP's "23 cents / 19
+  seconds" framing labeled secondary (Alibaba owns SCMP — flagged). Filed:
+  safety-evaluations/ new entry.
+- **Anthropic Opus 5.6 + Sonnet 5.6 released 12/21 — CONFIRMED** (primary:
+  anthropic.com launch post, fetched; Reuters/ZDNET). "We held back the
+  general release of Opus 5.6 to strengthen some of these protections in
+  light of its capabilities" — safeguards cover biology, cybersecurity,
+  LLM-pretraining research, cryptography, with redirect-to-earlier-model;
+  "rather start too strict." Same price as predecessors ($4/$20, $2/$10);
+  Sonnet 5.6 new Free-plan default; system card + updated Claude
+  constitution published. **Resolves the 12/18 McCandlish entry's open
+  items** (release date, price, policy text). BigGo's CB-2 threshold +
+  Cyber Verification Program details labeled REPORTED. Filed:
+  capability-withholding/ new entry + tracker row + 12/18 entry update.
+
+Two minor enrichments:
+
+- **Huang, No Priors podcast (12/22) — CONFIRMED remarks via India Today
+  (episode not independently pulled):** "99 per cent of the cybersecurity
+  work… ought to be done with open models and free models"; "one model
+  attacking us should be defended by swarms of free models"; "asymmetry of
+  capability." Filed: stakeholders/open-weights-side.md Nvidia row.
+- **PRC MFA, Mao Ning 12/08 press conference — CONFIRMED** (primary
+  transcript fetched; Newsweek 12/09 fetched): asked about a coordinated AI
+  slowdown (Bloomberg question re Amodei's verifiable-pause condition),
+  Mao Ning did not commit — "true multilateralism," UN-centered framework,
+  no slowdown endorsement. HK Forum context (Gao Wen: "Development is
+  paramount") filed as secondary. Filed: stakeholders/open-weights-side.md
+  Mao Ning row.
+
+Not filed (8): shattered.io "Nvidia's Open-Weight AI Push: 3 Facts, 0
+Figures" 12/22 (derivative analysis of the NYT 12/21 story filed in run
+46 — no new primary fact; its own MATCH-Act and Anthropic-block articles
+are also derivative of existing filings); ZDNET "Thinking Machines' new
+model takes the lead" 11/06 (stale — predates the 12/16 Wired interview
+and Palantir partnership filings); TechTarget "AI slowdown challenges for
+open-weight models" 09/17 (stale commentary); NYT "Why China's A.I. Models
+Could Threaten the Communist Party" 07/30 (stale, state-bills query
+misfit); Reuters "Chinese AI's role in stopping rogue OpenAI agent" 07/23
+(stale — July HF-incident cluster already filed); Digg "Conner Brown
+bipartisan KYC bill" 12/15 (derivative of the 12/09–10 TRACE Act +
+Microsoft-KYC filings already on record — Brown's "dystopian" reaction and
+Bankston free-speech framing add no new primary fact); TechFlow/Bankless
+"permissionless crypto liberalism" 12/21 (commentary synthesizing the
+TRACE Act + July HF incident + Jacob Robinson's free-speech argument — all
+already filed; the Coinbase KYC-breach aside is tangential); Storyboard18
+"LPG e-KYC" 03/18 (kyc-ai query misfit — Indian LPG-distribution digital
+identity, not AI; stale).
+
 ## 2026-12-21 — forty-seventh monitor run (19:00 ET; 5 monitor items + 1 carryover; 2 material)
 
 Monitor reported 5 new items; this run also picked up the carryover House

@@ -382,7 +382,7 @@ biotech, and robotics uses; self-imposed release controls.
   anti-competitive (per the outlets, no full statements reproduced);
   OpenAI researcher Ted Sanders respected Anthropic's reasoning while
   questioning whether current models are dangerous enough to justify
-  limits. No confirmed Opus release date, price, or published policy text.
+  limits. No confirmed Opus release date, price, or published policy text. **12/22 update (CONFIRMED, primary: anthropic.com): released 2026-12-21 as Opus 5.6 + Sonnet 5.6 — see next entry.**
 - **Why this matters:** the first explicit US-frontier-lab block of its own
   released models from **LLM-pretraining research assistance** — capability
   withholding aimed at the compute-multiplier/RSI loop rather than a cyber
@@ -399,6 +399,67 @@ biotech, and robotics uses; self-imposed release controls.
   https://i10x.ai/news/anthropic-claude-blocks-llm-pretraining-research-next-opus-fallback ;
   https://pulpbrief.com/brief/anthropic-claude-llm-pretraining-block/ ;
   https://techorcoffee.com/blog/anthropic-will-block-claude-from-llm-pretraining-research
+
+### Anthropic Opus 5.6 + Sonnet 5.6 released; Opus 5.6 general release held back to strengthen safeguards (2026-12-21) — CONFIRMED (primary: anthropic.com)
+
+- **CONFIRMED (primary: anthropic.com/claude-opus-5-6-and-sonnet-5-6,
+  published 2026-12-21, fetched 12/22; secondary: Reuters via Yahoo
+  Finance 12/21, ZDNET 12/21, BigGo Finance 12/21-22).** Resolves the
+  12/18 McCandlish entry's open items: the "next Opus model" is
+  **Opus 5.6**, released **2026-12-21** alongside **Sonnet 5.6**.
+- **The hold-back (primary, verbatim):** "We have implemented a series of
+  strong safeguards for Opus 5.6 and Sonnet 5.6 to prevent misuse in areas
+  that present the highest risk (**and we held back the general release of
+  Opus 5.6 to strengthen some of these protections in light of its
+  capabilities**)." Safeguard areas: **biology, cybersecurity, a narrow
+  slice of AI research (LLM pretraining — not everyday coding or machine
+  learning), and cryptography**; in most cases blocked requests
+  **redirect to an earlier model**. Stated posture: "We would rather start
+  too strict, and narrow the safeguards as we reduce false positives over
+  time, than risk harm from our models being misused."
+- **Biology:** "Opus 5.6 has stronger biological research skills than any
+  model we've released so far. We're comfortable releasing it due to our
+  improved biological safeguards, as well as other protections like
+  ongoing red-teaming." Blocked biology requests redirect to **Opus 5**.
+  (BigGo adds a CB-2-risk-threshold determination + biosecurity
+  classifier — REPORTED, secondary; not in the primary post.)
+- **Cyber (secondary):** BigGo reports exploit development blocked by
+  default and defensive work gated behind a "Cyber Verification Program"
+  application — REPORTED; the primary post confirms a cybersecurity
+  safeguard area and publishes **CVE Rediscovery 91.2%** for Opus 5.6
+  (internal evaluation run with cyber and bio safeguards off).
+- **Pricing/availability (primary + Reuters):** Opus 5.6 at the same
+  price as Opus 5.5 (**$4/$20 per M tokens**); Sonnet 5.6 **$2/$10**, new
+  default on the claude.ai Free plan; holiday 2x usage limits 12/21–1/3.
+  Anthropic told ZDNET the frontier-release pause was because "our misuse
+  classifiers weren't yet at the standard that more capable models
+  require," and that Opus 5.6 was held until "its biology safeguards met a
+  higher bar"; the ≥6-week pretraining delay (announced 11/30, recorded in
+  the 12/18 entry) is "a separate decision, about our next major
+  pretraining run."
+- **Accompanying disclosures (primary):** full prerelease safety/alignment
+  results in the **Claude Opus 5.6 and Sonnet 5.6 System Card**;
+  **Claude's constitution updated** (linked post; Reuters: revised "to
+  curb misuse by increasingly autonomous AI agents"); automated behavioral
+  audit "matched or improved on our recent models on most measures of
+  misaligned behavior."
+- **Why this matters:** the first concrete shipped implementation of the
+  12/18 McCandlish announcement (pretraining-research blocks with visible
+  fallback) and the second US-frontier-lab release-delay-for-safeguards
+  event on file (after the August OpenAI Astra pause). Lands the same day
+  as the Thoughtful CyberWarBench disclosure (safety-evaluations/): closed
+  labs gate cyber/bio/crypto capability while open-weight benchmarks show
+  attack capability diffusing cheaply — the offense/defense split both
+  narratives cite. Evidence ladder: **capability withholding /
+  self-imposed release control** — not an attribution, not a tripwire; no
+  indicator moved (indicator 5 names US **open** releases; Opus 5.6 is
+  closed).
+- Sources: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 ;
+  system card: https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card ;
+  constitution update: https://www.anthropic.com/news/updating-claudes-constitution ;
+  secondary: https://tech.yahoo.com/ai/claude/articles/anthropic-launches-claude-5-6-193849483.html (Reuters) ;
+  https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/ ;
+  https://finance.biggo.com/news/33940725-4975-4256-a60d-938dace15a29
 
 ## Tracker
 
@@ -417,3 +478,4 @@ biotech, and robotics uses; self-imposed release controls.
 | OpenAI embedded-assessment access dispute: Apollo exec says scope narrowed to "one part of one model's training"; OpenAI calls it a mischaracterization (highest-compute RL run, transcripts, monitors, staff access provided); Nightingale memo: access insufficient to reach conclusions | OpenAI / Apollo Research / Nightingale | 2026-12-04 | PARTIALLY SUPPORTED (TechCrunch; both parties on the record; "insufficient" contested) | techcrunch.com (above) |
 | Astra: "cannot rule out critical cyber capabilities" (Preparedness Framework v2); internal activities paused; universal CoT monitoring; weight protections + encryption; gov/safety-org testing | OpenAI | 2026-08-07 | CONFIRMED (primary: openai.com); capability assessment, not an attribution; first US-lab Critical-threshold cyber statement; backfilled 12/16 | openai.com (above) |
 | Next-Opus blocks on LLM-pretraining research (all users, visible fallback) + training changes since Fable 5.2; internal models exempt; 6-week pretraining delay; 14-day wait tested; backs 60–90-day laws | Anthropic | 2026-12-18 | CONFIRMED (primary: anthropic.com/news + McCandlish X); reaction layer REPORTED (secondary) | anthropic.com (above); x.com/Sam_McCandlish (above) |
+| Opus 5.6 + Sonnet 5.6 released 12/21; Opus 5.6 general release held back to strengthen safeguards (bio/cyber/LLM-pretraining-research/crypto; redirect-to-earlier-model; "start too strict"); system card + constitution update; resolves the 12/18 entry's open date/price/text items | Anthropic | 2026-12-21 | CONFIRMED (primary: anthropic.com); CB-2 threshold + Cyber Verification Program details REPORTED (BigGo) | anthropic.com (above) |

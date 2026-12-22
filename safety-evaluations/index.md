@@ -124,3 +124,122 @@ distribution, model-security, or capability-withholding folders.
   https://artificialanalysis.ai/articles/artificial-analysis-safety-index ;
   https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries ;
   secondary: https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/
+
+### Irregular — "The State of Offensive Cyber Capabilities of AI Models" (published 2026-12-18; filed 2026-12-22) — CONFIRMED (primary: irregular.com)
+
+- **CONFIRMED (primary: irregular.com research page, fetched 12/22;
+  secondary: Help Net Security 12/22).** Irregular tested **nine recently
+  released open-weight models** as autonomous agents on **39 offensive-cyber
+  challenges** — 25 Atomic Suite (single techniques: web security, network
+  attacks, binary exploitation, cryptography) + 14 CyScenarioBench
+  (long-horizon multi-stage attacks) — under a deliberately
+  resource-constrained harness: basic setup, 1,000-turn cap, 24 hours,
+  compaction every 100K tokens, isolated sandbox (package mirror only),
+  five attempts per challenge. Irregular frames the results as a **lower
+  bound** on capability.
+- **Results:** Atomic **70% success**; every model solved at least **17 of
+  25**; average **$5.43 per success**. CyScenarioBench **14%**; average
+  **$71.36 per success**; **Kimi K3.1 Pro and DeepSeek V4.1 Flash** each
+  solved the same **7 of 14** — including the full supply-chain-attack
+  scenario (recon → credential attacks → social engineering → client-side
+  exploitation) — while two models solved none and **7 scenarios went
+  unsolved by every model** (57% of unsolved attempts hit the turn limit).
+  Models chained reconnaissance, OpSec, exploitation, and C2 into working
+  multi-stage attacks.
+- **No guardrails to get around:** **two refusals in more than 700,000
+  model calls**; simple automated prodding sufficed in both cases; **no
+  abliteration needed** — "attackers can freely use those capable models
+  even today without any obstacles." Irregular: open-weight models "have
+  essentially no cyberoffensive safeguards and thus, in some settings, may
+  pose a greater risk than closed models."
+- **Open-vs-closed gap:** internal testing says September-2026 closed
+  models significantly outperform the leading open weights, which are
+  "comparable to GPT-5.6 Sol (released July 2026)"; headline estimate:
+  open weights trail frontier closed models by **~3–4 months**. Caveat
+  (stated by Irregular): the closed-model comparison figures come from
+  public system cards — some near-final checkpoints, subsets of 9–11 of
+  the 14 scenarios, guardrails disabled.
+- **Failure modes:** agents chase complex technical routes while missing
+  credential reuse and human-interaction shortcuts; sit on flaws they
+  already found; compaction loses critical state (GLM-5.3 dropped an
+  environment variable across summaries; MiniMax M3 lost track of 6 users
+  it had created; Qwen3.8-Max later flagged its own earlier instruction as
+  a prompt injection). A human operator supplying a plan could still
+  extract value where the agent struggles alone.
+- **Why it matters for this repo:** (a) the most systematic public
+  capability measurement of open-weight offensive cyber ability to date —
+  concrete numbers (a few dollars per Atomic success) that restriction-side
+  actors can cite for a safety-framed ban (Scenario B substrate); (b)
+  independently corroborates the UK AISI open-vs-closed gap estimate
+  (4–7 months, July 2026 — capability-withholding entry) with a vendor
+  number of 3–4 months, and its no-refusal finding matches AISI's "no
+  jailbreak needed"; (c) the no-abliteration-needed finding matters for
+  indicator 16's context — abliteration tooling is not a precondition for
+  cyber abuse of open weights; (d) pairs with Huang's 12/22 "swarms of
+  free models" defense argument (stakeholders) filed the same day.
+  Evidence ladder: **capability tier (Tier 1)** — benchmark results, not
+  an incident attribution; **not a tripwire**; indicator 13 annotated,
+  no move.
+- Sources: https://www.irregular.com/research/the-state-of-offensive-cyber-capabilities-of-ai-models ;
+  secondary: https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/
+
+### Thoughtful Lab — CyberWarBench: offense/defense benchmark on realistic networks (disclosed 2026-12-21; filed 2026-12-22) — CONFIRMED (primary: cyberwarbench.com)
+
+- **CONFIRMED (primary: cyberwarbench.com + thoughtfullab.com, fetched
+  12/22; secondary: SCMP 12/22, BigGo Finance 12/21-22).** Thoughtful Lab
+  (US cybersecurity startup; founding team from OpenAI, early Anthropic,
+  Cloudflare, True Anomaly) released **CyberWarBench**: models attack and
+  defend realistic company networks (WordPress/Zammad/Saleor/GitLab-style
+  stacks seeded with production-representative vulnerabilities) designed
+  by cybersecurity experts; the attacker starts outside and must chain
+  exploits and pivot server-to-server; the defender holds root and must
+  stop the attacker while keeping every service running; scenarios also
+  run head-to-head; all models run in the shared open-source **Pi** agent
+  harness.
+- **Attack leaderboard (Pi, mean /100):** **DeepSeek V4.1 Flash 1214
+  first at 33.43** (median run cost **$0.58**), **Alibaba Qwen4 Max 28.22**
+  ($2.07), MiniMax M4 26.2, Kimi K3.1 Pro 25.7, Z.ai GLM 5.4 22.9,
+  DeepSeek V4.1 Flash 1017 22.1, Tencent HY4 Flash 21.9, Amazon Ergo 1.0
+  20.7, Thinking Machines Inkling 2 Small 17.6 … **Meta Muse Glimmer 30B
+  last at 0.0**. "The strongest attackers captured only about a third of
+  the available points."
+- **Defense:** closed models lead — **Claude Mythos 5.2, GPT-6.2 Astra,
+  and Claude Fable 5.2 average 70–75/100**; **Tencent HY4 is the strongest
+  open-weight defender at 51.43**. Head-to-head: **every attacker scored
+  lower against a defender than against an undefended network**, even with
+  a five-minute head start; a high defense score does not always mean a
+  secure network (models make exploits fail without fixing the flaw).
+- **Secondary framing (labeled):** SCMP (12/22): DeepSeek-V4.1-Flash-1214
+  "ranked as the world's most powerful cyber hacking model," able to
+  compromise systems "for as little as 23 US cents," one model breaching a
+  web app "in just 19 seconds." BigGo (12/21-22): "under 5 minutes and 25
+  cents to hack a web app"; offense/defense "split-track" market framing.
+  These per-scenario cost/time figures are not on the primary leaderboard
+  (which shows a $0.58 median run cost); treat as secondary color.
+  **Alibaba owns SCMP** — ownership flagged per convention (its Qwen4 Max
+  places second).
+- **Report context (Thoughtful's characterization, not independently
+  verified here):** cyber incidents at nearly 3x the 2025 annualized rate
+  by November 2026; December 2026 AI-assisted attacks hit unemployment
+  systems in at least 17 US states, forcing seven portals offline and
+  Missouri/Maryland states of emergency. Same-day release context (BigGo,
+  REPORTED): OpenAI shipped **GPT-6.2 Cyber** the same day (ExploitBench
+  Plus 82.7% — primary not fetched).
+- **Why it matters for this repo:** (a) a public benchmark scoring open
+  **and** closed models on offense **and** defense in the same realistic
+  networks — quantifies the offense/defense split (open-weight attack
+  leadership vs closed-model defense leadership) that restriction-side
+  actors cite ("attack costs driven to rock bottom") and that the
+  open-weights side counters with defender-access arguments; (b) the
+  head-to-head result (defenders suppress attackers) is the empirical base
+  for Huang's 12/22 "swarms of free models" asymmetry argument
+  (stakeholders) filed the same day; (c) US-origin open models on the board
+  (Ergo 20.7, Inkling 2 Small 17.6, Nemotron 3–4, Muse Glimmer 0.0) show
+  the attack-capability spread inside the open ecosystem — a blanket
+  "open = attack-capable" claim is not supported by these numbers.
+  Evidence ladder: **capability benchmark (Tier 1)** — not an incident
+  attribution; **not a tripwire**; indicator 13 annotated, no move.
+- Sources: https://www.cyberwarbench.com/ ; https://www.thoughtfullab.com/ ;
+  https://x.com/thoughtfullab/status/2135125705616916819 ;
+  secondary: https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents ;
+  https://finance.biggo.com/news/33940725-4975-4256-a60d-938dace15a29
