@@ -2,7 +2,7 @@
 
 State bills on file for New York. Detail file split out from the
 2026-12-10 sweep per the sweep convention (one file per active state,
-created as details are confirmed). Last updated 2026-12-17 (run 30).
+created as details are confirmed). Last updated 2026-12-21 (run 47).
 
 ## Enacted: RAISE Act (frontier-model safety)
 
@@ -18,6 +18,61 @@ created as details are confirmed). Last updated 2026-12-17 (run 30).
   https://www.nysenate.gov/legislation/bills/2025/S6953B ;
   https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models ;
   https://www.nysenate.gov/legislation/bills/2025/S8828
+
+## Enacted 2026-12-20: two AI transparency bills signed (Digital Content Provenance + Training Data Transparency)
+
+- **S6954B / A6540E — "Stop Deepfakes Act" / Digital Content Provenance
+  Act** (Sen. Gounardes D-26; Assembly version A6540E). **Signed by
+  Governor 2026-12-20** (governor.ny.gov press release; bill page status
+  "Signed By Governor"). Adds GBL Art. 45-C §§1550-1554 (bill-page law
+  section; the sponsor memo describes an Art. 45-A numbering — codification
+  discrepancy flagged, same pattern as the S10731 note below). Requires
+  providers of generative-AI / synthetic-content-creation systems to attach
+  **provenance data as C2PA content credentials** on synthetic content they
+  make available (origin/creation info, edits/modifications, and any use of
+  generative AI in producing the content); social media platforms may not
+  strip attached metadata; state agencies must attach where practicable; AG
+  rulemaking + injunctive enforcement, civil penalty up to $25,000 per
+  violation. Effective 180 days after signing; key provisions sunset
+  2030-12-31. **No open-source/open-weight exemption located in the text
+  reviewed** — the duty attaches to "providers" of synthetic-content
+  creation systems, which on its face reaches open-weight image/video model
+  providers; not a distribution restriction.
+  https://www.nysenate.gov/legislation/bills/2025/S6954B ;
+  https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency
+- **A6578B / S6955A — AI Training Data Transparency Act** (AM Bores; Senate
+  version S6955A; co-sponsors Cunningham, Kelles, Souffrant Forrest,
+  Chandler-Waterman, Torres, Otis, Levenberg, Griffin). **Signed by Governor
+  2026-12-20** (same press release; bill page status "Signed By Governor").
+  Adds GBL Art. 44-C §§1430-1432 (bill-page law section; the introduced
+  text numbers it Art. 44-B §§1420-1423 — same codification discrepancy
+  class as S10731). Requires developers of generative-AI models/services
+  made publicly available to New Yorkers (paid or free, on/after 2022-01-01
+  and for each substantial modification) to **post on their website a
+  high-level summary of training datasets**: sources/owners, purpose, data
+  point counts (ranges allowed), data types, copyright status, filtering
+  efforts, collection window, first-use dates, and synthetic-data usage.
+  Exemptions: aircraft-operations models; national-security/military models
+  available only to federal entities. **No open-source/open-weight
+  exemption located** — "developer" = any person/corporation that designs,
+  codes, produces, or substantially modifies a generative model or service
+  "for use by members of the public," which on its face reaches open-weight
+  publishers; a transparency duty, not a distribution restriction. Effective
+  immediately (per bill text §2).
+  https://www.nysenate.gov/legislation/bills/2025/A6578B ;
+  https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency
+- **Open-weights relevance:** both are developer-transparency/provenance
+  duties with no located open-source carve-out, so open-weight model
+  providers in New York are arguably in scope — but neither restricts
+  distribution of weights, and neither cites an AI cyber incident (indicator
+  14 trigger not met). First NY enactments in this repo's tracking that are
+  **not** frontier-developer-scoped (no compute/revenue threshold located in
+  the texts reviewed).
+- Carrier coverage (secondary): NYP 12/21/2026 "Hochul signs AI
+  restrictions into law, forcing firms to use deepfake disclaimers"
+  (nypost.com); Big Country News Connection 12/20-21 (notes Hochul also
+  signed a social-media law-enforcement-contact/72-hour-warrant bill and
+  vetoed a surveillance-pricing ban — not separately verified here).
 
 ## Pending: S10731 — "RAISE Act 2.0" (compute throttling + weights-protection definition)
 

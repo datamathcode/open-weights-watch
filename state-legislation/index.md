@@ -42,6 +42,7 @@ include making weights available — the indirect open-weights hook.
 | CA | SB 53 | 10^26 FLOP threshold; "deploy" includes making weights available | Enacted (2025 cluster law) |
 | CA | SB 27 | R&D compute cap + monthly frontier visibility reports; frontier threshold 10^26→10^25 FLOP; "release" = making weights available; RSI cooldown; see dated section below | Introduced 12/07/2026 (Becker); pending referral |
 | NY | RAISE Act (S6953-B) | Frontier safety; 72-hr incident reporting; signed 2025-12-19 | Enacted, eff. 1/1/2027 |
+| NY | S6954B/A6540E (Stop Deepfakes / Digital Content Provenance) + A6578B/S6955A (Training Data Transparency) | C2PA provenance metadata on synthetic content (no platform stripping; $25K/violation; sunset 2030) + website posting of high-level training-dataset summaries; **no open-source exemption located** — transparency duties, not distribution bans; see [new-york.md](new-york.md) | **Signed 2026-12-20** (governor.ny.gov + bill pages) |
 | NY | S10731 | "RAISE Act 2.0": DIGIT compute throttling ("pace the frontier"); 10^25 FLOP threshold (down from 10^26, EU-aligned); new "security risk" definition = unauthorized access to/transfer of **unreleased** frontier-model weights; state-licensed "frontier examiner" audits; cites July 2026 agent breach — see [new-york.md](new-york.md) | Pending (Senate Rules) |
 | IL | SB 315 | First-in-nation annual independent third-party audits (signed 2026-07-06) | Enacted |
 | CT | PA 26-15 (CART Act) | Signed June 2026 (date discrepancy June 2 vs May 11 — flagged) | Enacted |

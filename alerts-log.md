@@ -2,6 +2,60 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-21 — forty-seventh monitor run (19:00 ET; 5 monitor items + 1 carryover; 2 material)
+
+Monitor reported 5 new items; this run also picked up the carryover House
+vote flagged in the run-44/46 filings (no feed failures). **No tripwire:**
+no item names a specific open-weight model as the tool in an intrusion
+campaign. No indicator moved; scenario reading unchanged (A ~45–50%,
+B above 50%, C under 10%).
+
+Two material filings:
+
+- **House passes the chip export-control package — CONFIRMED** (primary:
+  congress.gov S.6088 all-actions; House Republican Cloakroom floor-wrap
+  roll call "S 6088 … suspension of the rules … 331 – 0"; Mast press
+  release; Politico live blog). Resolves the pending item flagged in the
+  run-44/46 filings. S.6088 "Export Controls Modernization Act of 2026"
+  (Cotton R-AR) passed the House **331-0** on 2026-12-21 under suspension
+  of the rules and goes to President Trump's desk; signature unconfirmed
+  (White House did not immediately respond — Politico). Vehicle wraps the
+  AI OVERWATCH + MATCH + Chip Security language; raises civil penalties for
+  export-control violations; Politico says it "deters theft of American AI
+  models" (weights-adjacent — anti-distillation/theft deterrence). Von der
+  Leyen: the EU "will continue to oppose any implementation of the bill
+  that would harm the EU" (first allied-government opposition to the MATCH
+  Act's foreign-compliance requirement). Filed: export-controls/ new
+  section + tracker row; indicator 6 annotated, **no move** — legislative
+  action pending signature, not a licence approval, enforcement action, or
+  shipment estimate.
+- **NY signs two AI transparency bills — CONFIRMED** (primary:
+  governor.ny.gov press release 2026-12-20 + nysenate.gov bill pages, both
+  "Signed By Governor"). (1) **S6954B/A6540E Stop Deepfakes / Digital
+  Content Provenance Act** (Gounardes): C2PA provenance metadata on
+  synthetic content, platforms may not strip, $25K/violation civil penalty,
+  180-day effective date, 2030 sunset. (2) **A6578B/S6955A AI Training
+  Data Transparency Act** (Bores): developers must post high-level
+  training-dataset summaries on their website. **No open-source/open-weight
+  exemption located in either text** — transparency/provenance duties that
+  on their face reach open-weight providers, not distribution bans; no
+  compute/revenue threshold located (first non-frontier-scoped NY
+  enactments tracked here). Codification discrepancies flagged (bill-page
+  law sections Art. 45-C/44-C vs sponsor-memo Art. 45-A/44-B). Filed:
+  state-legislation/new-york.md + index.md row. Indicator 14 not met (no
+  cyber-incident finding).
+
+Not filed (4): YourStory "Mistral unveils 'NemoChonks'" (derivative of the
+12/17 NemoChonk Preview filing — same joint-NVIDIA models, no new fact);
+Lawfare "Immigration Enforcement Hydra Without a Kill Switch" 10/21
+(kill-switch query misfit — immigration-enforcement commentary, not an AI
+kill-switch bill; stale); BigGo "Doubao and Qianwen Shut Down Emotional
+Chatbots" 07/06 (kyc-ai query misfit — Chinese consumer-chatbot product
+news, not KYC/AI-distribution policy; stale). Superpower Daily "GTA VI PC
+ports / Take-Two targets GitHub" 11/27 (platforms query misfit — game-IP
+copyright enforcement, not AI-model distribution; stale, not independently
+verified).
+
 ## 2026-12-21 — forty-sixth monitor run (15:00 ET; 8 items; 1 material)
 
 Monitor reported 8 new items after the 11:00 tick's 47-item churn cleared

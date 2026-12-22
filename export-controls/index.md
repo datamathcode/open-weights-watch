@@ -434,6 +434,56 @@ enforcement, and authority-mapping analyses.
   https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html ;
   RBC-Ukraine (secondary): https://newsukraine.rbc.ua/news/us-senate-backs-sweeping-bill-to-restrict-1797835066.html
 
+### House passes the chip export-control package — S.6088 Export Controls Modernization Act (2026-12-21) — CONFIRMED
+
+- **CONFIRMED** (primary: congress.gov S.6088; House Republican Cloakroom
+  floor wrap roll call; Mast press release; Politico live coverage). The
+  House passed the package **331-0** on Monday 2026-12-21 under suspension
+  of the rules (two-thirds required), resolving the pending item flagged in
+  the run-44/46 filings. The bill now goes to President Trump's desk; the
+  White House did not immediately say whether he will sign (Politico).
+- **Vehicle:** S.6088 "Export Controls Modernization Act of 2026" (Sen. Tom
+  Cotton R-AR), introduced and passed by the Senate by unanimous consent on
+  2026-12-20 (congress.gov). Yahoo/Reuters describe S.6088 as wrapping the
+  language of the three acts (AI OVERWATCH, MATCH, Chip Security). The
+  run-44 filing referenced the underlying Overwatch versions S.4456/H.R.6875
+  per a Senate aide via Bloomberg; the enacted vehicle that wrapped the
+  three acts is S.6088.
+- **House vote:** 331-0, "On motion to suspend the rules and pass the bill
+  Agreed to by the Yeas and Nays: (2/3 required): 331 – 0" (Republican
+  Cloakroom floor wrap). Chairman Mast (R-FL) press release: "The bill
+  passed the House 331-0."
+- **Package contents** (Politico): strengthens congressional oversight of
+  AI chip exports; presses allies to match U.S. restrictions on chipmaking
+  equipment (MATCH Act); combats chip smuggling; **deters theft of American
+  AI models**; and incorporates a measure raising civil penalties for
+  export-control violations (Politico links S.4883).
+- **EU reaction:** Commission President von der Leyen: "There is still time
+  for the EU and the US to engage before the MATCH Act enters into force…
+  The EU will continue to oppose any implementation of the bill that would
+  harm the EU and its Member States." (Politico) — first allied-government
+  opposition to the MATCH Act's foreign-compliance requirement.
+- **Political frame:** passage followed the NDAA deadlock; the
+  Huang/Megaspeed smuggling scandal (Huang acknowledged an affair with
+  Alice Huang, a Megaspeed executive suspected by U.S. intelligence of
+  cooperating with China's MSS; Megaspeed accused of smuggling advanced
+  Nvidia chips into China — Reuters 12/21 via Politico). Rep. Huizenga
+  (R-MI, Chip Security Act author) and Rep. Meeks (D-NY) quoted on the
+  hearings pushing the package through.
+- **Why this matters for this repo:** still chip-side, not weights-side —
+  but the "deter theft of American AI models" provision is weights-adjacent
+  (anti-distillation / theft deterrence), and the civil-penalty increase
+  strengthens the enforcement ladder already on file (DHS DeepSeek exclusion
+  → CISA AA26-251A → Treasury sanctions/Entity List threat → statutory chip
+  controls). **Indicator 6 annotated, no move** — passage is a legislative
+  action pending signature, not a licence approval, enforcement action, or
+  shipment estimate (the row's trigger).
+- Sources: https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions ;
+  https://repcloakroom.house.gov/ (floor wrap, S 6088 roll call) ;
+  https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026 ;
+  https://www.politico.com/live-updates/2026/12/21/congress/house-passes-chip-export-controls-01223279 ;
+  https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html
+
 ## Tracker
 
 | Item | Agency | Date | Status | Source |
@@ -453,3 +503,4 @@ enforcement, and authority-mapping analyses.
 | India MeitY Secretary S. Krishnan: US chip export curbs "do not apply to Indian data centres"; India "seen as a trusted partner"; ISM 2.0 (200+ companies); Sarvam AI 105B–1T sovereign models under IndiaAI Mission | MeitY (India) — foreign official statement | 2026-11-25 (statement) | **REPORTED** (secondary: ANI via TOI + CASRAI; no MeitY primary located); allied-nation compute-access data point; indicator 6 considered, not triggered (row tracks China) | timesofindia.indiatimes.com; casrai.org (above) |
 | Treasury Secretary Bessent: US could sanction Chinese open-weight models over alleged IP theft/distillation; 7/22 X post extends threat to Entity List designations — watermark claims unverified allegations | Treasury (US) — official statement | 2026-07-21 (statement); 2026-07-22 (follow-up) | **CONFIRMED remarks / allegations unverified**; no designation or rule; indicator 2 annotated, not triggered | techcrunch.com; cnbc.com; bloomberg.com; x.com/SecScottBessent (above) |
 | **Senate passes sweeping chip export-control package** (AI Overwatch S.4456/H.R.6875 + Chip Security + MATCH versions; unanimous consent; bill text unreleased at filing; Senate version limits the chip-sale section to Chinese military companies after a Lenovo-requested change; Tillis hold released) | US Congress (Senate) | 2026-12-20 (Senate pass); House two-thirds fast-track vote expected 2026-12-21 | **CONFIRMED** (Bloomberg first report; congress.gov); House outcome pending at filing; indicator 6 annotated, no move | bloomberg.com; reuters.com; theguardian.com; congress.gov (above) |
+| **House passes the package — S.6088 Export Controls Modernization Act of 2026** (Cotton R-AR; wraps AI OVERWATCH + MATCH + Chip Security language; raises civil penalties for export-control violations; "deters theft of American AI models"; von der Leyen: EU "will continue to oppose any implementation… that would harm the EU") | US Congress (House) | 2026-12-21 (House pass 331-0, suspension of the rules; to President's desk, signature unconfirmed) | **CONFIRMED** (congress.gov S.6088; Cloakroom roll call; Mast release; Politico); resolves the run-44/46 pending item; indicator 6 annotated, no move | congress.gov; repcloakroom.house.gov; foreignaffairs.house.gov; politico.com (above) |
