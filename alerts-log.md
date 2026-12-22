@@ -2,6 +2,61 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-22 — forty-ninth monitor run (11:00 ET; 2 items; 1 material + 1 enrichment)
+
+Monitor reported 2 new items (no feed failures). **No tripwire:** no item
+names a specific open-weight model as the tool in an intrusion campaign.
+No indicator moved; scenario reading unchanged (A ~45–50%, B above 50%,
+C under 10%).
+
+- **Reuters factbox "AI giants seek to shape US rules ahead of Democratic
+  takeover of Congress" (12/22, Courtney Rozen; syndicated Economic Times /
+  CNBC TV18 / US News) — MATERIAL (2 new facts filed).** Synthesis of the
+  corporate push (Microsoft, Anthropic, OpenAI, Meta, Google) to shape US AI
+  rules ahead of the 2027 Democratic majorities. Most content derivative of
+  entries on file (Lieu/Moran H.R. 9917; Obernolte/Trahan; Microsoft 12/8
+  plan; Amodei position; July 2026 OpenAI/HF agent incident; Garbarino–
+  Moolenaar report; the 11/18 Chinese-AI disclosure consideration already in
+  stakeholders/open-weights-side.md). Two new facts verified and filed:
+  1. **Aug 4, 2026 — White House exempted open-weight models from the EO
+     14409 voluntary safety-review framework** (Reuters/Politico/WaPo/WSJ
+     all 8/4; only "state-of-the-art" national-security-risk models covered;
+     Nemotron/Llama named as exempt open models; exemption rests on unnamed
+     sources per Reuters, White House declined comment — CONFIRMED as
+     reported). Filed: federal-legislation/ Executive/regulatory context.
+  2. **Jeffries + House Democrats "AI Bill of Rights" framework (12/16/
+     2026)** — party framework for the 120th Congress; frontier-scoped
+     mandatory pre-deployment review, RSI regulation, kill-switch/shutdown
+     duty, immediate serious-incident disclosure, whistleblower protection;
+     House resolution vote planned early in the 120th Congress; **no
+     open-weight distribution restriction and no explicit open-source
+     exemption in the framework text** (PDF fetched); authored by TRACE Act
+     sponsor Gottheimer + Kill Switch Act sponsor Lieu; pro-competition line
+     against frontier-lab concentration — CONFIRMED (primary:
+     jeffries.house.gov + framework PDF). Filed: federal-legislation/
+     (crux-finding paragraph + tracker row).
+  Factbox details NOT independently verified — recorded here only (REPORTED
+  via Reuters factbox, deferred pending primary verification): Trump
+  September voluntary agreement with six tech companies on outside auditors
+  ("morally binding"); incoming Senate Intelligence Chair Warner would have
+  NSA test frontier models pre-release; Schiff 72-hour critical-incident
+  reporting; OpenAI 12/15 statement wanting a new government agency; Gates
+  "cross-agency body"; Banks/Kim imminent-national-security-risk reporting
+  deadline; Hassabis FINRA-style self-regulatory org (July); Jacobs/
+  Beyer/Maloy evaluator-rotation proposal.
+- **Microsoft Security Blog "Managing open-weight model risk in enterprise
+  deployments" (10/16/2026) — ENRICHMENT.** The Microsoft+NVIDIA joint
+  whitepaper "Risk Management for Open-Weight Models in Enterprise"
+  (github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance) was originally
+  published 10/16 — the repo's safety-evaluations entry dated the work to
+  the 12/1 GTC Washington announcement. Entry enriched with the earlier
+  primary source, whitepaper title, core thesis ("weight openness alone does
+  not determine an AI system's risk"), ISO/NIST grounding, authors, and the
+  Microsoft Foundry implementation layer — CONFIRMED (primary:
+  microsoft.com security blog, fetched). Stale (2 months old, URL churn) but
+  a direct primary source on open-weight model-risk management; enrichment
+  corrects the entry's date framing.
+
 ## 2026-12-22 — forty-eighth monitor run (07:00 ET; 13 items; 3 material + 2 enrichments)
 
 Monitor reported 13 new items, dominated by a same-day offensive-cyber

@@ -62,7 +62,7 @@ distribution, model-security, or capability-withholding folders.
   https://alphasignal.ai/news/lm-arena-ranks-39-ai-agents-on-safety-anthropic-wins ;
   https://www.tokenpost.com/news/technology/76763
 
-### NVIDIA Model Risk Bench + Microsoft joint risk taxonomy — industry safety-infrastructure buildout for open-weight models (announced 2026-12-01, GTC Washington D.C.) — CONFIRMED (primary: blogs.nvidia.com)
+### NVIDIA Model Risk Bench + Microsoft joint risk taxonomy — industry safety-infrastructure buildout for open-weight models (whitepaper published 2026-10-16; re-announced 2026-12-01, GTC Washington D.C.) — CONFIRMED (primary: blogs.nvidia.com + microsoft.com security blog)
 
 - **CONFIRMED (primary: blogs.nvidia.com/blog/open-model-risk-management-framework/,
   2026-12-01, Kari Briski; the two GitHub repos below; secondary: Infosecurity
@@ -80,6 +80,24 @@ distribution, model-security, or capability-withholding folders.
     + content harms; public results for enterprises, private report cards for
     builders; tests both harmful and legitimate requests so stronger safeguards
     can be checked against preserving useful behavior.
+- **Original publication predates the GTC announcement (12/22 enrichment —
+  primary: Microsoft Security Blog, fetched):** the joint whitepaper
+  **"Risk Management for Open-Weight Models in Enterprise"** was published
+  **2026-10-16** (Microsoft Security Blog; Michael Scovetta, Partner Security
+  Assurance Manager), together with the joint repository
+  github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance — "the first in a
+  planned series of joint resources." Core thesis: **"weight openness alone
+  does not determine an AI system's risk. Risk depends on the model, use
+  case, deployment, and safeguards."** Grounded in ISO standards + the NIST
+  AI Risk Management Framework; the five-category taxonomy above (Cyber-
+  security, Data Protection, Content, Human-AI Interaction, Bias); evaluations
+  mapped to taxonomy risks; **Microsoft Foundry** named as the implementation
+  layer (built-in/custom evaluations, automated red teaming, content-safety
+  controls). Authors: Andrew Berkley + April Chen (Microsoft); Michael Boone,
+  Eileen Long, Arun Rao (NVIDIA). Future papers intended to extend past the
+  model layer to runtime/harness/application layers. The 12/01 GTC Washington
+  announcement (above) re-announced the same body of work.
+  https://www.microsoft.com/en-us/security/blog/2026/10/16/managing-open-weight-model-risk-in-enterprise-deployments/
 - **Open Secure AI Alliance ecosystem contributions** (coalition introduced by
   NVIDIA July 2026; moved to Linux Foundation stewardship September 2026),
   across three areas:

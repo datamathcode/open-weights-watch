@@ -87,6 +87,33 @@ https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-a
   https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent ;
   secondary: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models
 
+**12/22 addition — the 120th Congress direction: House Democrats' "AI Bill of
+Rights" framework (released 12/16/2026).** A party policy framework (not a
+bill) for the 120th Congress, authored by the Commission on AI and the
+Innovation Economy co-chaired by Caucus Chair-Elect Ted Lieu (AI Kill Switch
+Act sponsor) and TRACE Act sponsor Josh Gottheimer, with Foushee; Lofgren and
+Pallone ex officio. Frontier-scoped duties: mandatory time-bound government
+review **before frontier models are deployed**; regulation of recursive
+self-improvement capabilities; independent testing, audits, continuous
+monitoring; immediate disclosure of serious security incidents; government
+(not just private auditors) review of nuclear/bio/chem/RSI/cyber areas;
+developer duty to "control, slow down, pause or shut down" risky models;
+whistleblower protection; states retain consumer-protection authority. **The
+House will vote on an AI Bill of Rights resolution early in the 120th
+Congress.** Open-weights reading: **no open-weight distribution restriction
+and no explicit open-source/open-weight exemption in the framework text**
+(PDF fetched 12/22) — the duties are frontier-scoped; its pro-competition
+line ("We will win by fostering a competitive AI ecosystem in which
+innovation is not concentrated among just a handful of frontier AI
+developers") runs against frontier-lab concentration. Whether 120th Congress
+frontier legislation exempts open weights (as H.R. 8094 Sec. 2(c) exempts
+fully open-source models from transparency duties) is the open question this
+framework sets up. Pairs with the Aug 4, 2026 open-weight exemption from the
+EO 14409 voluntary-review framework (Executive/regulatory context below).
+See the bill-tracker row. CONFIRMED (primary: jeffries.house.gov press
+release + framework PDF, both fetched).
+https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/
+
 ## Bill tracker (verified 2026-12-10)
 
 | Bill | Short title | Sponsor | Scope | Status | Open-weights effect |
@@ -107,6 +134,7 @@ https://www.globenewswire.com/news-release/2026/12/14/3421079/0/en/open-source-a
 | H.R. 7757 | KIDS Act | Guthrie (R-KY) | Indirect | **Passed House 267-117 (6/29/2026)**; Senate 7/13/2026 | Child safety; conflict-only preemption; only AI-adjacent preemption vehicle to pass a chamber |
 | (draft) | SAFE AI Act | Jacobs (D-CA) + Maloy (R-UT) + Beyer (D-VA) | GENERAL via **derived-model clause** | Discussion draft released **12/02/2026** (108 pp, no bill number, NOT introduced; targets 120th Congress). Primary text: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf ; press: https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319 | Frontier = ≥10^26 FLOP training (Sec. 4(a)(1)) or capability criteria; **derived models (fine-tuned/distilled/quantized/pruned/merged) are themselves frontier models**, rebuttable (Sec. 4(a)(3)); covered developer ≥$100M training spend (4(b)(1)), derived-model developer ≥$10M (4(b)(4)); Sec. 202(g): pre-release evaluations must test capability *after reasonably foreseeable modification*; **Sec. 202(g)(2) bars any release restriction not capability-based**; Sec. 703 blocks irreversible weight release while a CAISI findings letter is open; Sec. 704 allows AG suits to block deployment. **12/16 note (secondary analysis — Pillitteri art. 43309, 12/16; section cites check against the primary PDF above):** no open-weight or research exemption anywhere in the 108 pp — the text defines "weights" (Sec. 3(20)) and never says "open-weight"; Sec. 4(b)(2) continuity rule: distribution the developer cannot retract "remains deployed," and distribution is not a withdrawal — publishing weights does not exit the perimeter; **Title VIII Sec. 802: strict liability for all reasonably foreseeable third-party harm "regardless of the degree of care"** (harm must map to negligence/intentional tort/crime of the harm-state law; excludes user- or intermediary-intended conduct; defamation excluded; joint and several 802(d); right non-waivable by contract/policy/arbitration 803(d); compliance is not a defense 804; 3-year discovery SOL 803(c); additive to State law 805; outlives the 10-year sunset 807(b)/907); civil penalties up to $100K/$1M/$10M per day by severity (702(d)); derivative author becomes "developer" only if the adaptation used ≥30% of the compute threshold (3×10^25 ops while the threshold is 10^26) or ≥$10M spend (801(b)(2)) — a hobbyist quantization creates no liability, harm falls back on the originating lab (801(b)(3)); **open ambiguity flagged: whether Sec. 802 liability for an already-downloaded model lapses when the lab leaves coverage — Sec. 4(b)(3) vs 801(b)(3)/807(c) read in opposite directions**; Sec. 901(b) leaves States free to adopt stricter rules. Analyst's conclusion: the silence on when coverage ends is the draft's weak point — "a lab that does not know when it stops answering for a model downloaded by thousands of people is better off not publishing it." Consistent with the 12/10 sweep reading (GENERAL via derived-model clause). Source: https://pasqualepillitteri.it/en/news/43309/safe-ai-act-draft-open-weight-models-no-exemption |
 | (draft) | Great American Artificial Intelligence Act (GAAIA) | Obernolte (R-CA) + Trahan (D-MA); Franklin, Subramanyam, Houchin, Peters supporting | GENERAL (frontier AI governance) + **state preemption** | **Discussion draft released 6/4/2026** — not introduced, no bill number; feedback solicitation before formal introduction; Obernolte–Trahan bipartisan product, same member cluster as H.R. 9925 FRONTIER Act but a separate vehicle | **No open-weights distribution restriction.** Frontier framework: transparency + incident reporting + IVO audits for **large frontier developers (>$500M revenue)** (Secs. 111-112); CAISI $100M/yr 2027-29 (Sec. 102). **Preemption (Sec. 121):** preempts state/local laws *specifically targeting AI model development* — not use/deployment or generally-applicable laws; 3-yr sunset. Open-weights effect: indirect — federalizes frontier regulation, could block state AI restrictions, but no weights ban; frontier duties hit large (mostly closed) developers. Primary: https://obernolte.house.gov/media/press-releases/obernolte-trahan-release-discussion-draft-great-american-ai-act ; section-by-section: https://obernolte.house.gov/sites/evo-subsites/obernolte.house.gov/files/evo-media-document/gaaia-discussion-draft-section-by-section-website.pdf |
+| (framework) | AI Bill of Rights — "A Framework for the Future" (House Democrats) | Jeffries (Speaker-Designate) + House Democratic Commission on AI and the Innovation Economy; Co-Chairs Lieu (D-CA-36), Gottheimer (D-NJ-05), Foushee (D-NC-04); Ex Officio Lofgren (D-CA-18), Pallone (D-NJ-06) | GENERAL (frontier-scoped) | **Released 12/16/2026** (press release + framework PDF, fetched 12/22); **House resolution vote planned "early in the 120th Congress"**; party policy framework, not a bill; Commission launched Dec 2025 after Republicans abandoned the Bipartisan Task Force on AI | **No open-weight distribution restriction; no explicit open-source/open-weight exemption located in the text.** Frontier duties: mandatory time-bound review before frontier-model deployment; RSI-capability regulation; independent testing/audits/continuous monitoring; immediate serious-security-incident disclosure; government review of nuclear/bio/chem/RSI/cyber areas; duty to "control, slow down, pause or shut down" risky models (kill-switch language echoing H.R. 9917); whistleblower protection; states retain consumer-protection authority. Pro-competition line: "innovation is not concentrated among just a handful of frontier AI developers." Authored by the sponsors of the two open-weight-relevant bills on file (Gottheimer = TRACE Act; Lieu = AI Kill Switch Act); Lieu cites "the Hugging Face attack" as a risk driver. Token-fee revenue idea (Rights 7-8: token fees on AI systems funding payroll-tax cuts/Social Security). Open-weights effect: indirect — sets up 120th Congress frontier-safety legislation; open-weight treatment unresolved in text | https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/ ; PDF: https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf ; secondary: https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework ; https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress |
 
 ## H.R. 11301 TRACE Act — introduced-text analysis (added 2026-12-11)
 
@@ -284,6 +312,32 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
   permitting requirement for the development, publication, release, or
   distribution of new AI models** — an executive-level anti-restriction clause.
   https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/
+- **Aug 4, 2026 — White House exempts open-weight models from the EO 14409
+  voluntary safety-review framework — CONFIRMED as reported** (four outlets,
+  same day: Reuters "Trump advisers tell AI firms they will not safety-test
+  open-weight models" (Courtney Rozen); Politico "White House AI vetting plan
+  to exempt lower-cost 'open' models"; Washington Post "White House will exempt
+  'open' AI systems from security review"; WSJ "White House AI Guidelines Exempt
+  U.S. Open Models From Government Review"). The White House briefed top tech
+  companies that the voluntary government-review framework (completed under the
+  June 2 EO; WSJ: "completed in recent days") would cover only "state-of-the-
+  art" models deemed national-security risks; open-weight models would not go
+  through the tests — Reuters names Nvidia's Nemotron and Meta's Llama as
+  exempt open models. **Evidence caveat:** the exemption rests on two unnamed
+  sources per Reuters; the White House declined to answer questions — label
+  CONFIRMED-as-reported, not an official publication. Same day, five
+  Democratic senators urged Trump to work with Congress on making testing of
+  US "frontier models" permanent; Altman had visited the White House the prior
+  week. **Open-weights significance:** the second consecutive executive-branch
+  act keeping open weights outside its voluntary machinery (after EO 14409
+  Sec. 3(c)'s anti-licensing clause). Restated in the Reuters 12/22 factbox
+  ("The Trump administration told AI developers in August it would exempt
+  open-weight AI models from voluntary safety tests") — filed federal-
+  legislation/ 12/22 (run 49).
+  https://www.reuters.com/legal/litigation/meta-anthropic-google-openai-meet-with-trump-white-house-amid-rogue-ai-agent-2026-08-04/ ;
+  https://www.politico.com/news/2026/08/04/white-house-ai-vetting-plan-to-exempt-nonproprietary-models-01024816 ;
+  https://www.washingtonpost.com/technology/2026/08/04/white-house-will-exempt-open-ai-systems-security-review/ ;
+  https://www.wsj.com/tech/ai/white-houses-ai-guidelines-exempt-u-s-open-models-from-government-review-74924eb8
 - **Aug 7, 2026 — presidential anti-audit signal (secondary):** Trump told
   Punchbowl News Congress wants to regulate AI "out of business"; read as
   opposition to FRONTIER Act (H.R. 9925) mandatory audits, with NIST
