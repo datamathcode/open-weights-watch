@@ -999,6 +999,45 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities ;
   https://news.ycombinator.com/item?id=50322099 ; http://stunlaw.blogspot.com/2026/11/the-bonfire-of-models.html
 
+### Tenable Hexa AI model selection — Mistral first sovereign open-weight option (filed 2026-12-22)
+
+- **CONFIRMED (primary: Tenable press release, Dec 17 2026,
+  tenable.com + investors.tenable.com/GlobeNewswire; monitor-surfaced
+  coverage: Security Boulevard 12/22; corroborating wire copies:
+  IT Voice 12/21, MarketScreener 12/18, futunn 12/21).** Tenable
+  announced a new **AI model selection capability for the Tenable One
+  Exposure Management Platform**: customers can now choose the model that
+  powers **Hexa AI** (its agentic exposure-management assistant),
+  **beginning with Mistral AI — "a sovereign, open-weight model family."**
+  The Mistral option is available now in Tenable One.
+- **Sovereignty/data-residency framing:** the capability "removes a
+  potential barrier for certain European organizations, governments and
+  regulated industries that want the benefits of agentic exposure
+  management, but that must also demonstrate control over which providers
+  process their data." Customers switch the model behind Hexa AI **without
+  rebuilding workflows, agents or governance framework** — same agentic
+  capabilities and out-of-the-box agents, same harness.
+- **Positioned as "model independence":** Tenable frames it as completing a
+  third dimension of openness for Tenable One alongside **open data** and an
+  **open ecosystem** (Tenable Hexa AI MCP server + direct API connecting
+  Tenable exposure intelligence to customers' preferred AI agents/tools);
+  "open model architecture" lets customers align the powering model with
+  providers and policies they have already approved.
+- **Why it matters for this repo:** (a) an **enterprise security vendor
+  productizing open-weight models** as a sovereignty option — demand-side
+  signal for open weights in EU regulated/government markets, where TRACE
+  Act-style KYC pressure and US-origin controls would otherwise bind;
+  (b) joins the tracked voluntary open-weight distribution channels
+  (Mozilla Firefox Smart Window × Mistral Small 4, Palantir AIP × Thinking
+  Machines, Cloudflare Workers AI Clef 2) — now including a cybersecurity
+  platform; (c) extends Mistral's sovereign cyber-defense positioning
+  (Mistral 5 NemoChonk KYC-vetted cyber program, 12/17) into a second
+  enterprise channel within a week. **Not a tripwire** — defensive product
+  announcement, no incident attribution.
+- Sources: https://www.tenable.com/press-releases/tenable-brings-ai-model-independence-to-exposure-management ;
+  https://investors.tenable.com/news-releases/news-release-details/tenable-brings-ai-model-independence-exposure-management ;
+  https://www.itvoice.in/tenable-brings-ai-model-independence-to-exposure-management
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
@@ -1035,3 +1074,4 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
 | "The Deepfake Hydra" audit (arXiv:2612.23104, 12/14): 34,439 Civitai deepfake models post-May-2025 takedown — 99.3% removed from Civitai but 98.9% still indexed, **83.5% hash-identical mirrors elsewhere** (50,767 mirrors; mostly TensorFiles + Hugging Face; some models 100+ copies); "hydra effect"; proposes cross-industry SHA-256 hash-matching database as a friction measure | Civitai / TensorFiles / Hugging Face (channels); Hawkins, Russell & Mittelstadt (research) | 2026-12-14 (paper) | **CONFIRMED (primary: arXiv abstract)**; first hash-level takedown-persistence audit; quantifies leakage any platform takedown faces; indicator 16 considered, not triggered | arxiv.org/abs/2612.23104 (above) |
 | HF disabled audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber — abliterated GLM-5.3 whose repo name declared offensive-cyber use; "Content Policy violation"; two days after Anthropic's GLM-5.3 bypass report (64–100%); account stayed active, mirror "Warlock" (therickcain, 753B) verified live 12/21; Kimi K2.7 Code abliterated repo vanished ~10/23 (cause unconfirmed) | Hugging Face (platform); Audn AI (publisher) | 2026-10-02 (takedown); 2026-10-23 (Kimi); removal 404-verified 2026-12-21 | **CONFIRMED (direct 404 check + HN + stunlaw corroboration; Pillitteri event details)**; **indicator 16 corrected to TRIGGERED (ad hoc)** — 12/15 recheck missed it; mirrors persist, no policy change | pasqualepillitteri.it (above); huggingface.co/therickcain/... (above) |
 | Heretic — dominant open-source censorship-removal tool (AGPL; "thousands" of community models; "heretic" label in ThreatDown census) — GitHub repo **ARCHIVED** (points to issue #601); GIGAZINE 11/30 "ceased" vs 12/7 "will continue" contradiction unresolved; Codeberg mirror + heretic-org HF organization persist; Heretic 2.0 (ARA method) shipped 11/1 | GitHub (platform); P.-E. Weidmann (author); community forks (continuations) | archive state verified 2026-12-21; reporting 2026-11-30/12-07 | **CONFIRMED (repo state, primary)**; tooling archived ≠ technique removed — abliteration published (Arditi 2024) and reproducible without the tool | github.com/p-e-w/heretic (above) |
+| Tenable Hexa AI AI-model-selection capability: Mistral first "sovereign, open-weight" model option in Tenable One; EU government/regulated-industry data-residency framing; model switch without rebuilding workflows/agents/governance; "model independence" = third openness dimension after open data + open ecosystem (MCP server + direct API) | Tenable One (enterprise security platform) | 2026-12-17 (press release) | **CONFIRMED (primary: Tenable press release)**; enterprise security vendor productizing open weights as a sovereignty option; second Mistral enterprise channel within a week of NemoChonk; not a tripwire (defensive product) | tenable.com/press-releases/tenable-brings-ai-model-independence-to-exposure-management (above) |

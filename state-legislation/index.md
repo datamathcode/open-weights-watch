@@ -95,19 +95,52 @@ open-weights-specific found.
   https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf ;
   https://www.gov.ca.gov/2026-11-18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/ ;
   law-firm analysis: https://www.akingump.com/en/insights/alerts/california-releases-blueprint-to-mitigate-so-called-catastrophic-consequences-of-frontier-ai-development
-- **Dec 11 2026 (REPORTED; text not yet public):** outgoing Gov. Newsom plans
-  to sign an executive order Friday directing state agencies to prepare for AI
-  safety legislation the legislature has not passed — including proposals to
-  stymie self-improving AI and implement "kill switch"-style emergency
-  shutdown protocols (Politico, from a document previewing its contents).
-  Governor-elect **Xavier Becerra** has committed to following Newsom's
-  blueprint ("more robust standards, independent verification, full incident
-  reporting and real shutdown authority into law" — Akin Gump quoting
-  Becerra).
+- **Dec 11 2026 — CONFIRMED (primary: gov.ca.gov press release + signed EO
+  PDF N-16-26, fetched 2026-12-22; upgrades the 12/11 REPORTED Politico
+  preview).** Gov. Newsom signed **Executive Order N-16-26** ("AI
+  Implementation") on Dec 11, 2026 — his fifth AI-related executive order of
+  the year (Politico). Directs state agencies to prepare for AI safety
+  legislation the legislature has not yet passed:
+  - **RSI:** GovOps to draft a list of metrics on automated AI research and
+    development (consulting Cal OES, informed by the Nov report) to inform
+    deliberations on **capping the development and use of RSI**; for quick
+    implementation with authorizing legislation requiring developer
+    disclosure of those metrics.
+  - **Emergency shutdown:** Cal OES to prepare **risk-containment-protocol
+    guidance for large frontier developers** (CA DOJ requested to assist),
+    "designed to facilitate orderly shutdowns in case of emergency" and
+    implemented quickly with authorizing legislation.
+  - **Encryption:** within **72 hours** of the order, the California
+    Department of Technology must direct state entities to retire known and
+    suspected weak encryption protocols/algorithms and replace them with
+    cryptography robust to AI- and quantum-enabled attacks; Cal OES +
+    California Cybersecurity Integration Center to update critical-
+    infrastructure risk assessments and coordinate expedited adoption of
+    updated cryptographic standards.
+  - **Workforce:** update hiring classifications and pay scales to attract
+    AI-risk assessment talent.
+  - Findings clauses cite "agents escaping human control, attacks on critical
+    infrastructure, and increasingly capable cyber-attacks" and "recent major
+    threats to encryption algorithms from frontier AI models" leading to
+    financial-market volatility; cite federal inaction as a driver.
+  - **Open-weights scoping: none.** The EO is frontier-developer-facing
+    preparatory action; no open-weight distribution provisions. The Nov
+    report's open-weight scoping ("deployments within their control") is not
+    addressed in the EO text.
+  - Context: signed in Newsom's final weeks ahead of Gov.-elect **Xavier
+    Becerra** (takes office January); Sacramento introduced some of the
+    nation's most aggressive AI bills on the session's opening day (12/08
+    Politico); Becker SB 27, McNerney RSI-restriction and Bauer-Kahan shutdown
+    proposals pending (see SB 27 section above). Becerra's team says he and
+    Newsom are aligned on tougher AI rules.
+  https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/ ;
+  signed text:
+  https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf ;
   https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254
-- **Watch:** the signed EO text; whether the report's open-weight scoping
-  (deployments-within-control only) survives into legislation; Becerra
-  administration follow-through.
+- **Watch:** whether the report's open-weight scoping (deployments-within-
+  control only) survives into legislation; the authorizing legislation the EO
+  presumes (RSI-metric disclosure; shutdown guidance); Becerra administration
+  follow-through. *(Resolved 2026-12-22: signed EO text obtained — N-16-26.)*
 
 ## Virginia compute-restriction proposal (added 2026-12-12)
 
@@ -191,6 +224,7 @@ open-weights-specific found.
 
 CT PA 26-15 text check; IL HB 5221 disposition; NY A5864; VA HB 30 official
 URL; DC sweep; MA conference outcome; CT PA 26-15 signing-date discrepancy;
-CA Dec 11 2026 EO text once signed (Politico preview only, as of filing);
+~~CA Dec 11 2026 EO text once signed~~ **RESOLVED 2026-12-22: EO N-16-26
+signed + text fetched (see California executive update)**;
 VA Spanberger compute-restriction + open-weight safeguard-stripping proposals
 once filed for the 2027 session.

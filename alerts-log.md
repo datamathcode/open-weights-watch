@@ -2,6 +2,60 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-22 — fiftieth monitor run (15:00 ET; 3 items; 2 material + 1 enrichment)
+
+Monitor reported 3 new items (no feed failures). **No tripwire:** no item
+names a specific open-weight model as the tool in an intrusion campaign.
+No indicator moved; scenario reading unchanged (A ~45–50%, B above 50%,
+C under 10%).
+
+- **Politico Decoded / "Newsom's new move" (12/11; monitor surfaced via
+  trace-act query) — MATERIAL (upgrade + confirmation).** The 12/11
+  REPORTED entry (executive order "to be signed Friday", text not public) is
+  now CONFIRMED against primary sources: gov.ca.gov press release + signed
+  **Executive Order N-16-26** ("AI Implementation", signed Dec 11 2026, PDF
+  fetched). Contents: GovOps draft RSI metrics for capping automated AI R&D;
+  Cal OES risk-containment-protocol guidance for large frontier developers
+  (emergency shutdowns, CA DOJ assisting); **72-hour directive** to retire
+  weak encryption protocols and adopt AI/quantum-robust cryptography;
+  workforce/hiring updates. Findings cite agents escaping human control,
+  critical-infrastructure attacks, and frontier-model threats to encryption.
+  **No open-weights scoping** — frontier-developer-facing preparatory action
+  ahead of Gov.-elect Becerra; the Nov report's "deployments within their
+  control" open-weight scoping is not addressed in the EO text. Resolves the
+  state-legislation follow-up item "CA Dec 11 2026 EO text once signed".
+  Filed: state-legislation/index.md California executive update.
+  https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/
+- **Tenable Hexa AI model selection — Mistral first sovereign open-weight
+  option (Security Boulevard 12/22; primary: Tenable press release 12/17)
+  — MATERIAL.** CONFIRMED (primary: tenable.com press release +
+  investors.tenable.com). Tenable One customers can now choose the model
+  powering Hexa AI, beginning with Mistral AI, "a sovereign, open-weight
+  model family" — framed for European organizations, governments and
+  regulated industries with data-residency constraints; model switch
+  without rebuilding workflows/agents/governance; positioned as the third
+  openness dimension after open data + open ecosystem (MCP server + API).
+  An enterprise security vendor productizing open weights as a sovereignty
+  option; second Mistral enterprise channel within a week of NemoChonk.
+  Not a tripwire — defensive product announcement. Filed:
+  platform-distribution/ new entry + tracker row; Mistral rows updated in
+  stakeholders/open-weights-side.md + stakeholders/index.md.
+  https://www.tenable.com/press-releases/tenable-brings-ai-model-independence-to-exposure-management
+- **Transformer (Veronica Irwin) "How do we pace the AI frontier?" (12/22)
+  — ENRICHMENT.** Commentary synthesizing pacing mechanisms (pauses,
+  resource restrictions, capability policing, safety assessment); the
+  underlying bills (Ban ASI Act H.R. 10538, CA SB 27) are already on file,
+  so the piece itself was not filed. It surfaced one primary artifact not
+  previously recorded: the **"Pacing the Frontier" statement (July 2026,
+  pacingthefrontier.com, fetched) — 1,386 frontier-AI employees** asking the
+  US government to support an international effort to build tools to
+  "deliberately pace the frontier of automated AI development"; named
+  signatories include Amodei, Kaplan, Clark, Pachocki, Schulman, Sutskever,
+  Legg, Song — CONFIRMED (primary). Organizer attribution (Guidelight AI
+  Standards + Encode) labeled REPORTED (not named on the primary page).
+  Filed: sovereign-ai-rsi/index.md.
+  https://www.pacingthefrontier.com/
+
 ## 2026-12-22 — forty-ninth monitor run (11:00 ET; 2 items; 1 material + 1 enrichment)
 
 Monitor reported 2 new items (no feed failures). **No tripwire:** no item

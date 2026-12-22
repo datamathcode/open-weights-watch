@@ -55,6 +55,27 @@ consensus, compute-access restrictions, export of training infrastructure.
 
 ### Legislative RSI proposals + lab self-pacing (Dec 2026)
 
+- **"Pacing the Frontier" employee statement (July 2026) — CONFIRMED
+  (primary: pacingthefrontier.com, fetched 2026-12-22; surfaced via
+  Transformer commentary 12/22).** A statement from **1,386 employees of
+  frontier AI companies** requesting that "the U.S. government support an
+  international effort to develop the technical and governance tools needed
+  to deliberately pace the frontier of automated AI development." Framing:
+  labs "could be close to automating AI research"; each company/country is
+  "under intense competitive pressure not to unilaterally slow that
+  acceleration." Named signatories include Dario Amodei, Jared Kaplan, Jack
+  Clark (Anthropic), Jakub Pachocki, Mark Chen (OpenAI), John Schulman
+  (Thinking Machines), Ilya Sutskever (SSI), Shane Legg (Google DeepMind),
+  Chris Olah, Jan Leike (Anthropic), Dawn Song (Meta); Transformer (12/22)
+  attributes organization to Guidelight AI Standards + Encode (REPORTED —
+  organizers not named in the primary page text). Dawn Song's attached
+  comment cites CyberGym/ExploitGym findings that frontier agents can
+  discover and exploit real-world vulnerabilities. Relevance: the largest
+  employee-level coordination request on file; the "pace the frontier"
+  phrase now recurs in NY S10731's DIGIT authority and CA SB 27 pacing
+  provisions — employee pressure is feeding the legislative record.
+  https://www.pacingthefrontier.com/ ; commentary:
+  https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety
 - **Amodei speed-limit principle (11/30 essay; reaffirmed 12/07 X post)** —
   CONFIRMED (primary essay). Anthropic backs a legally mandated 60–90 day
   waiting period after training a frontier-advancing model before it may be
