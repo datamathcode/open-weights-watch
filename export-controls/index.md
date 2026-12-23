@@ -478,11 +478,24 @@ enforcement, and authority-mapping analyses.
   controls). **Indicator 6 annotated, no move** — passage is a legislative
   action pending signature, not a licence approval, enforcement action, or
   shipment estimate (the row's trigger).
+- **Update 2026-12-23 (Trump signing posture) — CONFIRMED as reported:** asked
+  whether he will sign S.6088, Trump: "We'll see… I'm looking at it now. I just
+  got it" (12/22-23, Yahoo/Reuters). In a WSJ interview he said the bill would
+  hurt the U.S. chip industry if it becomes law — it could "drive these stocks
+  down very substantially, which isn't good for us because we're making chips."
+  WSJ also reported a follow-up text from Trump: "The chip market is crashing!
+  We are doing so well with China now, including tariffs and no attack on
+  Taiwan. We should only be shielding the Blackwell, and future elite chips.
+  Sell them everything else. Be strong, but respectful of China." (text message
+  REPORTED via WSJ — not independently verifiable). Signature still unconfirmed
+  as of this filing; resolves the run-47 pending item ("White House did not
+  immediately say whether he will sign") into an active non-committal posture.
 - Sources: https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions ;
   https://repcloakroom.house.gov/ (floor wrap, S 6088 roll call) ;
   https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026 ;
   https://www.politico.com/live-updates/2026/12/21/congress/house-passes-chip-export-controls-01223279 ;
-  https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html
+  https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html ;
+  Trump signing posture: https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html (Yahoo News, Jasmine Andersson, 12/23; WSJ interview cited therein: https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a)
 
 ## Tracker
 
