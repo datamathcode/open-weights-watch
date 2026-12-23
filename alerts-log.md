@@ -2,6 +2,72 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-22 — fifty-first monitor run (19:00 ET; 7 items; 2 material)
+
+Monitor reported 7 new items (no feed failures). **No tripwire:** no item
+names a specific open-weight model as the tool in an intrusion campaign.
+No indicator moved; scenario reading unchanged (A ~45-50%, B above 50%,
+C under 10%).
+
+- **Fortune op-ed (11/21/2026; Feldgoise/Dohmen/Bresnick — CSET researchers),
+  "Data centers full of U.S. chips are serving Chinese AI models" — MATERIAL
+  (new verified fact).** The underlying Reuters exclusive (8/26/2026) was
+  verified by direct fetch: **Moonshot AI is negotiating revenue-sharing
+  agreements with Microsoft/Azure, Amazon/AWS and Google Cloud over hosting
+  its open-weight Kimi K3, seeking up to 30% of K3-related revenue** — per
+  Reuters, potentially the first big revenue-sharing pact between a Chinese
+  AI firm and a major US cloud company; early stage, no certainty, all four
+  parties declined comment (anonymous sources — CONFIRMED as reported).
+  Same piece: Alibaba also seeking revenue-sharing with major users of its
+  new open-source model; US officials' distillation accusation (Fable→K3,
+  which Moonshot rejects) + illegal chip-acquisition claims; Bessent's July
+  remark that Moonshot might be blacklisted (consistent with the filed
+  7/21-22 threat entries). Op-ed adds: Together AI/Baseten/Fireworks serve
+  Chinese open-weight models on US chips; a **$20M-annual-sales threshold**
+  for Kimi K3 serving licenses — REPORTED (op-ed citing paywalled Bloomberg
+  9/11; not independently verified). Filed: platform-distribution/ new entry
+  + tracker row; indicator 10 watch note (no move). This is the monetization
+  layer on the already-filed leakage data (Vercel 96 cents; OpenRouter 87%).
+  https://www.reuters.com/business/retail-consumer/chinas-moonshot-talks-with-microsoft-amazon-google-over-k3-revenue-sharing-2026-08-26/
+- **Just Security (9/24/2026; Jack Thorlin, U. Arkansas School of Law),
+  "The Supreme Court's Open-Weight AI Regulation Gauntlet" — MATERIAL
+  (constitutional-feasibility analysis; anchor verified).** Maps why US
+  regulation of open-weight possession/operation faces a doctrinal gauntlet:
+  **Trump v. Slaughter** (6/29/2026, 6-3, overruling Humphrey's Executor —
+  **verified against the supremecourt.gov slip opinion**) eliminates
+  independent commissions; the major questions doctrine + Loper Bright block
+  executive regulation under existing authority; IEEPA's "information or
+  informational materials" carve-out (Learning Resources v. Trump) +
+  Youngstown limit national-security deference; Lopez/Morrison (author judges
+  them more apt than Raich) likely bar a Commerce Clause ban on noncommercial
+  local operation; nondelegation (FCC v. Consumers' Research) constrains
+  congressional delegation. Congress's narrow path (detailed statute +
+  presidentially controlled agency + frequent updates) is politically
+  unrealistic and still powerless against foreign publication. The jawboning
+  model (export-control leverage over a few closed labs — the June 2026
+  Anthropic directive) does not scale to open weights. Disclosure noted:
+  author has done contract work for Anthropic. Filed: litigation/ new
+  section; indicator 11 watch note (no move — analysis, not a suit).
+  Published before the TRACE Act and December chip package; describes the
+  pre-TRACE posture.
+  https://www.justsecurity.org/155792/supreme-court-openweight-ai-regulation-gauntlet/
+- **Not filed (5):** (1) shattered.io "EU AI Act Timeline: 5 Dates to 2028"
+  (11/1) — derivative commercial compliance blog summarizing official EU
+  dates (Regulation 2024/1689; Omnibus 2026/1744 in force 7/27/2026; Annex III
+  12/2/2027; Annex I 8/2/2028); no new EU action touching open weights;
+  indicator 3 unchanged. (2) Todayville/Reclaim The Net (12/12, Dan Frieth)
+  "Two Bills Would Let a Few Companies Own AI and Surveillance" — advocacy
+  commentary on the TRACE Act + SAFE AI Act, both already filed with primary
+  text; no new facts. (3) Arnold & Porter client alert (12/9) on the BIS
+  remote-access IFR — same 11/19/2026 rule already filed in export-controls/
+  (Paul Weiss alert already cited); derivative. (4) TechTarget (9/25) "Why
+  the AI kill switch might be a dead end" — stale commentary on kill-switch
+  bills already tracked (H.R. 9917; CA SB 27; CA N-16-26 EO). (5) Fanatical
+  Futurist (9/24/2024) "ProKYC deepfake tool beats crypto exchange KYC" —
+  query misfit (crypto-exchange KYC, not model-platform KYC) and ~2 years
+  stale.
+- No feed failures. Watch/state untouched beyond the monitor's own writes.
+
 ## 2026-12-22 — fiftieth monitor run (15:00 ET; 3 items; 2 material + 1 enrichment)
 
 Monitor reported 3 new items (no feed failures). **No tripwire:** no item

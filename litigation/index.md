@@ -75,3 +75,88 @@ the defendants — needed one. README index row added the same day.
   https://riag.ri.gov/media/9586/download (complaint) ;
   https://riag.ri.gov/media/9591/download (PI motion) ;
   secondary: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models
+
+## Constitutional-feasibility analysis — "The Supreme Court's Open-Weight AI Regulation Gauntlet" (Just Security, 9/24/2026; filed 12/22/2026)
+
+- **Authoritative secondary analysis (Just Security — national-security law
+  blog; author **Jack Thorlin**, assistant professor, University of Arkansas
+  School of Law, research affiliate, Institute for Law & AI). Disclosure on
+  the piece: the author has done contract work for Anthropic supporting the
+  training of Claude on analyzing federal law.** Filed here as legal/judicial
+  analysis (not a court action); complements the CSET export-controls-limits
+  brief and the Law Reform Institute authority map already on file.
+- **Anchor verified against primary source: *Trump v. Slaughter*, No. 25-332
+  (decided June 29 2026, 6-3, Roberts C.J.)** — held the President must be
+  able to remove independent-agency officers at will, overruling
+  *Humphrey's Executor* (supremecourt.gov slip opinion fetched via search;
+  Dentons client alert + CRS product LSB11448 corroborate the holding and
+  the 6-3 party-line split).
+- **Thesis:** the current federal AI regulatory paradigm — presidential
+  "jawboning" of the few closed frontier labs using export-control leverage
+  (the June 2026 Commerce directive to Anthropic over Claude Mythos 5 /
+  Fable 5, filed in export-controls/) — does not scale to open weights. Once
+  weights are public there are too many replicators, each too small to have a
+  credible federal-contract threat point ("The president cannot jawbone
+  them all"; e.g. Fireworks AI, which serves China's Kimi K3, likely has no
+  DoD contracts to threaten). UK AISI expects open-weight models to reach
+  the frontier "in a matter of months."
+- **The gauntlet (doctrine map):**
+  1. ***Trump v. Slaughter*** eliminates bipartisan independent commissions
+     as a regulatory design — presidentially removable commissioners mean no
+     nonpartisanship and no continuity across administrations.
+  2. **Major questions doctrine** would likely preclude executive regulation
+     of open-weight possession/operation under existing authority: a scheme
+     reaching open weights must be "broad and intrusive" (it would regulate
+     possession and local running, even for research), AI is an increasingly
+     vital part of the economy, and there is no clear delegation.
+  3. ***Loper Bright v. Raimondo*** (2024, ended *Chevron*): courts construe
+     authorizing statutes independently; strained agency readings of broad
+     old authorities are less likely to stand.
+  4. **National-security deference is a poor fit:** *Learning Resources,
+     Inc. v. Trump* (IEEPA) suggests the Court will not read national-security
+     statutes broadly for the executive; IEEPA withholds authority over
+     "information or informational materials" regardless of format or
+     transmission medium (whether machine-generated weights count is
+     contestable; DOJ has argued in an adjacent context that the exception
+     covers expressive material); an IEEPA-based domestic licensing/possession
+     regime would invite statutory and First Amendment litigation.
+     ***Youngstown*** (1952): permanent domestic regulation without an
+     ongoing armed conflict is a weaker deference case than Truman's steel
+     seizure; an EO requiring federal permission to store or use an
+     open-weight model "would create domestic law rather than execute it."
+  5. **Commerce Clause:** *Lopez* (1995) + *Morrison* (2000) — noneconomic
+     conduct cannot be regulated under the Commerce Clause even with broad
+     economic consequences; noncommercial local operation of open-weight
+     models fits that pattern. *Raich* (2005) supplies arguments to both
+     sides, but the author judges *Lopez*/*Morrison* more apt: dangerous
+     weights may be given away rather than sold, offline running does not
+     necessarily alter interstate supply or demand, and the catastrophic harm
+     Congress would target is not itself economic. Congress can regulate
+     commercial release, repositories, cloud hosting, cross-border downloads
+     and imports — but cannot stop weights already published.
+  6. **Nondelegation:** *FCC v. Consumers' Research* (2025) reaffirmed the
+     intelligible-principle test; because AI changes so fast, Congress
+     probably could not specify future-proof substantive constraints.
+- **Congress's narrow path (author):** a detailed statute (who/what is
+  regulated, what findings justify intervention, what prophylactic measures
+  an agency may impose) + delegation to a presidentially controlled agency +
+  frequent updates — theoretically possible, politically unrealistic; and
+  still effectively powerless against foreign publication of weights (at most
+  commercial-deployment rules + critical-infrastructure resilience).
+- **Escape hatches (author, offered without hope):** two conservative
+  justices replaced by liberals → return to *Humphrey's Executor* and a
+  technocratic commission; or a constitutional amendment overruling
+  *Slaughter* or modern commerce-clause doctrine — both unrealistic.
+- **Why it matters for this repo:** first filing mapping the constitutional
+  feasibility of any US open-weight restriction. Cuts against a hard ban (B)
+  and a harmonised gate (C) on domestic-enforcement grounds, and supports the
+  reading that pressure will stay on closed-model access points and
+  platform/procurement measures (Scenario A). Caveats: published 9/24/2026 —
+  before the TRACE Act (12/9), the December chip package and the NY
+  transparency enactments — so it describes the pre-TRACE regulatory
+  posture; the author's Anthropic disclosure is noted. Indicator 11
+  annotated, no move (analysis, not a suit).
+- Sources: https://www.justsecurity.org/155792/supreme-court-openweight-ai-regulation-gauntlet/ ;
+  https://www.supremecourt.gov/opinions/25pdf/25-332_qn12.pdf (Trump v. Slaughter) ;
+  https://www.congress.gov/crs-product/LSB11448 (CRS) ;
+  https://www.dentons.com/en/insights/alerts/2026/july/7/trump-v-slaughter

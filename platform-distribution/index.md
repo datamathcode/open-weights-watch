@@ -1038,6 +1038,57 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   https://investors.tenable.com/news-releases/news-release-details/tenable-brings-ai-model-independence-exposure-management ;
   https://www.itvoice.in/tenable-brings-ai-model-independence-to-exposure-management
 
+### Chinese open-weight labs monetizing through US inference infrastructure — Moonshot Kimi K3 revenue-sharing talks (filed 2026-12-22)
+
+- **CONFIRMED as reported (Reuters exclusive, 8/26/2026, fetched directly
+  12/22; anonymous sources — Moonshot, Microsoft, Google and AWS all declined
+  comment; talks described as early stage with no certainty).** Moonshot AI is
+  negotiating **revenue-sharing agreements with Microsoft (Azure), Amazon
+  (AWS) and Alphabet (Google Cloud)** to host its open-weight **Kimi K3**
+  model, seeking **up to 30% of revenue** generated from K3-related services
+  on those clouds. Per Reuters, any deal "could mark the first big
+  revenue-sharing pact between a Chinese AI firm and a major U.S. cloud
+  company." Unresolved issues: revenue split, data access, auditing token
+  usage. Moonshot has signed similar agreements with some smaller cloud
+  platforms (Chinasoft International, July). The same piece notes **Alibaba
+  is also seeking revenue-sharing agreements with major users of its new
+  open-source model** (cross-reference: Reuters 8/7).
+- **Context carried by the same Reuters piece:** US officials have accused
+  Moonshot of distilling Anthropic's Fable model to help create Kimi K3 and
+  of illegally acquiring Nvidia chips (Reuters 6/30); Moonshot rejects the
+  distillation suggestion. Treasury Secretary Bessent said in July he might
+  add Moonshot to a trade blacklist — consistent with the 7/21-22
+  sanctions/Entity-List threat entries filed in export-controls/. Kimi K3 is
+  open-weight (downloadable, modifiable) but 2.8T parameters, so analysts say
+  few customers will self-host; major clouds are the main route to enterprise
+  adoption.
+- **Op-ed framing (Fortune, 11/21/2026; Jacob Feldgoise, Hanna Dohmen, Sam
+  Bresnick — CSET researchers; monitor-surfaced under the export-controls
+  query):** US-based inference providers **Together AI, Baseten and
+  Fireworks** serve Chinese open-weight models on US-chip infrastructure; the
+  US AI infrastructure build-out "counterintuitively" helps Chinese model
+  developers compete, accelerates their global adoption, and benefits China's
+  soft power. The op-ed states Moonshot requires companies serving Kimi K3
+  that **exceed $20M in annual sales to negotiate a revenue-sharing license**
+  — **REPORTED** (op-ed citing Bloomberg 9/11; paywalled, not independently
+  verified).
+- **Why it matters for this repo:** a monetization layer on the leakage
+  pattern already quantified on file (Vercel: US hosts took 96 cents of every
+  dollar spent on Chinese open-weight models, Nov 2026; OpenRouter:
+  China-based labs = 87% of open-weight tokens). A Chinese lab extracting up
+  to 30% of US-cloud revenue from its own open-weight model is the clearest
+  example yet of open-weight distribution converting into leverage over US
+  platforms — relevant to indicator 10 (enforcement leakage; row annotated,
+  no move) and to the TRACE Act debate: platforms hosting PRC open weights
+  would be revenue partners of PRC labs, not merely compliance targets.
+  Pairs with the ASPI note in export-controls/ (compliance requirements could
+  delay or block Chinese labs' revenue-sharing deals with US hyperscalers —
+  deploying a restricted open-weight model on a foreign cloud involves
+  exporting the weights).
+- Sources: https://www.reuters.com/business/retail-consumer/chinas-moonshot-talks-with-microsoft-amazon-google-over-k3-revenue-sharing-2026-08-26/ ;
+  op-ed: https://fortune.com/2026-11-21/data-centers-us-chips-serve-chinese-models/ ;
+  CSET mirror: https://cset.georgetown.edu/article/data-centers-full-of-u-s-chips-are-serving-chinese-ai-models-undermining-trumps-tech-ambitions/
+
 ### Gap
 
 - No Hugging Face or GitHub policy change, takedown program, or KYC pilot
