@@ -461,10 +461,17 @@ biotech, and robotics uses; self-imposed release controls.
   https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/ ;
   https://finance.biggo.com/news/33940725-4975-4256-a60d-938dace15a29
 
+### OpenAI Voyager — GPT-Ada access by use case (2026-12-21) — CONFIRMED
+
+- OpenAI names GPT-Ada as Voyager’s first model. It grants selected partners access for specific uses, rather than general access. [Voyager](https://openai.com/index/voyager/) · [Dated research announcement](https://openai.com/index/gpt-ada-physics/)
+- OpenAI rates GPT-Ada **Critical** for cybersecurity under its own Preparedness Framework. This is a lab assessment, not an incident attribution or a government threshold. [OpenAI](https://openai.com/index/voyager/)
+- Watch relevance: a lab can limit access by project without restricting third-party weight distribution. Compare the [Meta download release](https://research.meta.ai/blog/muse-glimmer-1-5). [Monitor lead](https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/)
+
 ## Tracker
 
 | Item | Lab | Date | Detail | Source |
 |---|---|---|---|---|
+| GPT-Ada via Voyager | OpenAI | 2026-12-21 | CONFIRMED: partner access by use case | [OpenAI](https://openai.com/index/voyager/) |
 | Cyber-data removal, xdev 90.5->81.0 | Moonshot AI | 2026-11 | K3.1 Pro release controls | kimi.ai (above) |
 | Weights delayed 2 weeks for hardening | Zhipu/Z.ai | 2026 | GLM-5.3 release policy | z.ai (above) |
 | Mythos restricted; parity found by UK AIS | Anthropic / UK AIS | 2026-12-08 | Kimi K3.1 Pro first open-weight model to match Mythos 5 on cyber ranges; no refusals, no jailbreak | aisi.gov.uk (primary) |
