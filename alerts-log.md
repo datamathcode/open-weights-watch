@@ -2,6 +2,37 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-27 — 15:15 ET (carry-over triage; quiet tick, nothing material)
+
+- This tick's monitor output was empty: no new items, no feed failures this tick
+  (last recorded failure: cyber-attribution HTTP 429 on 2026-12-24T20:00Z). The
+  previous tick emitted three items that were never logged or triaged; they are
+  adjudicated here so state is not silently lost. All three are NOT FILED.
+- NOT FILED — [Can America beat China in open AI models?](https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models)
+  (The Economist, published Dec 27 17:29 GMT; query: open-weights). Verified against
+  the primary source. Analysis/commentary ("Open war" business section); no new
+  government or industry action. Paywalled beyond the lead: Chinese labs dominate
+  open-weight commerce and displaced Llama; per OpenRouter, nine-tenths of
+  open-weight usage is Chinese offerings; best Chinese models trail US frontier by
+  ~6 months. The 9/10 stat is REPORTED via a paywalled analysis and consistent with
+  the filed [OpenRouter State of AI 2026](platform-distribution/index.md) data point
+  (China-based labs = 87% of open-weight tokens, filed 2026-12-15) — not an
+  independent verification. Subtitle notes Amazon/Nvidia "taking up the fight"; no
+  verifiable new facts beyond existing filings.
+- NOT FILED — [Why enterprise AI needs the flexibility to switch models](https://www.weforum.org/stories/artificial-intelligence/enterprise-ai-model-flexibility-switching-models)
+  (World Economic Forum, published Nov 23; query: open-weights). Verified against
+  weforum.org. Author-view commentary on model-switching optionality ("views
+  expressed in this article are those of the author alone and not the World
+  Economic Forum"); no new action. Stale vendor-style piece; consistent with the
+  filed switch-models-without-rebuilding theme (Tenable Hexa/Mistral entry).
+- NOT FILED — With Jensen Huang Out, the A.I. Industry Loses Its Strongest Booster
+  in Washington (The New York Times, published Nov 12; query: state-bills — query
+  misfit). Stale commentary on the Nov 12 resignation already logged in this alert
+  log; no new facts. Not independently pulled (stale).
+- No tripwire: no item names a specific open-weight model as a tool used in a cyber
+  intrusion or exploit campaign. Indicator 13 not triggered. Scenario readings
+  unchanged (A ~45-50%, B >50%, C <10%).
+
 ## 2026-12-24 — 07:00 ET (15 items; 2 distinct material findings)
 
 - **TRIPWIRE #13 — CONFIRMED.** [Unit 42](https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/) documented GLM 5.2 and DeepSeek V4 Flash/Pro in 25 Cairn operations against at least 19 organizations. The November report is newly filed, not a December attack. Broader [three-family coverage](https://news.sbs.co.kr/english/article.do?news_id=N1008908333) is **PARTIALLY SUPPORTED** for this incident; no Kimi attribution. Updated `claim-verification/` and indicator 13. B remains ~55%.
