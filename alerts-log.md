@@ -2,6 +2,20 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-28 — 11:00 ET (monitor run; 3 items reviewed, 2 material)
+
+Monitor reported 3 new items across open-weights / kill-switch queries. No feed failures recorded this tick. **No tripwire:** no item names a specific open-weight model as the tool in an intrusion campaign.
+
+**Filed — 2 material findings:**
+
+1. **platform-distribution/index.md, new tracker row + indicator 10 watch note, CONFIRMED (primary: Menlo Ventures report page fetched).** Menlo Ventures "2026: The State of Enterprise AI" (published Nov 3, survey of ~400 US enterprise AI buyers, extrapolated): Chinese models = **89% of US enterprise open-source model spend** — Kimi 61%, DeepSeek 15%, GLM 11%, Qwen 3%; Meta Llama the most popular Western open model at 7%. Menlo also estimates open-weight = 19% of enterprise token usage but only 4% of model spend. First enterprise-spend survey on file; corroborates the filed OpenRouter (China labs = 87% of open-weight tokens) and Vercel data points. Crypto Briefing's "over 80% of open-weight AI use" headline (12/28, citing ZeroHedge; OpenRouter Chinese share crossed 80% by Sept 2026 from ~70%; HF cumulative downloads China ~3.2B ≈ 2x US) is **REPORTED** — secondary aggregation consistent with the filed primary data, not an independent measurement. Indicator 10: no fall observed; proxy unchanged.
+
+2. **stakeholders/open-weights-side.md (Nvidia row) + indicator 5 watch note, CONFIRMED as reported (quotes cross-checked across Wccftech / Yahoo Finance / Dealroom).** NVIDIA pretraining research scientist George Grigorev, on the MTS podcast recorded at NeurIPS Sydney: "Later next year, we'll be releasing our flagship larger 2 trillion-ish 100B active parameter model that is currently in development." First named-NVIDIA-researcher timing statement for the ~2T Nemotron 4 Ultra announced at GTC DC 12/01 without a date; sparse MoE (2T total / ~100B active). Also on record: pruning/quantization to publish denser local models from larger sparse networks (DGX Spark-class hardware), and "scaling more reliably" as a stated trend. Announcement-stage timeline, not a release — indicator 5 still not triggered.
+
+**Not filed (1):** Newsweek opinion "The AI We're Building Needs a Kill Switch" (Reps. Moran R-TX + Lieu D-CA, published Aug 19, 2026) — sponsor advocacy op-ed for H.R. 9917, which is already filed in federal-legislation/index.md with its July HF catalyst; stale (4+ months), no new facts beyond the filed row. Same disposition as the TechRadar kill-switch piece logged yesterday.
+
+**Indicator updates:** indicator 5 and indicator 10 received dated watch notes, no moves. Indicators 13–16 unchanged (no incident attribution). Scenario reading unchanged (A ~45–50%, B >50%, C <10%).
+
 ## 2026-12-28 — 07:00 ET (monitor run; 10 items reviewed, 4 material)
 
 Monitor reported 10 new items across open-weights / trace-act / kill-switch / state-bills / kyc-ai queries. No feed failures recorded this tick. **No tripwire:** no item attributes a specific open-weight model to an intrusion campaign (the Agent-Venus release is a capability/release fact; Hinton's and the filed Hoffman row's references to the July HF incident involve closed models).
