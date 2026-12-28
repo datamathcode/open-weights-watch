@@ -2,6 +2,24 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-28 — 07:00 ET (monitor run; 10 items reviewed, 4 material)
+
+Monitor reported 10 new items across open-weights / trace-act / kill-switch / state-bills / kyc-ai queries. No feed failures recorded this tick. **No tripwire:** no item attributes a specific open-weight model to an intrusion campaign (the Agent-Venus release is a capability/release fact; Hinton's and the filed Hoffman row's references to the July HF incident involve closed models).
+
+**Filed — 4 material findings:**
+
+1. **stakeholders/restriction-side.md, new row, CONFIRMED as reported** (TNW article fetched in full; ABC This Week interview link). Geoffrey Hinton on This Week with Stephanopoulos: "In 2027, we might have the equivalent of Chernobyl"; two immediate measures — FDA-style mandatory pre-release testing for big labs plus an open-weight ban ("make these weights... hard to get"); weights-as-fissile-material framing; July HF incident as an early warning shot / Three Mile Island comparison (September's "little Chernobyl" remark to senators). Reaction: Matt Garman (Amazon) calls the analogy "really dangerous." First prominent AI-safety researcher on file explicitly calling for an open-weight ban. Neel Nanda's DeepMind resignation + "AI Chernobyl" warning logged as REPORTED context (TNW link; not independently pulled).
+
+2. **platform-distribution/index.md, two new tracker rows, CONFIRMED (primary: HF API/model cards)** — inclusionAI (Ant Group) Dec 22–24 release wave: Agent-Venus-125BA6B (Qwen3.8-Flash-Next base; Qwen Community License 1.0 — new license name on file) + Agent-Venus-35BA3B (Qwen4-35B-A3B base; Apache 2.0), desktop computer-use agent models, arXiv:2612.39625, CUA skill Dec 25; and Ling-3.3-flash (MIT, image-text-to-text, Dec 24) with same-day dspark variant. Tech Times' "errs less but knows barely more" AA-score framing = REPORTED via Tech Times citing Artificial Analysis (not independently pulled).
+
+3. **platform-distribution/index.md, new tracker row, CONFIRMED (primary: Cohere blog fetched)** — Cohere Transcribe 2 + Nano open-weight ASR (Apache 2.0, weights on HF; vendor #1 claim on the HF Open ASR Leaderboard). OrcaRouter's "AA-WER 2.29%, #2 open weights" is a different metric/leaderboard = REPORTED.
+
+4. **capability-withholding/index.md, new section, CONFIRMED (MITNC repo primary; reaction layer REPORTED via NewsBytes)** — MITNC-1.0 "No Claude" → MITNC-1.1 "No Capture" protest license responding to the Dec 18 pretraining block (conduct-based exclusions + 30-day cure + safe harbors); OSAI Defense / Raymond "A plan for defeating Anthropic" escalation including First Amendment legal-team fundraising and OpenWALDO support.
+
+**Indicator updates:** indicator 4 watch note appended (inclusionAI wave = PRC open-release pace continues; no move). Indicators 1, 5, 13 unchanged. Scenario reading unchanged (A ~45–50%, B >50%, C <10%).
+
+**Not filed (6):** ITI blog "Letting Nvidia Buy Hugging Face Could Benefit Open Weight AI" (12/22) — fetch failed twice (SSL error + empty body via curl), content unverifiable; title indicates opinion restating already-filed acquisition facts. Cato op-ed (Huddleston, 12/23) "3 Reasons to Protect..." — advocacy opinion consistent with filed positions; one uncited Delangue X quote (status 2135078348040614310) logged as UNVERIFIED lead only. Crypto Briefing TRACE Act item (12/28) — derivative of filed H.R. 11301 facts; congress.gov confirms status still "Introduced," no new action. TechRadar kill-switch piece (7/24) — stale; H.R. 9917 + July HF catalyst already filed. WEEX Claude identity-verification reflection (4/16) — stale personal essay, query mismatch, no policy facts. Eric S. Raymond "attacked Anthropic" (NewsBytes) — substance folded into the MITNC/OSAI Defense filing above; aggregator-only sourcing for his quotes.
+
 ## 2026-12-27 — 19:00 ET (monitor run; 1 item reviewed, 1 material)
 
 Monitor reported 1 new item (query: open-weights): AI Weekly "Reid Hoffman Warns Open-Weight
