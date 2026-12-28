@@ -2,6 +2,37 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-27 — 19:00 ET (monitor run; 1 item reviewed, 1 material)
+
+Monitor reported 1 new item (query: open-weights): AI Weekly "Reid Hoffman Warns Open-Weight
+AI Will Trigger 'Cybersecurity Apocalypse' in 2027, Calls for US-China Deal" (published Dec 27
+11:02 GMT). It is a derivative report of The Hill's 12/25 story (Mira Bhakta) on Reid Hoffman's
+Council on Foreign Relations talk (CFR published the video 12/23, YouTube nSWjU6bzkAs). No feed
+failures recorded this tick. **No tripwire:** no item names a specific open-weight model as the
+tool in an intrusion campaign.
+
+- **Filed — stakeholders/restriction-side.md (new row), CONFIRMED as reported.** Quotes verified
+  across The Hill and TNW (12/26). Hoffman: "We're going to have a cybersecurity apocalypse slash
+  hurricane, which has already started… there is going to be a test next year [2027]. A huge
+  amount of that drive is from essentially open-weight models." China named the primary provider;
+  wants steering, not stopping — largest trainers could commit a set share of compute to safety
+  work; real action needs an agreement "primarily between China and the U.S., about dealing with
+  open-weight models and cybersecurity." Also cited October France supermarket refrigeration
+  attacks (700 of 10,000 stores) and the OpenAI-model Hugging Face evaluation incident (GPT-5.6
+  Sol — closed model; not an open-weight attribution). Second investor-level warning on file after
+  Son's G20 call (12/23); first Greylock partner calling for a bilateral open-weights safety deal.
+  Reaction layer REPORTED via TNW/Digg: Martin Casado (a16z) mocked the "cyber hurricane" label on
+  X; no technical rebuttal of the forecast. Primary: https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/ ; talk: https://www.youtube.com/watch?v=nSWjU6bzkAs
+
+- **Filed — claim-verification/index.md tracker, UNVERIFIED RUMOR (lead only).** Hoffman's
+  "obliterated model appears ~5 hours after any release" figure has no cited source — TNW notes
+  the Dealroom summary gives none. Direction consistent with on-file mirror-repo data, but not
+  restated as fact; logged for the next sweep.
+
+- **Indicator updates: none.** Row 13 remains TRIGGERED per the 2026-12-24 Cairn filing (no new
+  attribution this tick); Hoffman's talk is forecast/correlation-tier commentary, not an incident
+  attribution. Scenario reading unchanged (A ~45-50%, B >50%, C <10%).
+
 ## 2026-12-27 — 15:15 ET (carry-over triage; quiet tick, nothing material)
 
 - This tick's monitor output was empty: no new items, no feed failures this tick
