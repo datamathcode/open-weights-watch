@@ -4039,3 +4039,21 @@ Monitor reported 10 new items (open-weights ×5 incl. the SCMP piece under both 
 **Indicator updates:** row 6 watch note appended (no move) — signature refusal and chip-side enforcement architecture are still not licence approvals, enforcement actions, or shipment estimates; SEC. 6 Entity List pathway logged as a forward-looking indicator-2 lead in export-controls/. Scenario reading unchanged: A ~45-50%, B >50% (~55%), C under 10%.
 
 - Watch/state untouched beyond the monitor's own writes.
+
+## 2026-12-29 — 15:00 ET (monitor run; 6 items reviewed, 2 material)
+
+Monitor reported 6 new items (open-weights ×3, trace-act ×1, kill-switch ×1, kyc-ai ×1). No feed failures recorded this tick. **No tripwire:** no item names a specific open-weight model as the tool in an intrusion campaign; MiniCPM-o 5.5 and the GLM-5.3/Qwen adoption references are releases/adoptions, not incident attributions. Indicator 13 unchanged (already TRIGGERED from prior filings).
+
+**FILED (2 material):**
+
+1. **platform-distribution/index.md + stakeholders/open-weights-side.md — OpenBMB MiniCPM-o 5.5 open weights, CONFIRMED (primary: HF model card fetched; GitHub PR #1182 located via search).** Apache 2.0, 35B-A3B MoE on a Qwen3.5-MoE text backbone; first native full-duplex omni-modal agent (OmniAgent-Flow); vendor benchmarks unaudited and revised from the Dec 23–24 press numbers; BF16/GPTQ/AWQ weights on HF + ModelScope; hosted API live since Dec 23 TechDay. Third PRC-lab release of Dec 29 after MAGI-2 and Chronicle-Gander → indicator 4 watch note (no move). Sub-frontier, non-US lab → indicator 5 not triggered; not a tripwire.
+
+2. **platform-distribution/index.md + stakeholders/open-weights-side.md — Business Insider "They could pull the plug on us" (Spirlet, Dec 29), CONFIRMED as reported (BI article fetched in full).** Six European firms (Radyant, Qualy, Factor10, DigiQuip, BaseFortify, Klarx) moved workloads to Mistral and/or non-US open-weight models after the June Fable/Mythos access restrictions; GLM-5.3 runs on European-cloud providers at Radyant and BaseFortify; all six keep US tools for development. Demand-side migration evidence joining the Menlo/Vercel/OpenRouter pattern → indicator 10 watch note (no move). Not a platform action; no indicator 3 trigger.
+
+**Context noted, not filed:** OrcaRouter's model catalog lists commercial "OrcaCyber" hosting of abliterated GLM-5.4 / DeepSeek V4.1 Flash / Qwen4 variants with pricing and throughput — REPORTED (secondary listing observed during verification; specific repos unverified). Consistent with the filed guardrail-free-channel thread (ThreatDown census, penclaw takedown, heretic archive); no indicator 12 move (no ban, no enforcement action, no price-spread evidence).
+
+**NOT FILED (4):** Sand.ai MAGI-2 open weights via shattered.io — duplicate of the Dec 29 07:00 run's CONFIRMED filing (platform-distribution row; primary HF card + license fetched earlier this morning); no new facts. The Hill "If export controls are an AI kill switch, the process needs reform" (published Jul 16) — stale July analysis of the H.R. 9917 / July HF-incident context already filed; matches prior runs' disposition of the TechRadar and Newsweek kill-switch pieces. WEEX H5 KYC guide (Nov 8; query kyc-ai) — query false positive: crypto-exchange identity-verification product page, no AI or open-weight nexus; same site/item class dispositioned out of scope in the Dec 29 07:00 run. Peradaban.id "TRACE Act Requires Identity Checks for Foreign AI Downloads" (Dec 29) — third Indonesian e-commerce aggregator syndication of the TRACE story; congress.gov re-verified this run: H.R.11301 still shows only introduction + E&C referral (both Dec 9), no hearing, markup, floor action or Senate companion. Derivative only.
+
+**Indicator updates:** row 4 watch note appended (MiniCPM-o extends the PRC release wave) and row 10 watch note appended (European-firm migration data point); no moves. Scenario reading unchanged: A ~45–50%, B >50% (~55%), C under 10%.
+
+- Watch/state untouched beyond the monitor's own writes.
