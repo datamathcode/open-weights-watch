@@ -175,6 +175,67 @@ enforcement, and authority-mapping analyses.
   https://github.com/bojieli/checkpoint-forensics ;
   explainer (12/14/2026): https://techround.co.uk/artificial-intelligence/will-depue-says-chinese-ai-models-carry-nvidia-blackwell-fingerprints-how-does-that-work/
 
+### Checkpoint Forensics 2 — six labs, mainland cluster records, disguised B300s (Unemployment Labs, 2026-12-12; updated 2026-12-15) — CONFIRMED report (primary fetched)
+
+- **Will DePue** (Unemployment Labs, ex-OpenAI) published a second forensic
+  report: Tencent's **Hy4-flash** and Alibaba's **Qwen4-35B-A3B** carry
+  GB200/GB300 fingerprints (152 SMs), bringing the number of identified
+  Chinese labs to **six**. Their predecessors (Hy4-preview, Qwen3.8) read as
+  Hopper. In Hy4-flash, 119 whole rows of the token-embedding table match bit
+  for bit; in Qwen4 the 152-SM layout leads three later weight blocks that
+  played no part in choosing it.
+- **DeepSeek-V4.1-Flash excluded**: DePue reproduces 2,105,600 values from its
+  embedding tables exactly by emulating NVIDIA's random-number arithmetic on a
+  CPU — this identifies the arithmetic, not a chip generation, and is excluded
+  from every Blackwell count.
+- **Alibaba kernel performance logs tie GPU identifiers to regions**: of 90
+  distinct GPU identifiers, **48 appear beside worker names containing `wlcb`**
+  (Alibaba Cloud's abbreviation for Ulanqab, Inner Mongolia) and **8 beside
+  `sh`** (Shanghai); **121 distinct Blackwell GPU identifiers** recovered from
+  public records in all. The report's own caveat: "The names point to regions;
+  they are not a site inspection." DePue's X post framed the logs as "direct
+  evidence of Blackwell GPUs in mainland China" — a stronger framing than the
+  report itself; logged here as author framing (REPORTED), with the report's
+  caveat governing.
+- **Disguised SKUs**: profiler files report both the China-market **L20** PCI
+  device ID and a **B300** ID in the same file; all 38 cards in a separate set
+  of selection logs are named "NVIDIA L20D," four of them padded with spaces to
+  the exact length of "NVIDIA B300 SXM6 AC." Builds on Andrew Gritsevskiy's
+  December 9 Promontory Labs investigation, which first unmasked the L20D label.
+- **Fleet estimate (author-disclaimed)**: ~**126,000 datacenter Blackwell GPUs**
+  accessible to Chinese operators worldwide, assigning **27,000–40,000** to the
+  mainland; described in the report as "neither a nationwide census nor a
+  strictly confirmed forensic floor." Epoch AI's chip-smuggling model and the
+  Center for Technology & Statecraft suggest total Chinese Blackwell arrivals
+  and offshore access are substantially larger — on the order of hundreds of
+  thousands.
+- **Fingerprint evasion observed**: on December 11, **15 of 86 tracked GitHub
+  repositories returned HTTP 404** (twelve archives published); Baidu's HALOps
+  added then reverted **17,295 lines of Blackwell kernels within 209 minutes**
+  (PRs #55/#57); a cuDNN frontend PR (#3423) citing the November report proposes
+  an initializer that leaves no SM-count trace.
+- **Timeline**: Blackwell logs on an Alibaba Cloud Linux kernel appeared **36
+  days after** Microsoft Azure announced its GB300 cluster for OpenAI; a
+  128-GPU B300 test followed at day **147**. Records give no location.
+- **No public response from Alibaba, Tencent or Nvidia as of the December 12
+  report** (Dealroom). Nvidia's position via Jensen Huang's December 10 House
+  Intelligence Committee remarks: retain ownership of systems supplied to
+  regional clouds for "visibility into where every system is and who is using
+  it"; diversion "jeopardizes our national security" (Verge).
+- **Why this matters for open weights**: open weights are simultaneously the
+  only evidence channel and the evasion target — a lab can strip the
+  fingerprint at publication time (PR #3423; the HALOps revert), so the forensic
+  signal decays exactly where openness makes models inspectable. The method also
+  sets a precedent: compute-access inference from published weights is now
+  public, independent, and verifiable by anyone with the weights — a check that
+  no license approval can provide.
+- Sources: https://unemploymentlabs.com/checkpoint-forensics-2 (primary,
+  fetched 2026-12-28);
+  https://dealroom.co/news/181351-blackwell-gpu-fingerprints-found-in-six-chinese-ai-labs-models/ ;
+  https://promontorylabs.com/blog/chips-1/ ;
+  https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing ;
+  https://x.com/willdepue/status/2131865785115246998
+
 ### DeepSeek-V4.1-Flash-1214 — joint Nvidia + Ascend 950DT training disclosed (2026-12-14) — CONFIRMED (primary: HF model card; hardware claim = lab self-report via SCMP)
 
 - DeepSeek released **DeepSeek-V4.1-Flash-1214** on 2026-12-14: **763B
@@ -507,6 +568,7 @@ enforcement, and authority-mapping analyses.
 | DeepSeek federal exclusion | DHS | July 2026 (public Oct 2026) | In force per report | homeland.house.gov (above) |
 | **Model-weights controls RESCINDED** | BIS | effective 2026-11-19 | Final (IFR); comments due 2027-01-19 | federalregister.gov (above) |
 | Checkpoint forensics: Blackwell fingerprints in 6 Chinese models (DeepSeek V4, Kimi K3/K3.1-Pro, MiniMax-M3, Ling-3.1-flash) | Unemployment Labs (independent; ex-OpenAI researcher) | 2026-11-12 | Published report; **independently verified** by Institute for Progress + Bojie Li (IEEE Spectrum 12/11); no US government determination as of 2026-12-12 | unemploymentlabs.com/checkpoint-forensics; spectrum.ieee.org/ai-model-forensics-chip-origins (above) |
+| **Checkpoint Forensics 2**: Blackwell fingerprints in Tencent Hy4-flash + Alibaba Qwen4-35B-A3B → six labs; Ulanqab/Shanghai-tagged GPU identifiers from Alibaba kernel logs (48 of 90); disguised "L20D"→B300 SKUs; ~126k global / 27–40k mainland fleet estimate (author-disclaimed); fingerprint-evasion countermeasures observed | Unemployment Labs / Will DePue (independent nonprofit) | 2026-12-12 (updated 12/15) | Published report; no US government determination located; estimates self-labeled low-confidence | unemploymentlabs.com/checkpoint-forensics-2 (above); dealroom.co (above); promontorylabs.com/blog/chips-1/ |
 | DeepSeek-V4.1-Flash-1214 released: 763B, MIT, 1M context; joint Nvidia GPU + Huawei Ascend 950DT training disclosed (chip mix and Nvidia generation undisclosed) | DeepSeek (release primary; hardware claim lab self-report via SCMP) | 2026-12-14 | CONFIRMED release/benchmarks (HF model card); hardware claim self-reported; indicator 6 data point | huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214; scmp.com (above) |
 | China draft controls — open-weight mechanics (thresholds; automatic licensing for new open-sourcing; public weights excluded) | MOFCOM/MOST | 2026-10-16 (comments closed 2026-11-15) | Draft; interim registration in effect | CSA research note; SCMP (above) |
 | Rhodium Group "Winter Is Coming" — Chinese models' open/cheap/good-enough edge eroding | Rhodium Group (analysis) | 2026-12-10 | Published analysis | rhg.com (above) |
