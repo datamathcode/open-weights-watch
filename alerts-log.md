@@ -4099,3 +4099,11 @@ Monitor reported 6 new items (open-weights ×3, trace-act ×1, state-bills ×2).
 **Indicator updates:** row 4 watch note appended (Joi quiet drop + license-territory gate; no move — PRC field continues releasing at pace); row 13 unchanged (no incident attribution material). Scenario reading unchanged: A ~45–50%, B >50% (~55%), C under 10%.
 
 - Watch/state untouched beyond the monitor's own writes.
+
+## 2026-12-30 — monitor run (15:00 ET): 1 item reviewed; nothing material to file
+
+Monitor reported 1 new item under query export-controls: 조선일보 "Google AI Code Leak Raises Alarms Over Model Weights" (Dec 30, 15:57 GMT). No feed failures this tick. **No tripwire:** the piece covers the Dec 24–25 Gemini 4 Hydrogen/Carbon code exfiltration already filed as CONFIRMED on the 2026-12-30 11:00 ET run (model-security/index.md entry + export-controls corroboration bullet; primary: SEC Form 8-K Item 1.05 + blog.google).
+
+- **NOT FILED (1):** the Chosun Ilbo piece (and its Seoul Economic Daily sibling) is secondary coverage of an incident already on file; no new primary fact. The one element with any news value — the Financial Times-reported FBI investigation — is REPORTED only: Google says it is "working with law enforcement," and the FBI declined to confirm or deny (FT via The Next Web / NPR coverage, both fetched). A source cited in the FT coverage says reconstructing either model from code alone would be "hard"; whether weights were stolen remains unacknowledged by Google. Logged here; not filed as a new incident record because the underlying event already has a complete CONFIRMED entry of its own.
+- **Indicator updates:** none. Row 13 was checked 2026-12-29 against this same disclosure (no open-weight model named as intrusion tool); nothing in this tick changes it. Scenario reading unchanged: A ~45–50%, B >50% (~55%), C under 10%.
+- Watch/state untouched beyond the monitor's own writes.
