@@ -529,6 +529,40 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
   Sources: indiatoday.in (12/10/2026); gadgets360 summary of Microsoft AI
   safety plan. Nuance noted, not over-interpreted.
 
+## Announced hearing — Feb 9, 2027, House Energy & Commerce AI safety (new 2026-12-30)
+
+- **CONFIRMED as reported** (incoming Chair Frank Pallone's Dec 29 announcement
+  statement quoted verbatim by CNBC, NYT/Kang, Reuters wire via Inforum/CapJournal,
+  Hindustan Times and IBTimes UK; the committee's own press release not fetched).
+  Incoming House Energy & Commerce Committee chair **Frank Pallone (D-NJ)**
+  announced Tuesday Dec 29, 2026 that the committee will hold an AI safety hearing
+  on **February 9, 2027** — "On February 9, the Energy and Commerce Committee will
+  hear directly from the leaders of America's frontier AI companies. Congress has a
+  responsibility to establish governing rules for AI" — the first major AI hearing
+  of the Democratic-led 120th Congress.
+- **CEOs agreed to testify:** Dario Amodei (Anthropic), Sundar Pichai (Alphabet/Google),
+  Mark Zuckerberg (Meta), Sam Altman (OpenAI), Elon Musk (SpaceX). Pallone: "The
+  American people want Congress to establish rules of the road for AI, and we are
+  ready to deliver strong, enforceable guardrails." Committee leaders pledged to pass
+  AI safety legislation in 2027.
+- **Open-weight relevance:** companies publicly split on sharing model tech — many
+  developers favor cheaper open-weight models while Anthropic and OpenAI closely
+  guard their most advanced systems (IBTimes UK; Boston Globe notes big-tech groups
+  also split over promoting open weights). Separately, Reps. Lori Trahan (D-MA) and
+  Jay Obernolte (R-CA) have introduced a bill requiring annual independent compliance
+  audits of large developers of advanced AI models. Kill-switch bills remain pending
+  (H.R. 9917 filed; see tracker above).
+- **Second hearing track:** Sen. Bernie Sanders' Dec 29 letter invited the same five
+  CEOs plus Microsoft CEO Satya Nadella to a Senate HELP Committee hearing; no date
+  set (CNBC/IBTimes UK).
+- Unknowns at filing: official E&C announcement, agenda, time/room not located; no
+  subcommittee named → full-committee session assumed. Follow-up gap added below.
+
+Sources: https://www.ibtimes.co.uk/tech-chiefs-testify-us-house-ai-safety-1841777 ;
+https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html ;
+https://www.bostonglobe.com/2026/12/29/business/congress-ai-safety-musk-altman-zuckerberg ;
+https://hindustantimes.com/world-news/us-news/us-congress-to-question-elon-musk-sam-altman-dario-amodei-sundar-pichai-and-mark-zuckerberg-as-democrats-seek-tougher-ai-rules-101798581527906.html
+
 ## Follow-up gaps (next sweep)
 
 1. ~~H.R. 11301 official text~~ — RESOLVED 12/11/2026: introduced text
@@ -579,3 +613,7 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
    assertions — pin to primary sources if they ever matter to a filing.
    Source: https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/ ;
    https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech
+9. **Official E&C committee announcement for the Feb 9, 2027 AI safety hearing** —
+   press release text, agenda, hearing time/room, and whether a subcommittee is
+   named (new 2026-12-30; see announced-hearing section above). Also: bill numbers
+   for the Trahan–Obernolte annual-compliance-audit bill.

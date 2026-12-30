@@ -316,6 +316,44 @@ consensus, compute-access restrictions, export of training infrastructure.
   techUK: https://www.techuk.org/insights/policy-views/hope-for-britain-trusted-ai-and-the-ten-year-plan ;
   Observer column: https://observer.co.uk/news/business/article/new-mistral-models-boost-hopes-of-greater-european-ai-sovereignty
 
+### India — MeitY authorizes indigenous open-weight models on government networks; bars confidential data from unapproved foreign platforms (Lok Sabha answer, 2026-12-30) — CONFIRMED (primary: MeitY written reply by Minister of State Jitin Prasada, quoted verbatim by ANI; corroborated ET/Hindu Business Line/Livemint)
+
+- **CONFIRMED (primary: MeitY's written reply to the Lok Sabha on Dec 30, 2026 by
+  Minister of State for Electronics and Information Technology Jitin Prasada, quoted
+  verbatim by ANI; corroborated by The Economic Times, Hindu Business Line and Livemint
+  on the same day).** Two state actions in one answer:
+  1. **Indigenous open-weight deployment authorized:** "Indigenous models developed
+     under the IndiaAI Mission can be deployed within secure Government networks for
+     drafting, summarization and translation of official documents. These open weight
+     models are available on AIKosh platform and can be downloaded by Government
+     departments for hosting on Government-owned infrastructure to keep official data
+     within the secure network." Six Indian developers identified as suitable for
+     processing official documents: **Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ
+     and Gnani AI**. IndiaAI Mission approved March 2024, Rs 10,371 crore (~US$1.2B)
+     over five years. Sansad Bhashini (MeitY × Lok Sabha Secretariat) separately testing
+     real-time speech-to-text/speech-to-speech translation of parliamentary proceedings.
+  2. **Foreign-platform bar:** "Confidential or sensitive Government information is not
+     to be uploaded to unapproved external platforms" — the Ministry flagged data-security
+     and privacy risks (storage, processing, exposure outside government control) of
+     foreign-hosted AI models and stated officials using AI tools are bound by the
+     **Official Secrets Act, 1923**.
+- **Relevance:** a state-level authorization — not industry advocacy — of open weights
+  as sovereign infrastructure in a democracy. Extends the 12/12 India entry (Poonen
+  industry push; Sarvam/BharatGen/Fractal/Gnani.ai ecosystem snapshot): the named
+  developer list now includes two of that entry's ecosystem names plus four new ones
+  (Soket AI, Chariot, ZenteiQ not previously tracked). The pairing — permit indigenous
+  open weights, bar foreign platforms for sensitive data — is an adoption-and-restriction
+  posture similar to the Türkiye BILGE framing (public institutions processing sensitive
+  information on domestic systems), but with a statutory hook (Official Secrets Act) and
+  a named-platform approval list rather than a blanket ban. Demand-side government signal;
+  joins BharatGen Param 2, The Hindu enterprise-adoption entry, AFS×Reflection (US
+  federal) and Türkiye BILGE on the sovereign-supply ledger. **No indicator moved:**
+  indicator 10 is a US-routing proxy and row 4 names the PRC gate; this is Indian state
+  action. Not a tripwire (no model attribution).
+- Sources: https://aninews.in/news/business/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity20261230150918 (ANI, primary text quoted);
+  secondary/corroboration: https://economictimes.indiatimes.com/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/articleshow/137165988.cms ;
+  https://thehindubusinessline.com/info-tech/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/article71872245.ece
+
 ## Tracker
 
 | Item | Date | Detail | Source |
@@ -331,3 +369,4 @@ consensus, compute-access restrictions, export of training infrastructure.
 | BharatGen Param 2 Embedding 1B open-weight release | 2026-12-16 | IIT Bombay-led BharatGen; 1.42B embedding model, English + 22 scheduled Indian languages; Apache 2.0 weights on HF (first fully permissive BharatGen release vs non-commercial Param2-17B-Thinking); vendor-reported #1 of 235 on MTEB(Indic v1), 688 docs/sec on one H100 | bharatgen.com (above) |
 | Indian enterprise open-weight adoption (The Hindu) | 2026-12-18 | Hybrid routing trend: routine workloads to open-weight models; Coforge cites fintech client shifting >90% of requests off a $3M/mo frontier bill, ~70% TCO cut (corporate claim); Wipro/SAIGroup quotes; surveys: 39-70% open-source adoption | thehindu.com (above) |
 | UK "Hope for Britain" ten-year plan | 2026-12-17 | CP 1734; "Trusted AI" sovereign-capability plan; admits no fallback if foreign model access lost; explores "each and every option" for control of models underpinning critical national functions; 0 open-weight mentions in plan text (open-weight fallback is techUK/Observer framing, not policy) | gov.uk (above) |
+| India — MeitY authorizes indigenous open weights on government networks | 2026-12-30 | Lok Sabha written reply (Prasada): IndiaAI Mission open-weight models downloadable from AIKosh and deployable on secure government networks; six named developers (Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ, Gnani AI); confidential data barred from unapproved foreign platforms under the Official Secrets Act | aninews.in (above) |
