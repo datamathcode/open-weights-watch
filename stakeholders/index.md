@@ -15,6 +15,7 @@ battle. Each entry: role, documented position, evidence URL.
 | Amazon FMR | Amazon | Open | Ergo open-weights release, Dec 1 2026 | aboutamazon.com |
 | Moonshot AI | Kimi | Open | K3.1 Pro open weights; gradual cyber diffusion | kimi.ai |
 | MiniMax | MiniMax | Open | M4 announced 12/3 (2.74T MoE, weights pending); open-source lead Ryan Lee opposes TRACE KYC, shared torrents 12/11 | github.com/MiniMax-AI/MiniMax-M4; scmp.com |
+| Tencent | PRC conglomerate | Open | Joi C1-Avatar Turbo open weights dropped quietly 12/22 (arXiv:2612.35768); MiniMax H3 Community License excludes EU/UK/Korea/USA — geographic gate; full entry in stakeholders/open-weights-side.md + platform-distribution/index.md | huggingface.co/tencent/Joi-C1-Avatar; github.com/Tencent/Joi-C1-Avatar |
 | TÜBİTAK BİLGEM / Türkiye | Sovereign producer | BILGE open-weight family launched 12/11 (1B/9B from scratch + 27B translation) | aa.com.tr |
 | Alibaba Qwen | Qwen | Open | Qwen3.8-Flash-Next open; community-first | github.com/QwenLM |
 | Zhipu / Z.ai | GLM | Open | GLM-5.3-Flash day-one weights | z.ai |
