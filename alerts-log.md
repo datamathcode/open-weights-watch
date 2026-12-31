@@ -2,6 +2,32 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-31 — Congress.gov API v3 access established; two filed entries updated (manual; not a monitor run)
+
+LOC's api.congress.gov v3 API verified working with David's keys (1Password
+`api.congress.gov-api-key` and the older `congressdotgov-api-key` — both return 200
+against v3; only the api.data.gov gateway is unauthorized, and it is not needed).
+Key gotchas recorded in skill us-federal-legislation-lookup: Senate billType is
+`s` (not `sr` — wrong values look like 404 missing data); auth via X-API-Key header;
+response shapes differ for single bills vs lists. Issues-board review found no known
+failure matching our symptoms; notable open items to route around: #505 intermittent
+latency, #481 cosponsors 500s.
+
+**Entries updated (federal-legislation/index.md):**
+
+1. **S. 5051 titling discrepancy RESOLVED** via the /titles endpoint: official short
+   title is "AI AGENT Act of 2026"; the longer form "Artificial Intelligence Access,
+   Gatekeeper Exchange, and Nondiscriminatory Transfer Act of 2026" is a second
+   short-title entry for the same bill — primary vs. alternate naming, not conflicting
+   legislation. Follow-up gap (b) closed; tooling note added as gap (d).
+2. **S. 3062 GUARD Act status:** latest action 2026-05-11 "Placed on Senate Legislative
+   Calendar under General Orders. Calendar No. 406." — on the floor calendar, no
+   movement since introduction; summaries endpoint still empty (congress.gov "summary
+   in progress" is consistent). S. 5061 status independently confirmed via API: read
+   twice and referred to Commerce, Science, and Transportation (2026-07-21).
+
+No indicator moves. Scenario reading unchanged (A ~45–50%, B >50%, C <10%). No tripwire.
+
 ## 2026-12-30 — Manual scope expansion (lobbying-disclosure reconciliation; not a monitor run)
 
 Not triggered by the feed. Owner approved applying a selectively widened scope

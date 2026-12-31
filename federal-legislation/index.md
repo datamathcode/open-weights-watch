@@ -594,9 +594,9 @@ section below instead.
 
 | Bill | Short title | Sponsor / status | Open-weights effect |
 |---|---|---|---|
-| S. 3062 | GUARD Act | Hawley (R-MO); introduced 10/28/2025; summary "in progress" — provision confirmed from bill text snippet | **Requires publicly available AI chatbots to disclose that they are not a human and are not a licensed professional** (e.g. doctor) — a disclosure mandate that reaches open-weight deployments, where anyone can stand up a chatbot from published weights. Strong deployment-side relevance; no export or distribution restriction in the confirmed text. https://www.congress.gov/bill/119th-congress/senate-bill/3062 |
-| S. 5051 | AI AGENT Act of 2026 | Warner (D-VA); introduced 7/21/2026; summary "in progress" | Agent-governance bill from the same sponsor/date cluster as S. 5061. **Titling discrepancy open:** congress.gov page (fetched) shows "AI AGENT Act of 2026"; govinfo BILLS-119 package and mirrors also list the longer form "Artificial Intelligence Access, Gatekeeper Exchange, and Nondiscriminatory Transfer Act of 2026" — unresolved; resolve against bill text at next sweep. https://www.congress.gov/bill/119th-congress/senate-bill/5051 |
-| S. 5061 | Secure A.I. Development Act of 2026 | Warner (D-VA); introduced 7/21/2026; read twice and referred to Commerce, Science, and Transportation | AI development controls — the bill class most likely to impose pre-release or capability-based duties on developers; open-weight treatment not yet established from text. https://www.congress.gov/bill/119th-congress/senate-bill/5061 ; status via https://govrelations.ai/bills/119/s-5061 |
+| S. 3062 | GUARD Act | Hawley (R-MO); introduced 10/28/2025; summary "in progress" — provision confirmed from bill text snippet | **Requires publicly available AI chatbots to disclose that they are not a human and are not a licensed professional** (e.g. doctor) — a disclosure mandate that reaches open-weight deployments, where anyone can stand up a chatbot from published weights. Strong deployment-side relevance; no export or distribution restriction in the confirmed text. **Status via api.congress.gov v3 (2026-12-31):** latest action 2026-05-11 — "Placed on Senate Legislative Calendar under General Orders. Calendar No. 406"; no movement since, summaries endpoint still empty (congress.gov "summary in progress" consistent). https://www.congress.gov/bill/119th-congress/senate-bill/3062 |
+| S. 5051 | AI AGENT Act of 2026 | Warner (D-VA); introduced 7/21/2026; summary "in progress" | Agent-governance bill from the same sponsor/date cluster as S. 5061. **Titling discrepancy RESOLVED 2026-12-31 via api.congress.gov v3 /titles:** official short title is "AI AGENT Act of 2026"; the longer form "Artificial Intelligence Access, Gatekeeper Exchange, and Nondiscriminatory Transfer Act of 2026" is a second short-title entry for the same bill — primary vs. alternate naming, not conflicting legislation. https://www.congress.gov/bill/119th-congress/senate-bill/5051 |
+| S. 5061 | Secure A.I. Development Act of 2026 | Warner (D-VA); introduced 7/21/2026; **status confirmed via api.congress.gov v3 2026-12-31:** read twice and referred to Commerce, Science, and Transportation | AI development controls — the bill class most likely to impose pre-release or capability-based duties on developers; open-weight treatment not yet established from text. https://www.congress.gov/bill/119th-congress/senate-bill/5061 ; status via https://govrelations.ai/bills/119/s-5061 |
 
 ### Filed — conditional (chip-flow relevance)
 
@@ -630,9 +630,8 @@ section below instead.
   graphic: x.com/kevinnbass (claim source; not independently pulled).
 - **Follow-up gaps added:** (a) monitor for introduction of an H.R./S. bearing
   this title in early 2027 — if introduced, file a full text analysis against
-  the open-weight derivation vectors already mapped for TRACE/SAFE AI; (b)
-  resolve the S. 5051 titling discrepancy above; (c) reconcile H.R. 3447 /
-  S. 1705 Chip Security text with the S. 6088 package provisions filed earlier.
+  the open-weight derivation vectors already mapped for TRACE/SAFE AI; (b) ~~resolve the S. 5051 titling discrepancy~~ — RESOLVED 2026-12-31 via API v3 /titles endpoint (primary "AI AGENT Act of 2026" + alternate long title on the same bill); (c) reconcile H.R. 3447 /
+  S. 1705 Chip Security text with the S. 6088 package provisions filed earlier; (d) tooling note — api.congress.gov v3 access established 2026-12-31 (both 1Password keys work; Senate billType is `s`, not `sr`; full recipe in skill us-federal-legislation-lookup).
 
 ## Follow-up gaps (next sweep)
 
