@@ -204,6 +204,7 @@ command-line tool, or application programming interface."
   documents, EIN, beneficial-owner identity verification.
 - Every transfer logged: date, time, IP address, model identity
   (Sec. 2(f)(13)).
+- **No university/research exemption — reconfirmed 2026-12-30** against the congress.gov full text fetched this run (a CASRAI aggregation's claim CONFIRMED): Sec. 2(a) requires registration data from every downloader and uploader; no academic, research or university carve-out appears anywhere in the bill; a researcher downloading a covered model for a university project must still name the institution as "affiliation" (Sec. 2(f)(1)).
 
 ### Privacy protections (Sec. 2(b)) — real but narrow
 
