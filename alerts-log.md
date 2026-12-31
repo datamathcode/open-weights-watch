@@ -2,6 +2,48 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-30 — Manual scope expansion (lobbying-disclosure reconciliation; not a monitor run)
+
+Not triggered by the feed. Owner approved applying a selectively widened scope
+after the bill set from Kevin Bass's (@kevinnbass, x.com/kevinnbass) graphic on
+Anthropic's Q3 2026 LDA disclosure ("Anthropic is lobbying on a bill you can't
+look up") was reconciled against congress.gov. **Bass himself is not tracked in
+this repo** (owner declined adding him 2026-12-30); his numbers were used as
+leads only, and every filed item carries its own congress.gov or LDA source.
+
+**Filed — federal-legislation/index.md, new section "Scope expansion — Anthropic Q3 2026 lobbying disclosures":**
+
+1. **S. 3062 GUARD Act (Hawley R-MO)** — STRONG. Public AI chatbots must disclose
+   they are not human and not a licensed professional; reaches open-weight
+   deployments. congress.gov bill page fetched.
+2. **S. 5051 AI AGENT Act of 2026 (Warner D-VA)** — agent governance; titling
+   discrepancy logged (congress.gov short title vs. longer govinfo form).
+3. **S. 5061 Secure A.I. Development Act of 2026 (Warner D-VA)** — AI development
+   controls; read twice, referred to Commerce.
+4. **S. 1705 Chip Security Act** + **H.R. 8170 / S. 4281 MATCH Act** — CONDITIONAL
+   (chip-flow relevance). Cross-linked to scenario-indicators row 6 watch note;
+   House companion H.R. 3447 for S. 1705 added as follow-up gap.
+5. **"Artificial Intelligence National Security Safeguards Act" (unnumbered)** —
+   filed in claim-verification/index.md tracker as PARTIALLY SUPPORTED / UNVERIFIED
+   RUMOR lead with a draft signal: confirmed as a real lobbying target in Anthropic's
+   own LDA filings, but no congress.gov bill page located; absence rests on search,
+   not exhaustive enumeration. Interpretation: privately drafted vehicle, likely
+   aimed at the 120th Congress. Follow-up gaps added (introduction watch in early
+   2027; S. 5051 titling; H.R. 3447/S. 1705 text reconciliation).
+
+**Identified but NOT filed (8):** H.R. 5360 AWARE Act, H.R. 7688 DPA Modernization
+Act, H.R. 9340 / S. 5028 Ratepayer Protection Act (weak for open weights);
+S. 1748 Kids Online Safety Act, S. 3741 Biosecurity Modernization and Innovation
+Act (consumer/bio safety, not weights); S. 4784 FY2027 NDAA (Senate), S. 5105
+Collaboration on Adversarial Threats and Security Risks Act (moderate relevance,
+outside approved shortlist — left to organic monitor pickup). **Already on file:**
+H.R. 6875 AI OVERWATCH, H.R. 9925 FRONTIER, S. 5252 BLADE; H.R. 8800 only
+incidental.
+
+**Indicator updates:** row 6 (chip flow) watch note appended — no move. Rows
+1–16 otherwise unchanged. Scenario reading unchanged (A ~45–50%, B >50%, C <10%).
+No tripwire: this was a documentation/expansion run, not a feed event.
+
 ## 2026-12-28 — 11:00 ET (monitor run; 3 items reviewed, 2 material)
 
 Monitor reported 3 new items across open-weights / kill-switch queries. No feed failures recorded this tick. **No tripwire:** no item names a specific open-weight model as the tool in an intrusion campaign.

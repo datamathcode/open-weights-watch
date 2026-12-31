@@ -564,6 +564,76 @@ https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerber
 https://www.bostonglobe.com/2026/12/29/business/congress-ai-safety-musk-altman-zuckerberg ;
 https://hindustantimes.com/world-news/us-news/us-congress-to-question-elon-musk-sam-altman-dario-amodei-sundar-pichai-and-mark-zuckerberg-as-democrats-seek-tougher-ai-rules-101798581527906.html
 
+## Scope expansion — Anthropic Q3 2026 lobbying disclosures (added 2026-12-30)
+
+**Source:** Anthropic's LDA disclosure for July–September 2026, as analyzed by
+researcher Kevin Bass (@kevinnbass) in a graphic circulated December 2026:
+*"Anthropic is lobbying on a bill you can't look up."* Bass is not tracked in
+this repo (owner declined); his numbers were used only as leads, and every item
+below was reconciled against congress.gov directly. The graphic lists 18 numbered
+bills plus amendments across three issue pages (CPI/SCI/DEF), plus one act with
+no bill number at all.
+
+**Reconciliation result:** 4 of the numbered bills were already on file
+(H.R. 6875 AI OVERWATCH, H.R. 9925 FRONTIER, S. 5252 BLADE — in the tracker
+above; H.R. 8800 only incidentally). **Seven items are newly filed** per an
+owner-approved scope expansion on 2026-12-30: six numbered bills (four strong
+open-weight-relevant additions plus three chip-flow additions filed conditionally)
+plus the unnumbered draft act below. **Eight other numbers were identified but
+not filed** (dispositions logged in the alerts log): H.R. 5360 AWARE Act,
+H.R. 7688 DPA Modernization Act, and H.R. 9340 / S. 5028 Ratepayer Protection
+Act — weak for open weights; S. 1748 Kids Online Safety Act and S. 3741
+Biosecurity Modernization and Innovation Act — consumer/bio safety, not weights;
+S. 4784 FY2027 NDAA (Senate) and S. 5105 Collaboration on Adversarial Threats
+and Security Risks Act — moderate relevance but outside the approved shortlist;
+left to organic pickup by the monitor queries (NDAA / export-controls / kill-
+switch). The S.Amdt. 6561-to-S. 4784 reference is captured in the draft-act
+section below instead.
+
+### Filed — strong relevance
+
+| Bill | Short title | Sponsor / status | Open-weights effect |
+|---|---|---|---|
+| S. 3062 | GUARD Act | Hawley (R-MO); introduced 10/28/2025; summary "in progress" — provision confirmed from bill text snippet | **Requires publicly available AI chatbots to disclose that they are not a human and are not a licensed professional** (e.g. doctor) — a disclosure mandate that reaches open-weight deployments, where anyone can stand up a chatbot from published weights. Strong deployment-side relevance; no export or distribution restriction in the confirmed text. https://www.congress.gov/bill/119th-congress/senate-bill/3062 |
+| S. 5051 | AI AGENT Act of 2026 | Warner (D-VA); introduced 7/21/2026; summary "in progress" | Agent-governance bill from the same sponsor/date cluster as S. 5061. **Titling discrepancy open:** congress.gov page (fetched) shows "AI AGENT Act of 2026"; govinfo BILLS-119 package and mirrors also list the longer form "Artificial Intelligence Access, Gatekeeper Exchange, and Nondiscriminatory Transfer Act of 2026" — unresolved; resolve against bill text at next sweep. https://www.congress.gov/bill/119th-congress/senate-bill/5051 |
+| S. 5061 | Secure A.I. Development Act of 2026 | Warner (D-VA); introduced 7/21/2026; read twice and referred to Commerce, Science, and Transportation | AI development controls — the bill class most likely to impose pre-release or capability-based duties on developers; open-weight treatment not yet established from text. https://www.congress.gov/bill/119th-congress/senate-bill/5061 ; status via https://govrelations.ai/bills/119/s-5061 |
+
+### Filed — conditional (chip-flow relevance)
+
+| Bill | Short title | Sponsor / status | Open-weights effect |
+|---|---|---|---|
+| S. 1705 | Chip Security Act | Referred; issue-tagged with "semiconductor trade policy and artificial intelligence" | Component of the chip-export-control package that passed the Senate 12/20 (see scenario-indicators row 6). **House companion H.R. 3447 also named in OpenSecrets' bill profile — follow-up gap added for text reconciliation.** https://www.congress.gov/bill/119th-congress/senate-bill/1705 |
+| H.R. 8170 / S. 4281 | MATCH Act (Multilateral Alignment of Technology Controls on Hardware) | House + Senate versions; S. 4281 referred | Multilateral hardware export controls — the "MATCH versions" referenced in the 12/20 Senate package filing above. von der Leyen's EU opposition to MATCH implementation (noted in indicator row 6) applies here. Export-adjacent, weights-adjacent via chip supply for training. https://www.congress.gov/bill/119th-congress/senate-bill/4281 ; https://www.congress.gov/bill/119th-congress/house-bill/8170/text |
+
+### The unnumbered act — "Artificial Intelligence National Security Safeguards Act"
+
+- **Filed as UNVERIFIED RUMOR (lead only), with a draft signal.** No congress.gov
+  bill page exists under that name in the 119th Congress: targeted web search on
+  2026-12-30 returned zero bill-page hits, and deep-URL probes were Cloudflare-
+  gated — so the absence finding rests on search results plus LDA/OpenSecrets/
+  GovRelations mirrors, which list the act **only in filing context** (issue tag
+  "provisions related to Artificial Intelligence", including an S.Amdt. 6561 to
+  S. 4784 reference), never as introduced legislation.
+- The act **is real as a lobbying target**: Anthropic's own Q3 LDA disclosure
+  lists it verbatim ("Artificial Intelligence National Security Safeguards Act;
+  provisions related to Artificial Intelligence"), and the Bass graphic's method
+  (17,660 bill titles read + every 2026 report searched) is consistent with what
+  the mirrors show. Bass himself hedges: "It may be a draft. Lobbying on drafts
+  is legal."
+- **Interpretation:** lobbying a bill that cannot be looked up = a privately
+  drafted legislative vehicle, most plausibly aimed at the 120th Congress. That
+  is itself an open-weights signal: a safeguards act drafted in private by
+  frontier-lab-affiliated lobbying sits upstream of any public TRACE/SAFE AI
+  debate. Sources: https://lda.senate.gov/api/v1/filings?filing_year=2026 ;
+  https://www.opensecrets.org/federal-lobbying/bills/s1705?bill_id=s1705-119 ;
+  https://frontiernow.dev/en/news/openai-anthropic-nvidia-q3-lobbying-records ;
+  graphic: x.com/kevinnbass (claim source; not independently pulled).
+- **Follow-up gaps added:** (a) monitor for introduction of an H.R./S. bearing
+  this title in early 2027 — if introduced, file a full text analysis against
+  the open-weight derivation vectors already mapped for TRACE/SAFE AI; (b)
+  resolve the S. 5051 titling discrepancy above; (c) reconcile H.R. 3447 /
+  S. 1705 Chip Security text with the S. 6088 package provisions filed earlier.
+
 ## Follow-up gaps (next sweep)
 
 1. ~~H.R. 11301 official text~~ — RESOLVED 12/11/2026: introduced text
