@@ -15,6 +15,15 @@ Your job: verify, file, commit, and alert. Workdir is the repo checkout.
    federalregister.gov rule, agency or company press release). Classify:
    `federal-bill`, `state-bill`, `export-control`, `platform-action`,
    `enforcement`, `market/financial`, `capability`, `other`.
+
+   **Federal bills — use the API first.** Run `python3 watch/bill_api.py "S 3062"`
+   (or `"H.R.9925"`, add `--titles` / `--summaries`) in the workdir. It reads the
+   current status, latest action, cosponsor count, and short titles straight from
+   api.congress.gov v3 — more reliable than scraping congress.gov, which is
+   Cloudflare-gated for scripts. The key comes from 1Password or
+   `CONGRESS_API_KEY`; never print it. Fall back to the congress.gov bill page only
+   if the helper errors twice. Record what the API returns verbatim; where the API
+   and a news source disagree, the API wins and note the discrepancy.
 4. **File it.** Update the matching folder file:
    - Federal bills → `federal-legislation/index.md` (one entry per bill, with
      number, sponsor, status, what it restricts: open weights generally vs
