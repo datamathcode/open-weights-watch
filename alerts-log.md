@@ -4312,3 +4312,20 @@ Monitor reported 2 new items (open-weights ×2). No feed failures this tick. **N
 2. **Tom's Hardware "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models"** (member-exclusive opinion column; published Jan 1, 2027) — commentary that frames three already-reported Tom's Hardware Anthropic stories (the Umber Finch desktop component; an engineer's "Claude should be allowed to kill real people" comment; the desktop app sending plaintext chat titles to third-party tracker Sift) as pushing users toward locally run / open-weight AI. **No new policy action** (no bill, export control, agency rule or platform restriction on open weights); **no incident attribution to any model**; the referenced stories are closed-lab (Anthropic) product-privacy incidents already reported by the outlet itself, not open-weight distribution actions. The "open weights vs cloud models in 2027" framing is analyst opinion with no named-stakeholder statement or new data point — no primary fact to file, and not filed as a stakeholder entry (commentary, not an actor's move).
 
 **Indicator updates:** row 13 checked 2027-01-01 (later run) — no new named-model incident attribution; #13 remains TRIGGERED from the Dec 12 Unit 42 BUGSTER/DeepSeek V4 attribution. No other indicator touched by either item. Scenario reading unchanged: A ~45–50%, B >50% (~55%), C <10%. Watch/state untouched beyond the monitor's own writes.
+
+
+## 2027-01-01 — monitor run (11:00 ET): FAILED — provider stalls under GPU contention; 3 monitor items dropped from the feed (manual title-level check: none material)
+
+The 11:00 ET run failed at 12:06:45 ET without writing anything to the repo (no file edits, no commit, no push). It made 4 model calls in 1 h 06 m: read watch/prompt.md, two terminal commands, and a web_extract of dukagjini.com that returned an error. With three other Unsloth02 cron jobs still running, each call took 442–693 s (vs 4.5 min for the whole 07:00 solo run). After the 4th call the next response stalled: six consecutive stream-stale kills at the 240–300 s threshold (16:46–17:06 UTC) and the client aborted with "Provider has been unresponsive (no response received) for 6 consecutive stale attempts".
+
+The 11:00 monitor tick had already emitted 3 candidate items and marked them seen in watch/state/seen.json. Because fetch_news.py prints only unseen items, the 15:00 run (2 items) did not carry them and they will not appear in a later tick.
+
+**Dropped items — manual title-level check only (no primary-source fetch), logged so the record is complete:**
+
+1. **Dukagjini "River AI says four-person team built open-weights model in about 60 days"** (dukagjini.com, Jan 1, 2027) — restatement of the Dec 31 River-1-Base release already CONFIRMED/filed (river.ai announcement on file). Duplicate → not filed.
+2. **Times of India "Washington once treated encryption software as a weapon, prompting Phil Zimmermann to print PGP in a book, and now a new AI bill is reviving the debate over digital freedom"** — TRACE Act commentary/explainer using the 1995 PGP export-control case; no new bill action, already-tracked legislation → not filed.
+3. **Guardian "UK accuses Russia of launching major cyber-attack on energy sector"** (Dec 14, 2026) — FSB Centre 16 attribution; names no open-weight model → no tripwire, out of open-weights scope → not filed.
+
+**Indicator updates:** none. Row 13 remains TRIGGERED from the Dec 12 Unit 42 BUGSTER/DeepSeek V4 attribution; no named-model attribution in the dropped items. Scenario reading unchanged: A ~45–50%, B >50% (~55%), C <10%.
+
+**Cause / follow-up:** four dmclabs-pinned (Unsloth02) cron jobs ran concurrently on 2027-01-01. Schedules were staggered after this failure (night slots; approved telegram apr_2fe532058c9c0eee).
