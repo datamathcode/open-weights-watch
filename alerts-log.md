@@ -2,6 +2,48 @@
 
 Append-only log of what the watch found and changed. Newest entries first.
 
+## 2026-12-31 — Monitor run (late, ~7:00 PM ET): 6 new items reviewed; 1 filed; River-1 + Ling are duplicate re-reports; CNN/Fortune stale; no indicator moves; no tripwire
+
+Monitor diff: six Google News RSS items. Triage against prior runs' records —
+River-1 Base and the inclusionAI Ling-3.3-flash / Agent-Venus releases were already
+CONFIRMED and filed (today's 3:00 PM ET run; Dec 28 runs) with primary sources on file.
+
+**Filed — platform-distribution/index.md, new entry:**
+
+1. **Cloudflare TEPD disaggregation (blog Dec 23, 2026) — CONFIRMED (primary source:
+   blog.cloudflare.com/tepd-disaggregation, fetched).** Workers AI "hosts serverless endpoints for
+   frontier open-weight LLMs" (GLM 5.3, Inkling 2 Small, Gemma 4 26B, DeepSeek-V4.1-Flash-1214 named;
+   multimodal section also names GLM 5.4). Tokenize + encode stages split into independently scalable
+   services (Rust load balancer; CPU tokenizer via vLLM `launch render`; four single-GPU encoder
+   replicas). Production, DeepSeek-V4.1-Flash-1214 baseline: p95 TTFT −51.9%, prompt tokens/sec
+   +24.2%; L1 cache hits 34%→51%, Mooncake L3 reuse 76%→86%. Upstreaming to vLLM and SGLang-team
+   collaboration; applying TEPD to the whole catalog. Signal: a major US cloud serves frontier open
+   weights serverlessly while returning the architecture to OSS inference engines — positive for
+   Scenario A, no restriction signal.
+
+**Updated — scenario-indicators/index.md:** row 5 watch note (Reason commentary on Nemotron 4 Super +
+120th Congress legislative risk; both referenced vehicles — Jacobs SAFE AI Act draft and House Democrats'
+AI Bill of Rights resolution — already on file, no new bill information; the "outperformed Fable 5.2"
+claim labeled **UNVERIFIED RUMOR**); row 13 checked no movement.
+
+**Not filed (4), reasons:**
+
+2. **Tbreak UAE River-1-Base article** — duplicate re-report of the Dec 31 River-1 Base release,
+   already CONFIRMED and filed in today's 3:00 PM ET run (river.ai blog + HF API metadata on file). No new facts.
+3. **Technology Org Ling-3.3-flash article** — duplicate re-report of inclusionAI's Dec 24 MIT release,
+   already CONFIRMED with HF cards fetched; logged in platform-distribution/ and row 4 watch notes. No new facts.
+4. **CNN "Your AI therapist might be illegal soon" (Aug 27, 2025)** — stale RSS pickup, ~4.5 months old.
+   The state laws it describes were already in force (Illinois WOPR Act signed Aug 1, 2025; Nevada AB 406
+   June 2025; Utah HB 452 March 2025). Out of open-weights scope — regulates therapeutic services and
+   advertising, not model distribution. No new action in the watch window.
+5. **Fortune "At Singapore launch, Anthropic defends its oversight" (Oct 15, 2026)** — vendor-stance
+   commentary on closed-model ("dual use") oversight at an office-launch event; no open-weight action;
+   stale pickup mis-tagged under the state-bills query.
+
+No indicator movement beyond the row notes above. Scenario reading unchanged (A ~45–50%, B >50%, C <10%).
+No tripwire: none of the six items names a specific open-weight model as an intrusion tool; the Nemotron
+4 Super claim is a Tier-1 capability rumor, not an attribution.
+
 ## 2026-12-31 — Congress.gov API v3 access established; two filed entries updated (manual; not a monitor run)
 
 LOC's api.congress.gov v3 API verified working with David's keys (1Password

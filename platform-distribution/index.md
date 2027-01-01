@@ -290,6 +290,26 @@ takedowns, geo-blocking, KYC pilots, legal pressure, compliance programs.
   https://huggingface.co/Cloudflare/clef-2 ;
   https://blog.cloudflare.com/clef-decision-models (Clef/Clef-flash launch, Oct 2026)
 
+### Cloudflare Workers AI TEPD disaggregation: serverless frontier open-weight serving + OSS upstream (filed 2026-12-31; blog published Dec 23, 2026)
+
+- **CONFIRMED (primary: blog.cloudflare.com/tepd-disaggregation, fetched this run; authors
+  Kaushik Chatterjee + Kevin Flansburg).** Cloudflare states Workers AI "hosts serverless endpoints
+  for frontier open-weight large language models" — naming **GLM 5.3, Inkling 2 Small, Gemma 4 26B
+  and DeepSeek-V4.1-Flash-1214**, among others (the multimodal section also names GLM 5.4). The
+  architecture decouples tokenize + encode stages from prefill/decode: a custom Rust load balancer
+  orchestrates all four stages; the tokenizer service runs vLLM's `launch render` on CPU only (no
+  weights loaded); just four single-GPU encoder replicas support the whole production deployment.
+  Production results on a DeepSeek-V4.1-Flash-1214 baseline: **p95 TTFT down 51.9%, +24.2% prompt
+  tokens/sec**; cache-aware-routing L1 hit rate 34%→51%, Mooncake L3 reuse 76%→86%.
+- **Ecosystem direction:** the architecture goes to "all models on our service"; upstream patches
+  are headed to vLLM (scheduling + Mooncake L3 cache loading) with SGLang-team collaboration for
+  TEPD support in that engine. Signal: a major US cloud serving frontier open weights serverlessly
+  while donating the serving architecture back to two dominant OSS inference engines — an
+  ecosystem/distribution signal consistent with the Clef entry above; no restriction action,
+  pushes Scenario A.
+- Sources: https://blog.cloudflare.com/tepd-disaggregation/ ;
+  https://developers.cloudflare.com/workers-ai/models/deepseek-v4.1-flash-1214/ (TEPD endpoint)
+
 ### Vercel AI Gateway Production Index 2026 — open-weight majority volume (filed 2026-12-13)
 
 - **CONFIRMED (primary: Vercel blog, "The State of Production AI in 2026,"
