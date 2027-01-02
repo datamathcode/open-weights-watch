@@ -98,12 +98,45 @@ enforcement, and authority-mapping analyses.
   https://labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2 ;
   https://scmp.com/tech/big-tech/article/3371247/chinas-proposed-ai-tech-export-bans-may-create-short-term-costs-long-term-gains-analysts
 
-### DHS DeepSeek exclusion order
+### DHS DeepSeek exclusion order — citation filled in (2027-01-01, CONFIRMED primary)
 
 - A Department of Homeland Security order excludes DeepSeek from federal
   civilian agency systems (referenced as the basis for the Garbarino–
-  Moolenaar report's recommendations). Order citation: TBD in federal sweep.
+  Moolenaar report's recommendations).
+- **Full citation (fetched 2027-01-01):** *Notice of Order Regarding Exclusion
+  and Removal of DeepSeek Products From Federal Civilian Executive Branch
+  Information Technology Systems and Procurements*, published in the Federal
+  Register **October 20, 2026** — **91 FR 66346**, Document No. 2026-21447,
+  Docket No. DHS-2026-0628 (filed Oct 19, 2026; signed by James H. Percival II,
+  DHS General Counsel). The order rests on **FASCSA** authority (Federal
+  Acquisition Supply Chain Security Act of 2018, 41 U.S.C. 1321-1328; 41 CFR
+  201-1), following a Federal Acquisition Security Council recommendation.
+- **Scope:** (1) exclusion of products and services developed by Hangzhou
+  DeepSeek Artificial Intelligence Co., Ltd, including affiliated entities
+  (48 CFR 2.101), from federal civilian agency procurements; (2) removal of all
+  DeepSeek and affiliate products — **and third-party products and services
+  "developed using" DeepSeek implementations** — from civilian agency IT. The
+  prohibition reaches federal contractors and subcontractors (FAR 52.204-28);
+  agencies may petition CISA for exceptions; the order is reviewed within one
+  year and annually thereafter.
+- **Underlying signed order:** *Exclusion and Removal Order #2026-01*, dated
+  **July 24, 2026**, posted on SAM.gov in mid-October 2026 (per CRS IF13336).
+- **Concurrent tri-agency action (CRS IF13336, "Removing PRC Artificial
+  Intelligence Models from Federal Agencies," October 27, 2026 — CONFIRMED):**
+  DoD issued a similar exclusion and removal order on **September 8, 2026**
+  (secondary "Department of War" designation under EO 14347; required by NDAA
+  FY2026 sec. 1532), and the DNI issued one concurrently with DHS — the first
+  time all three agencies acted in close succession, and the first exercise of
+  FASCSA exclusion authority by DHS. Rationale stated in the order: PRC legal
+  compulsion risk under the 2017 cybersecurity law, PII collection, input/output
+  transmission to U.S. adversaries, and insecure application configuration.
+- **Comment period expired December 21, 2026**; no DHS disposition located as
+  of 2027-01-01 (follow-up item for a federal sweep).
+- Context: earlier in the coverage cycle, Commerce, the Navy, DISA and NASA had
+  each restricted DeepSeek; New York and Virginia prohibited use on government
+  business (aggregator guides only — secondary; not re-filed as state facts).
 - Source: https://homeland.house.gov/2026/11/20/chairmen-garbarino-moolenaar-release-joint-investigative-report-urging-removal-of-prc-open-weight-models-from-federal-systems-high-risk-critical-infrastructure
+- Primary sources (this filing): https://www.federalregister.gov/documents/2026/10/20/2026-21447/notice-of-order-regarding-exclusion-and-removal-of-deepseek-products-from-federal-civilian-executive ; https://congress.gov/crs-product/IF13336 ; agency implementation example: https://energy.gov/management/pf-2027-01-notice-order-regarding-exclusion-and-removal-deepseek-products-and-services
 
 ### RESOLVED: BIS rescinded the model-weights controls (effective 2026-11-19)
 
@@ -597,7 +630,7 @@ Two confirmations from one monitor-surfaced SCMP analysis piece ("US chip bill t
 | Law Reform Institute authority map | LRI / Lawfare | 2026-08 | Published analysis | lawfaremedia.org (above) |
 | **Anthropic directive — VERIFIED**: Commerce license requirement for Claude Mythos 5/Fable 5 exports; models disabled worldwide | Commerce / Anthropic | 2026-06-12 | In force; legal basis contested (Harvard LR, CSIS) | anthropic.com/news/fable-mythos-access; bloomberg.com (Lutnick letter); lawfaremedia.org (above); securityboulevard.com deemed-export analysis 2026-08-07 (opinion) |
 | China draft controls, 40 techs | MOFCOM/MOST | 2026-10-16 | Draft | cnas.org (above) |
-| DeepSeek federal exclusion | DHS | July 2026 (public Oct 2026) | In force per report | homeland.house.gov (above) |
+| DeepSeek federal exclusion — FASCSA Order #2026-01 (signed July 24, 2026); FR notice published Oct 20, 2026 | DHS (+ DoD Sep 8, 2026; DNI concurrent) | signed July 2026; published Oct 20, 2026 | **In force — CONFIRMED** (91 FR 66346 / DHS-2026-0628; comments closed Dec 21, 2026, disposition not located) | federalregister.gov/documents/2026/10/20/2026-21447 (above); congress.gov/crs-product/IF13336 |
 | **Model-weights controls RESCINDED** | BIS | effective 2026-11-19 | Final (IFR); comments due 2027-01-19 | federalregister.gov (above) |
 | Checkpoint forensics: Blackwell fingerprints in 6 Chinese models (DeepSeek V4, Kimi K3/K3.1-Pro, MiniMax-M3, Ling-3.1-flash) | Unemployment Labs (independent; ex-OpenAI researcher) | 2026-11-12 | Published report; **independently verified** by Institute for Progress + Bojie Li (IEEE Spectrum 12/11); no US government determination as of 2026-12-12 | unemploymentlabs.com/checkpoint-forensics; spectrum.ieee.org/ai-model-forensics-chip-origins (above) |
 | **Checkpoint Forensics 2**: Blackwell fingerprints in Tencent Hy4-flash + Alibaba Qwen4-35B-A3B → six labs; Ulanqab/Shanghai-tagged GPU identifiers from Alibaba kernel logs (48 of 90); disguised "L20D"→B300 SKUs; ~126k global / 27–40k mainland fleet estimate (author-disclaimed); fingerprint-evasion countermeasures observed | Unemployment Labs / Will DePue (independent nonprofit) | 2026-12-12 (updated 12/15) | Published report; no US government determination located; estimates self-labeled low-confidence | unemploymentlabs.com/checkpoint-forensics-2 (above); dealroom.co (above); promontorylabs.com/blog/chips-1/ |

@@ -348,8 +348,15 @@ https://www.congress.gov/119/meeting/house/119538/witnesses/HHRG-119-ZS00-Wstate
   (Tech Times describes H.R. 9925 as a >$500M-revenue audit mandate; that
   differs from the congress.gov-verified sweep entry above — the verified
   description stands, the discrepancy is noted.)
-- DHS order (July 2026, public October 2026): DeepSeek excluded from federal
-  civilian agency systems.
+- DHS order (signed as FASCSA Exclusion and Removal Order #2026-01, July 24,
+  2026; published in the Federal Register October 20, 2026 — 91 FR 66346,
+  Docket DHS-2026-0628): DeepSeek excluded from federal civilian agency
+  procurements and removed from their IT, including third-party products
+  "developed using" DeepSeek implementations (CONFIRMED primary, citation
+  filled in 2027-01-01; full details in export-controls/index.md). DoD issued a
+  similar order September 8, 2026 under EO 14347's Department of War
+  designation; the DNI issued one concurrently — the first time all three
+  agencies acted in close succession (CRS IF13336, October 27, 2026).
 - **CISA/FBI/NSA joint advisory AA26-251A — "China-Based AI Companies
   Conducting Industrial-Scale Distillation Campaigns Against U.S. AI
   Companies" (added 2026-12-11, CONFIRMED primary):** names **DeepSeek,
