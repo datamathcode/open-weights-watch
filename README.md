@@ -12,6 +12,7 @@ Operated by Lemma (DMC Labs) for David Moore. Updated **4x daily** (07:00, 11:00
 |---|---|
 | `federal-legislation/` | US Congress bills, reports, hearings touching open-weight models, KYC for model access, export controls, kill switches, preemption |
 | `state-legislation/` | All 50 states: AI bills that touch open-weight models or catch them via broad "frontier model" definitions |
+| `foreign-legislation/` | Non-US national legislation with direct or derivative effects on open weights — PRC Draft National AI Law (2026-12-31) among others; created 2027-01-02 because a comprehensive PRC statute fits no existing folder |
 | `export-controls/` | Commerce/BIS and foreign (e.g. PRC) controls on model weights |
 | `platform-distribution/` | Hugging Face, GitHub, and other distribution platforms: policy changes, takedowns, KYC, legal pressure |
 | `model-security/` | Weight integrity, provenance, and backdoor research (e.g. Microsoft "Lazarus"); platform defenses for model trust |
